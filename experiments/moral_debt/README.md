@@ -1,0 +1,7 @@
+# MFT-004 — debt accounting laboratory
+
+Run `node audit.mjs` with modern Node.js, no dependencies. The pure JS model and audit functions were executed in the available V8 tool runtime (version not exposed); filesystem/module wrapper not executed here. Results: [results.json](results.json). All 3,373 assertions passed; 938 nonempty dyad partitions examined (413 accepted, 525 rejected). Independent algebraic event-category reconstruction checks the multilateral fixture. No random seeds or human observations.
+
+Run `python crosscheck.py` (standard library only). An equivalent Python 3.13.5 calculation actually executed; [captured output](crosscheck_output.txt) reproduces enumeration counts, independently encoded fixture balances, stock-flow totals and saturation table. It is an independent arithmetic check, not a complete independent state-machine implementation or blind external review.
+
+Integer nonnegative MDU ticks are a computational convention. Entries are supplied with qualified gift/repayment/consent flags; code does not decide whether a real act is morally legitimate. Rejected events leave the input state unchanged. A source identifier is assumed unique for an actual delivery; the prototype detects duplicates with the same identifier, not fraudulent relabeling. Authorization and archive flags are stipulated, not authenticated. No real-world debt enforcement, personal scoring, money transfers or automatic inheritance. See [working paper](../../research/working_papers/MFT-004.md) and [protocol](../../research/protocols/MFT-004-E2.md).

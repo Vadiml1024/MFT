@@ -1,0 +1,179 @@
+{
+  "checks": 3373,
+  "grid": 938,
+  "accepted": 413,
+  "rejected": 525,
+  "trajectory": [
+    {
+      "id": "e1",
+      "AB": 100,
+      "BA": 0,
+      "CA": 0,
+      "totals": {
+        "created": 100,
+        "repaid": 0,
+        "forgiven": 0,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e2",
+      "AB": 60,
+      "BA": 0,
+      "CA": 0,
+      "totals": {
+        "created": 100,
+        "repaid": 40,
+        "forgiven": 0,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e3",
+      "AB": 60,
+      "BA": 0,
+      "CA": 0,
+      "totals": {
+        "created": 100,
+        "repaid": 40,
+        "forgiven": 0,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e4",
+      "AB": 40,
+      "BA": 0,
+      "CA": 0,
+      "totals": {
+        "created": 100,
+        "repaid": 60,
+        "forgiven": 0,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e5",
+      "AB": 30,
+      "BA": 0,
+      "CA": 0,
+      "totals": {
+        "created": 100,
+        "repaid": 60,
+        "forgiven": 10,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e6",
+      "AB": 0,
+      "BA": 10,
+      "CA": 0,
+      "totals": {
+        "created": 110,
+        "repaid": 90,
+        "forgiven": 10,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e7",
+      "AB": 4,
+      "BA": 10,
+      "CA": 0,
+      "totals": {
+        "created": 114,
+        "repaid": 90,
+        "forgiven": 10,
+        "archived": 0
+      }
+    },
+    {
+      "id": "e8",
+      "AB": 0,
+      "BA": 10,
+      "CA": 0,
+      "totals": {
+        "created": 114,
+        "repaid": 90,
+        "forgiven": 10,
+        "archived": 4
+      }
+    }
+  ],
+  "saturation": [
+    {
+      "q": 0,
+      "rational": 0,
+      "exponential": 0,
+      "linear": 0,
+      "caplinear": 0
+    },
+    {
+      "q": 5,
+      "rational": 0.4,
+      "exponential": 0.318207169492571,
+      "linear": 0.25,
+      "caplinear": 0.25
+    },
+    {
+      "q": 20,
+      "rational": 1,
+      "exponential": 1,
+      "linear": 1,
+      "caplinear": 1
+    },
+    {
+      "q": 40,
+      "rational": 1.3333333333333333,
+      "exponential": 1.5,
+      "linear": 2,
+      "caplinear": 2
+    },
+    {
+      "q": 100,
+      "rational": 1.6666666666666667,
+      "exponential": 1.9375,
+      "linear": 5,
+      "caplinear": 2
+    },
+    {
+      "q": 200,
+      "rational": 1.8181818181818181,
+      "exponential": 1.998046875,
+      "linear": 10,
+      "caplinear": 2
+    }
+  ],
+  "stewardship": [
+    {
+      "generation": 0,
+      "start": 100,
+      "investment": 12,
+      "loss": 10,
+      "end": 102
+    },
+    {
+      "generation": 1,
+      "start": 102,
+      "investment": 12,
+      "loss": 10,
+      "end": 104
+    },
+    {
+      "generation": 2,
+      "start": 104,
+      "investment": 12,
+      "loss": 10,
+      "end": 106
+    },
+    {
+      "generation": 3,
+      "start": 106,
+      "investment": 12,
+      "loss": 10,
+      "end": 108
+    }
+  ],
+  "scope": "Deterministic synthetic ledger audit; no moral measurements or empirical estimates."
+}
