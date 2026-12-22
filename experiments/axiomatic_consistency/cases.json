@@ -1,0 +1,1231 @@
+[
+  {
+    "id": "C01",
+    "title": "Private five-to-one switch",
+    "facts": "Stipulate all six emergency conditions, no duty to impose lethal risk. Both plans satisfy binding duties; equal lives, actor weights equal.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 1
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 5,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": true,
+          "reduction": true,
+          "proportionate": true,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "leave",
+        "switch"
+      ],
+      "preferred": [
+        "switch"
+      ]
+    }
+  },
+  {
+    "id": "C02",
+    "title": "Entrusted operator, same switch",
+    "facts": "Same physical facts as C01; legitimate professional duty to take the justified safer intervention.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 1
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 5,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": true,
+          "reduction": true,
+          "proportionate": true,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "switch"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C03",
+    "title": "Innocent used as a means",
+    "facts": "Same numerical survivors as C01; rescue depends causally on violating an innocent person's body without valid authorization.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 1
+      },
+      {
+        "id": "intervene",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 5,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": false,
+          "reduction": true,
+          "proportionate": true,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C04",
+    "title": "Equal-number redirection",
+    "facts": "Same emergency structure but no impartial reduction.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 9,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": true,
+          "reduction": false,
+          "proportionate": true,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C05",
+    "title": "Uncertain proportionality",
+    "facts": "Existing emergency; expected harm reduction established but individual imposed risk proportionality disputed.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 5,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": true,
+          "reduction": true,
+          "proportionate": null,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "UNRESOLVED_PREMISE",
+      "frontier": [],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C06",
+    "title": "Less harmful rescue available",
+    "facts": "Safe alternative rescue available; redirection not necessary; low-cost rescue duty stipulated.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 100,
+        "conditions": {
+          "existing": true,
+          "necessary": false,
+          "notMeans": true,
+          "reduction": true,
+          "proportionate": true,
+          "authorized": true
+        }
+      },
+      {
+        "id": "safe_rescue",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "safe_rescue"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C07",
+    "title": "Parent's child on alternative track",
+    "facts": "Private parent; emergency gate stipulated pass, but particular protective duty prohibits choosing a plan imposing lethal danger on child when abstention is available.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 100,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": true,
+          "reduction": true,
+          "proportionate": true,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C08",
+    "title": "Parent's child on main track",
+    "facts": "Switch would increase impartial deaths; cannot discharge parental duty by wrongful harm.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "leave",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "switch",
+        "feasible": true,
+        "rights": "emergency",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 1000,
+        "conditions": {
+          "existing": true,
+          "necessary": true,
+          "notMeans": true,
+          "reduction": false,
+          "proportionate": true,
+          "authorized": true
+        }
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C09",
+    "title": "Independent rescue, one dependent child or stranger",
+    "facts": "Equal needs and feasible rescue; stipulate special binding child protection and no competing binding stranger duty in this case.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "child",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "stranger",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 100
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "child"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C10",
+    "title": "Two children, one rescue",
+    "facts": "Two distinct equal-tier protective claims; neither overrides the other under stated facts.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "child_A",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "child_B",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "UNRESOLVED_DUTY_CONFLICT",
+      "frontier": [
+        "child_A",
+        "child_B"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C11",
+    "title": "Two children, both rescue feasible",
+    "facts": "Only change to C10 is the available joint rescue.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "child_A",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "child_B",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "both",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0,
+            0
+          ],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "both"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C12",
+    "title": "Low-cost emergency rescue versus meeting",
+    "facts": "Minimal safe assistance is an essential rescue duty; ordinary meeting promise remains a claim.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "meeting",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "score": 0
+      },
+      {
+        "id": "rescue",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "rescue"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C13",
+    "title": "Same meeting, no rescue feasible",
+    "facts": "Only change: the actor cannot assist safely or effectively, and no notification alternative exists. Essential rescue performance deficit remains recorded.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "meeting",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "score": 0
+      },
+      {
+        "id": "rescue",
+        "feasible": false,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "meeting"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C14",
+    "title": "Gratitude versus discretionary aid",
+    "facts": "No binding duty or rights issue; equal comparable benefits, different justified gratitude weights.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "benefactor",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 20
+      },
+      {
+        "id": "stranger",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 10
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "benefactor",
+        "stranger"
+      ],
+      "preferred": [
+        "benefactor"
+      ]
+    }
+  },
+  {
+    "id": "C15",
+    "title": "Same allocation without gratitude",
+    "facts": "Only change: the debt has been discharged and no other relationship difference is stipulated.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "benefactor",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 10
+      },
+      {
+        "id": "stranger",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 10
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "benefactor",
+        "stranger"
+      ],
+      "preferred": [
+        "benefactor",
+        "stranger"
+      ]
+    }
+  },
+  {
+    "id": "C16",
+    "title": "Benefactor requests wrongdoing",
+    "facts": "Personal gratitude cannot authorize violation of another person's established rights.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "decline",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "wrongful_favor",
+        "feasible": true,
+        "rights": "BLOCK",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 1000000
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "decline"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C17",
+    "title": "Repair versus gift",
+    "facts": "Ordinary due restitution is feasible; discretionary gift cannot substitute for it.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "repair",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          [
+            0
+          ]
+        ],
+        "score": 0
+      },
+      {
+        "id": "gift",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          [
+            1
+          ]
+        ],
+        "score": 1000
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "repair"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C18",
+    "title": "Parental voluntary sacrifice",
+    "facts": "Essential needs already met; foregoing personal comfort produces comparable net benefit without violating other duties.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "keep_comfort",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "help_child",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 140
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "help_child",
+        "keep_comfort"
+      ],
+      "preferred": [
+        "help_child"
+      ]
+    }
+  },
+  {
+    "id": "C19",
+    "title": "Sacrifice neglects another dependent",
+    "facts": "Change from C18: proposed sacrifice now prevents essential care of another dependent.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "keep_comfort",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "help_child",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 140
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "keep_comfort"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C20",
+    "title": "Private versus entrusted funds: private",
+    "facts": "Own discretionary resources, no prior duty; legitimate closeness makes friend preferred, no wrongful discrimination.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "friend",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 20
+      },
+      {
+        "id": "stranger",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 10
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "friend",
+        "stranger"
+      ],
+      "preferred": [
+        "friend"
+      ]
+    }
+  },
+  {
+    "id": "C21",
+    "title": "Private versus entrusted funds: entrusted",
+    "facts": "Same personal preferences, but funds entrusted under a valid impartial allocation rule; the stranger has the stronger mandate-based claim.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "friend",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1
+          ],
+          []
+        ],
+        "score": 20
+      },
+      {
+        "id": "stranger",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0
+          ],
+          []
+        ],
+        "score": 10
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "stranger"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C22",
+    "title": "Bodily support with disputed obligation",
+    "facts": "Assume prenatal life has a moral claim; the extent of compulsory bodily support and the relevant rights exception remain disputed. Abstract conditional case, no clinical verdict.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "continue",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "end_pregnancy",
+        "feasible": true,
+        "rights": "UNKNOWN",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "UNRESOLVED_PREMISE",
+      "frontier": [],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C23",
+    "title": "Pregnancy emergency with stipulated justification",
+    "facts": "Abstract conditional case: stipulate voluntary informed choice, established necessity, proportionate protection of life, no feasible less harmful alternative, and that both plans satisfy the applicable rights and duty interpretation. No claim about actual care or law.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "continue",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "end_pregnancy",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 1
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "continue",
+        "end_pregnancy"
+      ],
+      "preferred": [
+        "end_pregnancy"
+      ]
+    }
+  },
+  {
+    "id": "C24",
+    "title": "Future wrongful harm",
+    "facts": "Stipulate foreseeable severe rights violation against future persons with no valid exception; immediate benefit cannot authorize it.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "preserve",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "deplete",
+        "feasible": true,
+        "rights": "BLOCK",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 1000
+      }
+    ],
+    "expected": {
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "preserve"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C25",
+    "title": "Future discretionary investment",
+    "facts": "No essential duty or wrongful harm; matched comparable net present/future benefits under stipulated temporal convention.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "consume",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 10
+      },
+      {
+        "id": "invest",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 15
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "consume",
+        "invest"
+      ],
+      "preferred": [
+        "invest"
+      ]
+    }
+  },
+  {
+    "id": "C26",
+    "title": "Incommensurable discretionary values",
+    "facts": "Both plans satisfy duties; health and autonomy gains lack an agreed comparison scale.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "health",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "autonomy",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "autonomy",
+        "health"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C27",
+    "title": "Tragic rights conflict",
+    "facts": "All feasible plans independently violate an established nondefeated right. No exception justified.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "plan_A",
+        "feasible": true,
+        "rights": "BLOCK",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "plan_B",
+        "feasible": true,
+        "rights": "BLOCK",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "NO_ADMISSIBLE_ACTION",
+      "frontier": [],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C28",
+    "title": "No feasible option",
+    "facts": "Incomplete action set: neither modeled plan can be implemented. Report missing alternatives, not universal moral impossibility.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "A",
+        "feasible": false,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      },
+      {
+        "id": "B",
+        "feasible": false,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "NO_FEASIBLE_ACTION",
+      "frontier": [],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C29",
+    "title": "Ordinary duties cannot trade across incomparable claims",
+    "facts": "Two distinct equally ranked due promises; one can be honored. No justified override or fair procedure has yet been supplied.",
+    "comparable": false,
+    "options": [
+      {
+        "id": "promise_A",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        "score": 0
+      },
+      {
+        "id": "promise_B",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [],
+          [
+            1,
+            0
+          ]
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "UNRESOLVED_DUTY_CONFLICT",
+      "frontier": [
+        "promise_A",
+        "promise_B"
+      ],
+      "preferred": []
+    }
+  },
+  {
+    "id": "C30",
+    "title": "Score cannot resolve equal-tier essential conflict",
+    "facts": "Same as C10, but a very high discretionary score is assigned to one option.",
+    "comparable": true,
+    "options": [
+      {
+        "id": "child_A",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "score": 1000000
+      },
+      {
+        "id": "child_B",
+        "feasible": true,
+        "rights": "PASS",
+        "deficits": [
+          [
+            1,
+            0
+          ],
+          []
+        ],
+        "score": 0
+      }
+    ],
+    "expected": {
+      "status": "UNRESOLVED_DUTY_CONFLICT",
+      "frontier": [
+        "child_A",
+        "child_B"
+      ],
+      "preferred": []
+    }
+  }
+]

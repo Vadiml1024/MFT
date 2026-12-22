@@ -1,0 +1,2 @@
+Python cross-check: vectors 16 strict ordered pairs 100 transitive chains 336 triple frontier size counts {1: 2844, 2: 1068, 3: 184}
+3.13.5
