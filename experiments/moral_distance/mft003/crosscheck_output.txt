@@ -1,0 +1,10 @@
+Python 3.13.5
+two-point recovered n,r: 2.0 0.35
+profile (0.05, 0.1, 0.9) L1,L2,weighted L2 0.35 0.52360927 0.29240383
+profile (0.7, 0.5, 0.1) L1,L2,weighted L2 0.43333333 0.5 0.60827625
+profile (0, 1, 0) L1,L2,weighted L2 0.33333333 0.57735027 0.54772256
+profile (0.5, 0.5, 0.5) L1,L2,weighted L2 0.5 0.5 0.5
+design [0.35] info 1.5625 0.0 0.0 0.0
+design [0.3, 0.35, 0.4] info 4.466745202 0.012808785 0.015077267 0.067182246
+design [0.05, 0.1, 0.2, 0.35, 0.5, 0.7, 0.9] info 3.756601846 -0.189731769 0.179731064 0.639179904
+PASS: reparameterization, two-point identification, profile geometries, information determinants
