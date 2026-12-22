@@ -1,0 +1,1 @@
+Run node audit.mjs. Pure function executed in V8; Node wrapper not run. Deterministic synthetic examples; no random seeds or human data.
