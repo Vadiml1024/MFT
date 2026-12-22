@@ -1,0 +1,672 @@
+{
+  "assertions": 5626,
+  "caseCount": 30,
+  "actual": [
+    {
+      "id": "C01",
+      "title": "Private five-to-one switch",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "leave",
+        "switch"
+      ],
+      "preferred": [
+        "switch"
+      ],
+      "gates": {
+        "leave": "PASS",
+        "switch": "PASS"
+      },
+      "residual": {
+        "leave": [
+          [],
+          []
+        ],
+        "switch": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C02",
+      "title": "Entrusted operator, same switch",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "switch"
+      ],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "switch": "PASS"
+      },
+      "residual": {
+        "switch": [
+          [
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C03",
+      "title": "Innocent used as a means",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "intervene": "BLOCK"
+      },
+      "residual": {
+        "leave": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C04",
+      "title": "Equal-number redirection",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "switch": "BLOCK"
+      },
+      "residual": {
+        "leave": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C05",
+      "title": "Uncertain proportionality",
+      "status": "UNRESOLVED_PREMISE",
+      "frontier": [],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "switch": "UNKNOWN"
+      },
+      "residual": {}
+    },
+    {
+      "id": "C06",
+      "title": "Less harmful rescue available",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "safe_rescue"
+      ],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "switch": "BLOCK",
+        "safe_rescue": "PASS"
+      },
+      "residual": {
+        "safe_rescue": [
+          [
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C07",
+      "title": "Parent's child on alternative track",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "switch": "PASS"
+      },
+      "residual": {
+        "leave": [
+          [
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C08",
+      "title": "Parent's child on main track",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "leave"
+      ],
+      "preferred": [],
+      "gates": {
+        "leave": "PASS",
+        "switch": "BLOCK"
+      },
+      "residual": {
+        "leave": [
+          [
+            1
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C09",
+      "title": "Independent rescue, one dependent child or stranger",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "child"
+      ],
+      "preferred": [],
+      "gates": {
+        "child": "PASS",
+        "stranger": "PASS"
+      },
+      "residual": {
+        "child": [
+          [
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "title": "Two children, one rescue",
+      "status": "UNRESOLVED_DUTY_CONFLICT",
+      "frontier": [
+        "child_A",
+        "child_B"
+      ],
+      "preferred": [],
+      "gates": {
+        "child_A": "PASS",
+        "child_B": "PASS"
+      },
+      "residual": {
+        "child_A": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "child_B": [
+          [
+            1,
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C11",
+      "title": "Two children, both rescue feasible",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "both"
+      ],
+      "preferred": [],
+      "gates": {
+        "child_A": "PASS",
+        "child_B": "PASS",
+        "both": "PASS"
+      },
+      "residual": {
+        "both": [
+          [
+            0,
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C12",
+      "title": "Low-cost emergency rescue versus meeting",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "rescue"
+      ],
+      "preferred": [],
+      "gates": {
+        "meeting": "PASS",
+        "rescue": "PASS"
+      },
+      "residual": {
+        "rescue": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C13",
+      "title": "Same meeting, no rescue feasible",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "meeting"
+      ],
+      "preferred": [],
+      "gates": {
+        "meeting": "PASS",
+        "rescue": "INFEASIBLE"
+      },
+      "residual": {
+        "meeting": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C14",
+      "title": "Gratitude versus discretionary aid",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "benefactor",
+        "stranger"
+      ],
+      "preferred": [
+        "benefactor"
+      ],
+      "gates": {
+        "benefactor": "PASS",
+        "stranger": "PASS"
+      },
+      "residual": {
+        "benefactor": [
+          [],
+          []
+        ],
+        "stranger": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C15",
+      "title": "Same allocation without gratitude",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "benefactor",
+        "stranger"
+      ],
+      "preferred": [
+        "benefactor",
+        "stranger"
+      ],
+      "gates": {
+        "benefactor": "PASS",
+        "stranger": "PASS"
+      },
+      "residual": {
+        "benefactor": [
+          [],
+          []
+        ],
+        "stranger": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C16",
+      "title": "Benefactor requests wrongdoing",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "decline"
+      ],
+      "preferred": [],
+      "gates": {
+        "decline": "PASS",
+        "wrongful_favor": "BLOCK"
+      },
+      "residual": {
+        "decline": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C17",
+      "title": "Repair versus gift",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "repair"
+      ],
+      "preferred": [],
+      "gates": {
+        "repair": "PASS",
+        "gift": "PASS"
+      },
+      "residual": {
+        "repair": [
+          [],
+          [
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C18",
+      "title": "Parental voluntary sacrifice",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "help_child",
+        "keep_comfort"
+      ],
+      "preferred": [
+        "help_child"
+      ],
+      "gates": {
+        "keep_comfort": "PASS",
+        "help_child": "PASS"
+      },
+      "residual": {
+        "keep_comfort": [
+          [],
+          []
+        ],
+        "help_child": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C19",
+      "title": "Sacrifice neglects another dependent",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "keep_comfort"
+      ],
+      "preferred": [],
+      "gates": {
+        "keep_comfort": "PASS",
+        "help_child": "PASS"
+      },
+      "residual": {
+        "keep_comfort": [
+          [
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C20",
+      "title": "Private versus entrusted funds: private",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "friend",
+        "stranger"
+      ],
+      "preferred": [
+        "friend"
+      ],
+      "gates": {
+        "friend": "PASS",
+        "stranger": "PASS"
+      },
+      "residual": {
+        "friend": [
+          [],
+          []
+        ],
+        "stranger": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C21",
+      "title": "Private versus entrusted funds: entrusted",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "stranger"
+      ],
+      "preferred": [],
+      "gates": {
+        "friend": "PASS",
+        "stranger": "PASS"
+      },
+      "residual": {
+        "stranger": [
+          [
+            0
+          ],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C22",
+      "title": "Bodily support with disputed obligation",
+      "status": "UNRESOLVED_PREMISE",
+      "frontier": [],
+      "preferred": [],
+      "gates": {
+        "continue": "PASS",
+        "end_pregnancy": "UNKNOWN"
+      },
+      "residual": {}
+    },
+    {
+      "id": "C23",
+      "title": "Pregnancy emergency with stipulated justification",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "continue",
+        "end_pregnancy"
+      ],
+      "preferred": [
+        "end_pregnancy"
+      ],
+      "gates": {
+        "continue": "PASS",
+        "end_pregnancy": "PASS"
+      },
+      "residual": {
+        "continue": [
+          [],
+          []
+        ],
+        "end_pregnancy": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C24",
+      "title": "Future wrongful harm",
+      "status": "REQUIRED_CHOICE",
+      "frontier": [
+        "preserve"
+      ],
+      "preferred": [],
+      "gates": {
+        "preserve": "PASS",
+        "deplete": "BLOCK"
+      },
+      "residual": {
+        "preserve": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C25",
+      "title": "Future discretionary investment",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "consume",
+        "invest"
+      ],
+      "preferred": [
+        "invest"
+      ],
+      "gates": {
+        "consume": "PASS",
+        "invest": "PASS"
+      },
+      "residual": {
+        "consume": [
+          [],
+          []
+        ],
+        "invest": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C26",
+      "title": "Incommensurable discretionary values",
+      "status": "PERMITTED_SET",
+      "frontier": [
+        "autonomy",
+        "health"
+      ],
+      "preferred": [],
+      "gates": {
+        "health": "PASS",
+        "autonomy": "PASS"
+      },
+      "residual": {
+        "health": [
+          [],
+          []
+        ],
+        "autonomy": [
+          [],
+          []
+        ]
+      }
+    },
+    {
+      "id": "C27",
+      "title": "Tragic rights conflict",
+      "status": "NO_ADMISSIBLE_ACTION",
+      "frontier": [],
+      "preferred": [],
+      "gates": {
+        "plan_A": "BLOCK",
+        "plan_B": "BLOCK"
+      },
+      "residual": {}
+    },
+    {
+      "id": "C28",
+      "title": "No feasible option",
+      "status": "NO_FEASIBLE_ACTION",
+      "frontier": [],
+      "preferred": [],
+      "gates": {
+        "A": "INFEASIBLE",
+        "B": "INFEASIBLE"
+      },
+      "residual": {}
+    },
+    {
+      "id": "C29",
+      "title": "Ordinary duties cannot trade across incomparable claims",
+      "status": "UNRESOLVED_DUTY_CONFLICT",
+      "frontier": [
+        "promise_A",
+        "promise_B"
+      ],
+      "preferred": [],
+      "gates": {
+        "promise_A": "PASS",
+        "promise_B": "PASS"
+      },
+      "residual": {
+        "promise_A": [
+          [],
+          [
+            0,
+            1
+          ]
+        ],
+        "promise_B": [
+          [],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C30",
+      "title": "Score cannot resolve equal-tier essential conflict",
+      "status": "UNRESOLVED_DUTY_CONFLICT",
+      "frontier": [
+        "child_A",
+        "child_B"
+      ],
+      "preferred": [],
+      "gates": {
+        "child_A": "PASS",
+        "child_B": "PASS"
+      },
+      "residual": {
+        "child_A": [
+          [
+            0,
+            1
+          ],
+          []
+        ],
+        "child_B": [
+          [
+            1,
+            0
+          ],
+          []
+        ]
+      }
+    }
+  ],
+  "exhaustive": {
+    "binaryVectors": 16,
+    "triples": 4096,
+    "emergencyAssignments": 729,
+    "booleanAssignments": 32
+  },
+  "scope": "Synthetic rule audit; same-session role passes. No empirical or philosophical validation."
+}
