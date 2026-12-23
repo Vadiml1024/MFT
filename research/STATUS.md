@@ -1,5 +1,5 @@
 # Research status — 2026-12-23
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–31. No empirical validation established by these records.
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–32. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -28,4 +28,4 @@ MFT-016 second tranche: merged #30 by PI authorization (integration only); exact
 
 MFT-016 third tranche: merged #31 by PI authorization (integration only); exact planar affine solver (6859 scalar fixtures, nine targeted cases, zero mismatches), conditional polytope arrangement theorem, matched robust Pareto comparison (531441 repeated grid fixtures, identical certificate coverage, 35378 certified fixtures without common frontier member). No distinct advantage established; native runtime, general multidimensional implementation, independent review and empirical validation outstanding. V0.6 unchanged.
 
-MFT-017: scope authorized; provisional integration pending. Measurement/falsification register, draft E1 preregistration supplement, targeted literature check and synthetic expected-risk design audit (75 model comparisons, 15 generator/radius rows; no human data or power estimate). Final analysis code, pilot, power, ethics and external review outstanding. V0.6 unchanged.
+MFT-017: merged #32 by explicit PI authorization (integration only). Measurement/falsification register, draft E1 preregistration supplement, targeted literature check and synthetic expected-risk design audit (75 model comparisons, 15 generator/radius rows; no human data or power estimate). Final analysis code, pilot, power, ethics and external review outstanding. V0.6 unchanged.
