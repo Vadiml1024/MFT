@@ -23,3 +23,5 @@ MFT-015 scope authorized; foundational acceptance deferred recommendation. V0.6 
 MFT-015 integrated through PR #28 by explicit PI authorization; integration only, not foundational acceptance. V0.7 and V0.8 remain candidates; independent reproduction and primary-literature review outstanding.
 
 MFT-016: first tranche merged #29 by explicit PI authorization (integration only). Exact MFT-015 Node reproduction matched. Pointwise certificate theorem and finite audit (596977 fixtures, 347202 certified comparisons, zero mismatches). Other historical runs, continuous solver, matched comparisons and independent review outstanding. No foundational acceptance.
+
+MFT-016 second tranche: provisional integration pending; exact rational one-dimensional affine certification, 15625 scalar cases plus nine named fixtures, no mismatches; ten historical V8 audit outputs exactly matched stored JSON, six further audits rerun with reported figures reproduced. Native runtime reproduction, multidimensional implementation, matched comparisons and independent review remain outstanding. V0.6 unchanged.
