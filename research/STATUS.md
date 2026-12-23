@@ -1,5 +1,5 @@
 # Research status — 2026-12-23
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–25. No empirical validation established by these records.
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–26. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -15,5 +15,5 @@ Merged is not synonymous with PI acceptance or empirical validation. Source: mer
 | MFT-011 | Working paper 011; 2821 synthetic assertions | merged #24 | decision pending |
 | MFT-012 | Working paper 012; 8,748 synthetic assertions; comparative draft | merged #25 | decision pending |
 | MFT-013 | Artificial moral agents brief | proposal merged #19 | scope approval pending |
-| MFT-014 | Candidate V0.7; working paper 014; finite audit | submitted for review (branch) | decision pending |
-MFT-014 scope authorized; candidate V0.7 submitted for review. V0.6 remains authoritative; MFT-013 scope pending. MFT-012 integration confirmed; formal acceptance pending. Primary literature, stronger matched comparisons and independent verification outstanding. MFT-011 integration confirmed; formal acceptance remains pending. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
+| MFT-014 | Candidate V0.7; working paper 014; finite audit | merged #26 | decision pending |
+MFT-014 integrated through PR #26; candidate V0.7 approval pending. Next recommended cycle: explicit PI review of candidate decision architecture and scope authorization for MFT-013. V0.6 remains authoritative; MFT-013 scope pending. MFT-012 integration confirmed; formal acceptance pending. Primary literature, stronger matched comparisons and independent verification outstanding. MFT-011 integration confirmed; formal acceptance remains pending. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
