@@ -1,0 +1,2 @@
+# Reproduce
+Run node experiments/moral_capital/audit.mjs. No dependencies or randomness. Function body executed in V8; Node wrapper not separately run. results.json is captured output. Scenarios are synthetic, unequal-rate sensitivity examples, not policy comparisons.
