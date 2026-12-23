@@ -1,0 +1,13 @@
+{
+  "cases": 531441,
+  "weak": 124609,
+  "strong": 100409,
+  "additional": 24200,
+  "comparisons": 249218,
+  "failures": 0,
+  "necessityFailures": 0,
+  "multiCases": 65536,
+  "multiCertified": 24496,
+  "multiComparisons": 97984,
+  "multiFailures": 0
+}
