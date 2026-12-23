@@ -1,0 +1,2 @@
+# PI decision request — third tranche
+Request integration of bounded planar solver, general conditional arrangement theorem, matched robust Pareto negative result and tests. First two tranches integrated; no normative approval. General multidimensional solver, native runtime reproduction, primary literature and empirical comparison outstanding. Recommend next phase empirical measurement and identification protocol plus independent verification; no recruitment, deployment or baseline replacement.
