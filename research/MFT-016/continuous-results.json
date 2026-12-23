@@ -1,0 +1,55 @@
+{
+  "cases": 15625,
+  "certified": 4774,
+  "negative": 10851,
+  "mismatches": 0,
+  "invalidWitness": 0,
+  "fixtureFailures": 0,
+  "named": [
+    {
+      "id": "switching",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "boundaryEquality",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "endpointEquality",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "equal",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "emptyP",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "emptyU",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "lowerTier",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "incomparable",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "twoUnknown",
+      "expected": true,
+      "actual": true
+    }
+  ]
+}
