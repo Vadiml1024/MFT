@@ -8,13 +8,13 @@ A human-led, version-controlled research program investigating Moral Field Theor
 
 - [Interactive MFT Research Explorer](docs/MFT_Research_Explorer.html) — findings from MFT-001–004, live calculators and the 30-case benchmark browser. Download the HTML and open it locally in a web browser (GitHub's file viewer does not run its scripts).
 
-- [Research plan V0.6](docs/MFT_V0.6_Research_Plan.md) — existing program.
+- [Research plan V0.6](docs/MFT_V0.6_Research_Plan.md) — historical research plan.
 - [Research charter](RESEARCH_CHARTER.md) — authority, evidence, ethics and approval.
 - [Agent registry and operating instructions](AGENTS.md) — how to run an AI research session.
 - [Team specification](docs/AI_Research_Team.md) — roles and workflow.
 - [Research backlog](research/BACKLOG.md) — twelve initial projects.
 - [First assignment: MFT-002](research/briefs/MFT-002.md) — ready to start.
-- [Theory baseline](theory/BASELINE.md) — proposed reference model and known limitations.
+- [Theory baseline](theory/BASELINE.md) — V0.8 reference specification (PI-approved working theory, not validated science).
 - [Templates](research/templates/README.md) — research, review, verification and decision records.
 - [Changelog](CHANGELOG.md).
 
