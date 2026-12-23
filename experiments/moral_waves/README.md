@@ -1,0 +1,2 @@
+# Synthetic wave experiment
+Run node audit.mjs and node crosscheck.mjs (Node wrappers not executed in initial session; equivalent JS bodies executed in V8). Deterministic five-node path, no seed. results.json contains actual computed trajectories. Crosscheck maximum absolute error 5.517808432387028e-14. Comparator parameters illustrative, not fitted; no empirical data or model superiority claim.
