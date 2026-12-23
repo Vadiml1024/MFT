@@ -1,0 +1,15 @@
+{
+  "cases": 2304,
+  "pairs": 256,
+  "triples": 4096,
+  "counts": {
+    "PERMITTED_SET": 16,
+    "REQUIRED_RELATIVE": 712,
+    "UNRESOLVED_GATE": 1280,
+    "NO_ADMISSIBLE": 256,
+    "UNRESOLVED_DUTY": 40
+  },
+  "robustCases": 27,
+  "robustEmpty": 12,
+  "checks": 18514
+}
