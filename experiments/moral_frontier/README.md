@@ -1,0 +1,2 @@
+# Deterministic MFT-010 audit
+Run `node audit.mjs` (no dependencies). Executed function body in V8; Node wrapper not separately tested. No random seeds or human data. Counts are exhaustive toy-grid assertions, not empirical findings. M3 is one-tier Pareto; M4 exception flag is stipulated, all risky grid plans have false flag. Strict empty and weighted breach include ties as documented. Network edge bit i*2+j. See working paper for limits.
