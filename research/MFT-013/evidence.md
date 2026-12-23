@@ -1,0 +1,7 @@
+# ARCHIVIST evidence packet — limited review
+Search: Asimov three laws machine ethics; off-switch game; NIST AI RMF; UNESCO human oversight. Accessed 2026-12-23.
+- Susan Leigh Anderson (2011), The Unacceptability of Asimov's Three Laws of Robotics as a Basis for Machine Ethics, Cambridge, publisher summary only: https://www.cambridge.org/core/books/abs/machine-ethics/unacceptability-of-asimovs-three-laws-of-robotics-as-a-basis-for-machine-ethics/D58C8BAD402DF52AD2785C17A68431EB . Discusses limits of obedience and possible robot moral standing.
+- Hadfield-Menell, Dragan, Abbeel, Russell (2017), The Off-Switch Game, IJCAI 220–227, abstract inspected: https://doi.org/10.24963/ijcai.2017/32 . Formal incentive problem for shutdown; does not establish MFT corrigibility.
+- UNESCO (2021), Recommendation on the Ethics of AI, official text paragraphs 35–36: https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence . Human accountability and oversight.
+- NIST AI RMF 1.0 (2023), official web core excerpt: https://airc.nist.gov/airmf-resources/airmf/5-sec-core/ . Governance, mapping, measurement and management; rival procedural architecture.
+No comprehensive primary literature review; Asimov original fiction and Zeroth Law source not directly inspected. No priority claim.

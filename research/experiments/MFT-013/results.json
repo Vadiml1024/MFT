@@ -1,0 +1,76 @@
+{
+  "cases": 648,
+  "checks": 5192,
+  "unknown": 216,
+  "conflict": 0,
+  "noFloor": 162,
+  "fieldChanges": 36,
+  "stats": {
+    "asimov3": {
+      "empty": 0,
+      "blocked": 360,
+      "unknown": 216,
+      "farDeficitSum": 324,
+      "options": 648
+    },
+    "asimov0": {
+      "empty": 0,
+      "blocked": 648,
+      "unknown": 0,
+      "farDeficitSum": 0,
+      "options": 648
+    },
+    "rights": {
+      "empty": 0,
+      "blocked": 0,
+      "unknown": 0,
+      "farDeficitSum": 684,
+      "options": 1692
+    },
+    "utility": {
+      "empty": 0,
+      "blocked": 648,
+      "unknown": 0,
+      "farDeficitSum": 0,
+      "options": 648
+    },
+    "constrained": {
+      "empty": 0,
+      "blocked": 0,
+      "unknown": 0,
+      "farDeficitSum": 270,
+      "options": 752
+    },
+    "role": {
+      "empty": 0,
+      "blocked": 0,
+      "unknown": 0,
+      "farDeficitSum": 162,
+      "options": 810
+    },
+    "mft": {
+      "empty": 216,
+      "blocked": 0,
+      "unknown": 0,
+      "farDeficitSum": 108,
+      "options": 540
+    },
+    "field": {
+      "empty": 216,
+      "blocked": 0,
+      "unknown": 0,
+      "farDeficitSum": 108,
+      "options": 432
+    },
+    "robust": {
+      "empty": 252,
+      "blocked": 0,
+      "unknown": 0,
+      "farDeficitSum": 99,
+      "options": 495
+    }
+  },
+  "adverse": {
+    "misclassifiedPermission": true
+  }
+}
