@@ -1,7 +1,7 @@
 # Research status — 2026-12-23
 
-**Latest PI decision:** V0.8 approved as reference specification, effective on integration of the promotion change. V0.7 consolidation inherited; V0.6 historical. Earlier entries below preserve their status at the time of each cycle, not current baseline authority. Individual claims and experimental overlay remain subject to review. [Decision](../theory/decisions/2026-12-23-V0.8.md).
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–32. No empirical validation established by these records.
+**Latest PI decision:** V0.8 approved as reference specification, effective following merge of PR #34. V0.7 consolidation inherited; V0.6 historical. Earlier entries below preserve their status at the time of each cycle, not current baseline authority. Individual claims and experimental overlay remain subject to review. [Decision](../theory/decisions/2026-12-23-V0.8.md).
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–34. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -32,4 +32,6 @@ MFT-016 third tranche: merged #31 by PI authorization (integration only); exact 
 
 MFT-017: merged #32 by explicit PI authorization (integration only). Measurement/falsification register, draft E1 preregistration supplement, targeted literature check and synthetic expected-risk design audit (75 model comparisons, 15 generator/radius rows; no human data or power estimate). Final analysis code, pilot, power, ethics and external review outstanding. V0.6 unchanged.
 
-MFT-018: PI authorized provisional integration of PR #33 on 2026-12-23. Publication-level audit, preliminary synthetic modeling and power sensitivity, MDMI and E1 readiness draft and WP018. Raw data acquisition, full outputs, exact reproduction, final pipelines, pilot power, ethics and external review outstanding. Historical experiments used V0.6; current reference V0.8. No empirical validation or automatic normative acceptance.
+MFT-018: merged PR #33 by PI authorization on 2026-12-23. Publication-level audit, preliminary synthetic modeling and power sensitivity, MDMI and E1 readiness draft and WP018. Raw data acquisition, full outputs, exact reproduction, final pipelines, pilot power, ethics and external review outstanding. Historical experiments used V0.6; current reference V0.8. No empirical validation or automatic normative acceptance.
+
+MFT-019: authorized scope; brief prepared; research results pending. V0.8 authoritative.
