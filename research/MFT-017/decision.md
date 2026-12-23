@@ -1,0 +1,2 @@
+# PI decision request
+Recommend provisional integration only. Approve or revise measurement pilot design, proposed margin and validation gates separately. Final preregistration requires power/analysis implementation and external methodological and ethics review. No human recruitment, data collection, expenditure or foundational approval requested. V0.6 unchanged; MFT-016 native reproduction and independent verification remain outstanding.
