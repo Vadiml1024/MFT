@@ -1,0 +1,10 @@
+{
+  "cases": 204,
+  "weightedBreach": 189,
+  "strictEmpty": 136,
+  "frontierMultiple": 136,
+  "networkCases": 1296,
+  "infeasible": 815,
+  "subsetMismatch": 0,
+  "checks": 2115
+}
