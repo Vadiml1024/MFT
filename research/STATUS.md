@@ -1,4 +1,6 @@
 # Research status — 2026-12-23
+
+**Latest PI decision:** V0.8 approved as reference specification, effective on integration of the promotion change. V0.7 consolidation inherited; V0.6 historical. Earlier entries below preserve their status at the time of each cycle, not current baseline authority. Individual claims and experimental overlay remain subject to review. [Decision](../theory/decisions/2026-12-23-V0.8.md).
 Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–32. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
@@ -15,8 +17,8 @@ Merged is not synonymous with PI acceptance or empirical validation. Source: mer
 | MFT-011 | Working paper 011; 2821 synthetic assertions | merged #24 | decision pending |
 | MFT-012 | Working paper 012; 8,748 synthetic assertions; comparative draft | merged #25 | decision pending |
 | MFT-013 | Working paper 013; phase A: 648 fixtures / 5192 assertions; phase B: 1728 fixtures / 6152 assertions | merged #27 (proposal #19) | scope authorized; foundational decision pending |
-| MFT-014 | Candidate V0.7; working paper 014; finite audit | merged #26 | decision pending |
-| MFT-015 | WP015; V0.8 candidate; 22592 synthetic scenarios, 10188 comparisons | merged #28 | decision pending; audit incomplete |
+| MFT-014 | Candidate V0.7; working paper 014; finite audit | merged #26 | consolidation adopted within V0.8; individual claims not blanket-approved |
+| MFT-015 | WP015; V0.8 candidate; 22592 synthetic scenarios, 10188 comparisons | merged #28 | V0.8 promotion approved; experimental overlay and audit incomplete |
 MFT-014 integrated through PR #26; candidate V0.7 approval pending. MFT-013 integrated through PR #27 by explicit PI authorization; foundational acceptance remains pending. V0.6 remains authoritative; V0.7 approval pending. MFT-012 integration confirmed; formal acceptance pending. Primary literature, stronger matched comparisons and independent verification outstanding. MFT-011 integration confirmed; formal acceptance remains pending. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
 MFT-015 scope authorized; foundational acceptance deferred recommendation. V0.6 authoritative.
 
@@ -30,4 +32,4 @@ MFT-016 third tranche: merged #31 by PI authorization (integration only); exact 
 
 MFT-017: merged #32 by explicit PI authorization (integration only). Measurement/falsification register, draft E1 preregistration supplement, targeted literature check and synthetic expected-risk design audit (75 model comparisons, 15 generator/radius rows; no human data or power estimate). Final analysis code, pilot, power, ethics and external review outstanding. V0.6 unchanged.
 
-MFT-018: PR #33 draft, not integrated. A publication-level dataset audit, B/C preliminary binary synthetic modeling (reported 60 datasets/480 fits), D preliminary clustered sensitivity (reported 2400 datasets/4800 fits), E blocked by raw acquisition, F MDMI v0.1 and E1 readiness draft, WP018 and PI request submitted. Exact source/result reproduction, full outputs, final pipelines, pilot power, ethics and independent review outstanding. No empirical validation or foundational approval. V0.6 unchanged.
+MFT-018: PI authorized provisional integration of PR #33 on 2026-12-23. Publication-level audit, preliminary synthetic modeling and power sensitivity, MDMI and E1 readiness draft and WP018. Raw data acquisition, full outputs, exact reproduction, final pipelines, pilot power, ethics and external review outstanding. Historical experiments used V0.6; current reference V0.8. No empirical validation or automatic normative acceptance.
