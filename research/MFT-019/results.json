@@ -1,0 +1,10 @@
+{
+  "power_cases": 600,
+  "max_error": 2.220446049250313e-16,
+  "anchor_cases": 15,
+  "nonlinear_anchor_counterexample": 0.125,
+  "profile_pairs": 300,
+  "incomparable": 100,
+  "python": "3.13.5",
+  "empirical_observations": 0
+}
