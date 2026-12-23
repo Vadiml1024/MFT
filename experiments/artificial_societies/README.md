@@ -1,0 +1,2 @@
+# Reproduce
+Run node experiments/artificial_societies/audit.mjs. No dependencies. Function body executed in V8; Node wrapper not separately executed. Seeds 1–64, deterministic LCG. results.json contains actual output. All data synthetic.
