@@ -35,3 +35,5 @@ MFT-017: merged #32 by explicit PI authorization (integration only). Measurement
 MFT-018: merged PR #33 by PI authorization on 2026-12-23. Publication-level audit, preliminary synthetic modeling and power sensitivity, MDMI and E1 readiness draft and WP018. Raw data acquisition, full outputs, exact reproduction, final pipelines, pilot power, ethics and external review outstanding. Historical experiments used V0.6; current reference V0.8. No empirical validation or automatic normative acceptance.
 
 MFT-019: authorized scope; brief prepared; research results pending. V0.8 authoritative.
+
+MFT-019 first tranche merged PR #35 by PI authorization, integration only. Tranche II proposed: 360 synthetic recovery fits, 50 boundary hits, no empirical observations. V0.8 unchanged. Full reproduction, matched profile comparisons, literature and independent review outstanding.
