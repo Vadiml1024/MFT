@@ -1,0 +1,2 @@
+# Verification pass
+Same-session. PASS accounting and subset bound by summing eligible capacities. PASS executed V8 audit: 230,406 checks, 1,152 runs, 46,080 periods. PASS common mean capacity and per-period service conservation. PASS inaccessible recipient deficit 80. NOT RUN independent implementation, Node wrapper, paired uncertainty, maximum-flow benchmark, external literature or empirical validation. No independent review claimed.
