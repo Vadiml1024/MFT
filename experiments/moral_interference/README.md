@@ -1,0 +1,2 @@
+# Synthetic audit
+Run with Node.js: node experiments/moral_interference/audit.mjs from repository root. No dependencies or random seeds. The audit function was executed in V8; Node wrapper not separately run. results.json records actual output. Tests cover uniform harmonic power, one path graph final-state superposition and convergence, two-node phase locking and a care deficit counterexample. No human data.
