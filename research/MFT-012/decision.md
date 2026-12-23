@@ -1,0 +1,2 @@
+# PI decision request
+Request permission to integrate provisional MFT-012 research artifacts after review (not granted by this document). Do not merge automatically. Do not amend V0.6 or accept foundational claims. Consider follow-up matched comparative audit and primary literature review before consolidation MFT-014; MFT-013 scope still pending. Decide whether to approve separate consolidation brief. Independent specialist review, empirical validation and priority claims outstanding. Preserve negative results and all previous objections.
