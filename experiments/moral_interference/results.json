@@ -1,0 +1,24 @@
+{
+  "checks": 88,
+  "maxUniformPowerError": 1.4210854715202004e-14,
+  "superposition": 8.049116928532385e-16,
+  "convergence": 1.3766210393839629e-11,
+  "phase": [
+    {
+      "mismatch": 0.2,
+      "delta": 0.1001674211615591,
+      "residual": 1.3877787807814457e-15
+    },
+    {
+      "mismatch": 1,
+      "delta": 0.5235987755982925,
+      "residual": 1.1102230246251565e-14
+    },
+    {
+      "mismatch": 2.2,
+      "delta": 89.7671939031726,
+      "residual": 0.25349258844612055
+    }
+  ],
+  "seed": null
+}
