@@ -1,0 +1,5 @@
+# MFT-015 — Independent verification protocol
+
+Draft, 2026-12-23. Source 8b9381b274ec5d837dac80b3b3b63067398e38. V0.6 authoritative. No foundational approval. Same-session role passes only.
+
+Freeze commit, environment and inputs. Independent reviewer receives brief and input without conclusions initially. Record OS, Node/Python versions, commands, hashes, exit codes, stdout/stderr. Execute all historical scripts; compare outputs at documented tolerance; retain failures. Independently implement tier order with strict coordinate witness; enumerate gate completions for multiple unknowns and worlds. Mutation tests: reversed comparator, equality, invalid shape, omitted plans, changed deficits, correlated evidence. Reproduce care flow via max-flow/brute force, ledger by event reconstruction, waves via spectral solution. Held-out nonbinary tiers and preregistered seeds. Separate normative and computational reviewers. No unexplained discrepancy and explicit PI adjudication required. Not executed independently.
