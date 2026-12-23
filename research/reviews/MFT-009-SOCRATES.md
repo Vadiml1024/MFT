@@ -1,0 +1,2 @@
+# Critical pass
+Same-session. High: local comparator has narrower access; do not infer ethical superiority. High: aggregate deficit masks distant dependent; report recipient 11 separately. High: rights and voluntary capacity stipulated, not validated. Medium: bridge free, stock exogenous, no strategic feedback; no policy or endogenous equilibrium claim. Medium: repeated radii duplicate some runs; no significance claim. Full MFT integration deferred. Verdict provisional only.
