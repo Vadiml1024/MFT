@@ -17,5 +17,8 @@ All entries are proposed unless the PI records approval. GitHub Issues track dis
 | MFT-011 | Pregnancy, moral emergence and bodily sovereignty | LOGOS | Conditional analyses and explicit unresolved premises; no clinical or policy decision tool. |
 | MFT-012 | MFT versus competing ethical theories | SOCRATES | Balanced comparative review and strongest objections, with verified sources. |
 
+| MFT-013 | Artificial moral agents | DIRECTOR | Proposed scope; separate PI approval pending. |
+| MFT-014 | Theoretical consolidation and candidate V0.7 | DIRECTOR | Scope authorized; candidate specification, traceability, audit and decision request. |
+
 ## Dependencies
 MFT-001 establishes normative rules for stress tests. MFT-002 and MFT-004 establish mathematical baselines. MFT-003 and MFT-005 require approved empirical protocols. MFT-006 and MFT-007 can begin with synthetic calculations; MFT-009 depends on explicit care accounting and validated or swept parameters. MFT-012 can challenge any stage. No participant recruitment is authorized by this backlog.
