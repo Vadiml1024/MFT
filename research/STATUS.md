@@ -1,5 +1,5 @@
 # Research status — 2026-12-23
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–29. No empirical validation established by these records.
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–30. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -24,4 +24,4 @@ MFT-015 integrated through PR #28 by explicit PI authorization; integration only
 
 MFT-016: first tranche merged #29 by explicit PI authorization (integration only). Exact MFT-015 Node reproduction matched. Pointwise certificate theorem and finite audit (596977 fixtures, 347202 certified comparisons, zero mismatches). Other historical runs, continuous solver, matched comparisons and independent review outstanding. No foundational acceptance.
 
-MFT-016 second tranche: provisional integration pending; exact rational one-dimensional affine certification, 15625 scalar cases plus nine named fixtures, no mismatches; ten historical V8 audit outputs exactly matched stored JSON, six further audits rerun with reported figures reproduced. Native runtime reproduction, multidimensional implementation, matched comparisons and independent review remain outstanding. V0.6 unchanged.
+MFT-016 second tranche: merged #30 by PI authorization (integration only); exact rational one-dimensional affine certification, 15625 scalar cases plus nine named fixtures, no mismatches; ten historical V8 audit outputs exactly matched stored JSON, six further audits rerun with reported figures reproduced. Native runtime reproduction, multidimensional implementation, matched comparisons and independent review remain outstanding. V0.6 unchanged.
