@@ -1,0 +1,2 @@
+# PI decision request — second tranche
+First tranche integrated #29 by explicit PI authorization. Recommend integration of second tranche only after review. Exact one-dimensional affine solver and scalar oracle audit; historical V8 reruns recorded with limitations. Do not infer foundational acceptance, B9 adoption, V0.8 promotion or deployment. Next: actual native runtime reproduction, exact multidimensional solver, matched comparative experiments, primary literature and independent review. Preserve all earlier objections.
