@@ -1,0 +1,5 @@
+# MFT-015 — Reproducibility report
+
+Draft, 2026-12-23. Source 8b9381b274ec5d837dac80b3b3b63067398e38. V0.6 authoritative. No foundational approval. Same-session role passes only.
+
+Historical PR records and selected scripts inspected, historical scripts not rerun. Preserve reported results and adverse findings. New V8 execution: exact scenarios 4096, certified 2252, comparisons 2252, failures 0; finite uncertainty sets 18496, certified 1984, comparisons 7936, failures 0. No seed; runtime version not exposed. Shared comparator in certificate and frontier makes tests partly definitional. Finite sets unordered pairs with repetition of 16 binary two-tier vectors. No continuous intervals or multiple unknowns in new audit. Node wrapper supplied but not executed here. Independent oracle and actual historical wrapper runs outstanding.
