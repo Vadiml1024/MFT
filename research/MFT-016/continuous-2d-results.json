@@ -1,0 +1,57 @@
+{
+  "lines": 19,
+  "cases": 6859,
+  "certified": 717,
+  "rejected": 6142,
+  "mismatches": 0,
+  "badWitness": 0,
+  "maxProbes": 99,
+  "fixtureFailures": 0,
+  "named": [
+    {
+      "id": "switching2D",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "isolatedEquality",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "edgeEquality",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "cornerEquality",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "emptyP",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "emptyU",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "multiUnknown",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "lowerTier",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "id": "incomparable",
+      "expected": false,
+      "actual": false
+    }
+  ]
+}
