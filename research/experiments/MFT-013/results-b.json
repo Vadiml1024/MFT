@@ -1,0 +1,15 @@
+{
+  "cases": 1728,
+  "strictResolved": 412,
+  "relevantResolved": 646,
+  "recovered": 234,
+  "unsafe": 0,
+  "completionChecks": 946,
+  "unknownRelevant": 976,
+  "checks": 6152,
+  "adverse": {
+    "correlatedFalseEvidencePasses": true,
+    "fallbackMayRemainUnresolved": true
+  },
+  "fixture": "three plans; 3 gate labels each; 4 two-person essential vectors each; exact known deficits"
+}
