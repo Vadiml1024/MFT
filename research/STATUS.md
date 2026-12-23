@@ -1,5 +1,5 @@
 # Research status — 2026-12-23
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–23 and MFT-011 branch artifacts. No empirical validation established by these records.
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–24. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -12,7 +12,7 @@ Merged is not synonymous with PI acceptance or empirical validation. Source: mer
 | MFT-008 | Working paper 008; 9,186 synthetic assertions | merged #21 | decision pending |
 | MFT-009 | Working paper 009; 230,406 synthetic assertions | merged #22 | decision pending |
 | MFT-010 | Working paper 010; 2115 synthetic assertions | merged #23 | decision pending |
-| MFT-011 | Working paper 011; 2821 synthetic assertions | submitted for review | decision pending |
+| MFT-011 | Working paper 011; 2821 synthetic assertions | merged #24 | decision pending |
 | MFT-012 | Comparative theories | proposed | pending |
 | MFT-013 | Artificial moral agents brief | proposal merged #19 | scope approval pending |
-Next proposed cycle: MFT-012, subject to PI review of MFT-011. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
+Next proposed cycle: MFT-012, subject to PI scope authorization. MFT-011 integration confirmed; formal acceptance remains pending. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
