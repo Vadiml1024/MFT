@@ -1,5 +1,5 @@
 # Research status — 2026-12-23
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–24. No empirical validation established by these records.
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–25. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -13,6 +13,6 @@ Merged is not synonymous with PI acceptance or empirical validation. Source: mer
 | MFT-009 | Working paper 009; 230,406 synthetic assertions | merged #22 | decision pending |
 | MFT-010 | Working paper 010; 2115 synthetic assertions | merged #23 | decision pending |
 | MFT-011 | Working paper 011; 2821 synthetic assertions | merged #24 | decision pending |
-| MFT-012 | Working paper 012; 8,748 synthetic assertions; comparative draft | submitted for review (branch) | decision pending |
+| MFT-012 | Working paper 012; 8,748 synthetic assertions; comparative draft | merged #25 | decision pending |
 | MFT-013 | Artificial moral agents brief | proposal merged #19 | scope approval pending |
-MFT-012 scope authorized; provisional package prepared for PR review. Primary literature, stronger matched comparisons and independent verification outstanding. MFT-011 integration confirmed; formal acceptance remains pending. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
+MFT-012 integration authorized and merged through PR #25; formal acceptance remains pending. Proposed next cycle: MFT-014 theoretical consolidation, subject to PI scope authorization. Primary literature, stronger matched comparisons and independent verification outstanding. MFT-011 integration confirmed; formal acceptance remains pending. Update this register after integration and recorded PI decisions; preserve distinction between analytical, synthetic and empirical evidence.
