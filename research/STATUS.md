@@ -1,5 +1,5 @@
 # Research status — 2026-12-23
-Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–28. No empirical validation established by these records.
+Merged is not synonymous with PI acceptance or empirical validation. Source: merged PR history #13–29. No empirical validation established by these records.
 | ID | Research artifact | Integration | Formal acceptance |
 |---|---|---|---|
 | MFT-001 | Working paper 002 | merged #14 | not verified |
@@ -22,4 +22,4 @@ MFT-015 scope authorized; foundational acceptance deferred recommendation. V0.6 
 
 MFT-015 integrated through PR #28 by explicit PI authorization; integration only, not foundational acceptance. V0.7 and V0.8 remain candidates; independent reproduction and primary-literature review outstanding.
 
-MFT-016: first tranche scope authorized; PR integration pending. Exact MFT-015 Node reproduction matched. Pointwise certificate theorem and finite audit (596977 fixtures, 347202 certified comparisons, zero mismatches). Other historical runs, continuous solver, matched comparisons and independent review outstanding. No foundational acceptance.
+MFT-016: first tranche merged #29 by explicit PI authorization (integration only). Exact MFT-015 Node reproduction matched. Pointwise certificate theorem and finite audit (596977 fixtures, 347202 certified comparisons, zero mismatches). Other historical runs, continuous solver, matched comparisons and independent review outstanding. No foundational acceptance.
