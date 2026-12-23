@@ -1,0 +1,160 @@
+{
+  "checks": 230406,
+  "rows": [
+    {
+      "bridge": false,
+      "r": 0.5,
+      "local": {
+        "total": 122.765625,
+        "worst": 80,
+        "isolated": 80,
+        "used": 134.78125,
+        "available": 292.484375
+      },
+      "equal": {
+        "total": 89.828125,
+        "worst": 80,
+        "isolated": 80,
+        "used": 167.71875,
+        "available": 292.484375
+      },
+      "field": {
+        "total": 89.609375,
+        "worst": 80,
+        "isolated": 80,
+        "used": 167.9375,
+        "available": 292.484375
+      }
+    },
+    {
+      "bridge": false,
+      "r": 2,
+      "local": {
+        "total": 122.765625,
+        "worst": 80,
+        "isolated": 80,
+        "used": 134.78125,
+        "available": 292.484375
+      },
+      "equal": {
+        "total": 89.828125,
+        "worst": 80,
+        "isolated": 80,
+        "used": 167.71875,
+        "available": 292.484375
+      },
+      "field": {
+        "total": 89.609375,
+        "worst": 80,
+        "isolated": 80,
+        "used": 167.9375,
+        "available": 292.484375
+      }
+    },
+    {
+      "bridge": false,
+      "r": 8,
+      "local": {
+        "total": 122.765625,
+        "worst": 80,
+        "isolated": 80,
+        "used": 134.78125,
+        "available": 292.484375
+      },
+      "equal": {
+        "total": 89.828125,
+        "worst": 80,
+        "isolated": 80,
+        "used": 167.71875,
+        "available": 292.484375
+      },
+      "field": {
+        "total": 89.609375,
+        "worst": 80,
+        "isolated": 80,
+        "used": 167.9375,
+        "available": 292.484375
+      }
+    },
+    {
+      "bridge": true,
+      "r": 0.5,
+      "local": {
+        "total": 122.765625,
+        "worst": 80,
+        "isolated": 80,
+        "used": 134.78125,
+        "available": 292.484375
+      },
+      "equal": {
+        "total": 29.109375,
+        "worst": 12.875,
+        "isolated": 4.734375,
+        "used": 228.4375,
+        "available": 292.484375
+      },
+      "field": {
+        "total": 28.5,
+        "worst": 17.828125,
+        "isolated": 17.578125,
+        "used": 229.046875,
+        "available": 292.484375
+      }
+    },
+    {
+      "bridge": true,
+      "r": 2,
+      "local": {
+        "total": 122.765625,
+        "worst": 80,
+        "isolated": 80,
+        "used": 134.78125,
+        "available": 292.484375
+      },
+      "equal": {
+        "total": 29.109375,
+        "worst": 12.875,
+        "isolated": 4.734375,
+        "used": 228.4375,
+        "available": 292.484375
+      },
+      "field": {
+        "total": 28.5,
+        "worst": 17.40625,
+        "isolated": 17.03125,
+        "used": 229.046875,
+        "available": 292.484375
+      }
+    },
+    {
+      "bridge": true,
+      "r": 8,
+      "local": {
+        "total": 122.765625,
+        "worst": 80,
+        "isolated": 80,
+        "used": 134.78125,
+        "available": 292.484375
+      },
+      "equal": {
+        "total": 29.109375,
+        "worst": 12.875,
+        "isolated": 4.734375,
+        "used": 228.4375,
+        "available": 292.484375
+      },
+      "field": {
+        "total": 28.015625,
+        "worst": 11.78125,
+        "isolated": 11.09375,
+        "used": 229.53125,
+        "available": 292.484375
+      }
+    }
+  ],
+  "seeds": [
+    1,
+    64
+  ],
+  "periods": 40
+}
