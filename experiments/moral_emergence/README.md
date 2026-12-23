@@ -1,0 +1,2 @@
+# Abstract deterministic audit
+Run `node audit.mjs` (no dependencies). Function body executed in V8; Node wrapper not separately run. No clinical inputs, gestational ages, patients, randomness or human data. Bodily-use fixture tests stipulated labels, not moral truth or abortion permissibility. Profile counts are combinatorial. See working paper and reviews.

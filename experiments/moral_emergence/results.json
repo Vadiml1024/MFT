@@ -1,0 +1,10 @@
+{
+  "profiles": 363,
+  "ambiguous": 353,
+  "unanimousPass": 5,
+  "unanimousBlock": 5,
+  "bodyCases": 72,
+  "vectorPairs": 81,
+  "incomparable": 18,
+  "checks": 2821
+}
