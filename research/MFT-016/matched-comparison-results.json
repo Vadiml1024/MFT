@@ -1,0 +1,10 @@
+{
+  "cases": 531441,
+  "strict": 0,
+  "fixed": 100409,
+  "pointwise": 124609,
+  "robustPluralist": 124609,
+  "mismatches": 0,
+  "unsafe": 0,
+  "commonEmpty": 35378
+}
