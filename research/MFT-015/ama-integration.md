@@ -1,0 +1,5 @@
+# MFT-015 — Artificial Moral Agent specification
+
+Draft, 2026-12-23. Source 8b9381b274ec5d837dac80b3b3b63067398e38. V0.6 authoritative. No foundational approval. Same-session role passes only.
+
+No actuator or deployment. Pipeline: provenance/authority/consent -> gate -> duty tier -> optional comparable ranking -> remainder/oversight. Inputs complete plans including omission and handoff, stable claim IDs and legitimate capacities, premise models. Strict UNKNOWN default; relevance experimental, never select unknown. Assess delay and fallback separately. Implemented WP013: synthetic gate/frontier, scope expiry/revocation, trusted-root corroboration, supplied allocation validation, partial ledger, shutdown label. Not implemented: actual authentication, truth inference, distributed resource locking, cross-ledger conservation, safe fallback, real shutdown or corrigibility. Correlated false evidence passes. Proposed scoped delegation and authenticated revocation, audit IDs, source-dependence analysis, human review and safe handoff. Artificial status open.

@@ -1,0 +1,10 @@
+{
+  "cases": 4096,
+  "certified": 2252,
+  "comparisons": 2252,
+  "failures": 0,
+  "intervalCases": 18496,
+  "intervalCertified": 1984,
+  "intervalComparisons": 7936,
+  "intervalFailures": 0
+}

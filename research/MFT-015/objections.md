@@ -1,0 +1,5 @@
+# MFT-015 — Objection register
+
+Draft, 2026-12-23. Source 8b9381b274ec5d837dac80b3b3b63067398e38. V0.6 authoritative. No foundational approval. Same-session role passes only.
+
+Critical: recognition/entitlement, unapproved bridges, false correlated evidence and registry compromise, incomplete actions and changing duties, harmful delay and unsafe fallback, real shutdown/corrigibility, independent review absent. Major: distant vulnerability, fixed-weight equivalence, distance/concern double counting, cross-ledger conservation, coupled resources and races, rival wave mechanisms, entropy misuse, institutional legitimacy and complementarity, weak comparator proxies, originality and empirical validity. New counterexample p=0,u=1 before information; p=2,u=1 after. Known passing plans can also exchange deficit rankings across worlds even if unknowns irrelevant. Preserve all original objections; none closed.
