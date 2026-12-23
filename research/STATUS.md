@@ -21,3 +21,5 @@ MFT-014 integrated through PR #26; candidate V0.7 approval pending. MFT-013 inte
 MFT-015 scope authorized; foundational acceptance deferred recommendation. V0.6 authoritative.
 
 MFT-015 integrated through PR #28 by explicit PI authorization; integration only, not foundational acceptance. V0.7 and V0.8 remain candidates; independent reproduction and primary-literature review outstanding.
+
+MFT-016: first tranche scope authorized; PR integration pending. Exact MFT-015 Node reproduction matched. Pointwise certificate theorem and finite audit (596977 fixtures, 347202 certified comparisons, zero mismatches). Other historical runs, continuous solver, matched comparisons and independent review outstanding. No foundational acceptance.
