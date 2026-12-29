@@ -37,3 +37,6 @@ MFT-018: merged PR #33 by PI authorization on 2026-12-23. Publication-level audi
 MFT-019: authorized scope; brief prepared; research results pending. V0.8 authoritative.
 
 MFT-019 first tranche merged PR #35 by PI authorization, integration only. Tranche II proposed: 360 synthetic recovery fits, 50 boundary hits, no empirical observations. V0.8 unchanged. Full reproduction, matched profile comparisons, literature and independent review outstanding.
+
+
+MFT-019 tranche II integration confirmed via merged PR #36 on current main snapshot a7e7bc084fda8c734da1a061ede665656dcc8e23; prior status was stale. Tranche III proposed (not merged): exact cancellation tests, scalar collision and conditional identification results, 124 synthetic datasets / 496 matched-information fits, full fit records, provisional WP019 and PI decision request. Zero empirical observations; no foundational changes. Historical reproduction, full primary literature audit, empirical scale validation, raw data access and external review remain outstanding. V0.8 authoritative.
