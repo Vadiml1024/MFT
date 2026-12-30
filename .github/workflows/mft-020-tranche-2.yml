@@ -1,8 +1,6 @@
 name: MFT-020 tranche II bounded audit
 on:
-  push:
-    branches: [research/mft-020-tranche-2]
-    paths: [.github/workflows/mft-020-tranche-2.yml]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -24,27 +22,7 @@ jobs:
           test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
           test "$(git hash-object research/STATUS-before-MFT020-II.md)" = 8c6aa65d7f92fe3379f124f064419a66862f9729
           test "$(git hash-object research/MFT-020/README-tranche-1.md)" = 66273237d2f99d8f690540755e08d03188cce26b
-      - name: Restore exact aggregate archive and recompute summary arithmetic
+      - name: Verify archived aggregates and artificial tests only
         run: |
-          python3.12 source/research/MFT-020/decode_results_ii.py > archive-verification.json
-          cat archive-verification.json
-          (cd source/research/MFT-020 && python3.12 -m unittest -v test_observation_model.py) > software-verification.txt 2>&1
-          cat software-verification.txt
-      - name: Package research documents, source and aggregate results only
-        run: |
-          mkdir -p packet/research/working_papers packet/theory
-          cp -R source/research/MFT-020 packet/research/
-          cp source/research/working_papers/MFT-020.md source/research/working_papers/MFT-020-tranche-2.md packet/research/working_papers/
-          cp source/research/STATUS.md source/research/STATUS-before-MFT020-II.md packet/research/
-          cp source/theory/BASELINE.md packet/theory/
-          cp archive-verification.json software-verification.txt packet/
-          printf 'MFT-020 Tranche II review packet\nSource snapshot: %s\nContains research documents, code and aggregate outputs only. No raw participant records.\nRestore result archive: python research/MFT-020/decode_results_ii.py\nMain paper: research/working_papers/MFT-020-tranche-2.md\n' "$GITHUB_SHA" > packet/README.txt
-          find packet -type d -name __pycache__ -prune -exec rm -r {} +
-          (cd packet && find . -type f ! -name SHA256SUMS -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS)
-      - name: Retain verified review packet
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: mft-020-ii-review-packet
-          path: packet/*
-          if-no-files-found: error
-          retention-days: 30
+          python3.12 source/research/MFT-020/decode_results_ii.py
+          (cd source/research/MFT-020 && python3.12 -m unittest -v test_observation_model.py)
