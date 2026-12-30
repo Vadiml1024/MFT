@@ -37,7 +37,7 @@ def main() -> None:
             source = raw.decode('utf-8-sig', errors='strict')
             continue
         with pd.io.stata.StataReader(io.BytesIO(raw), convert_categoricals=False) as reader:
-            report['value_labels'] = reader.value_labels()
+            report['value_labels'] = {str(name): {str(k): str(v) for k, v in labels.items()} for name, labels in reader.value_labels().items()}
             frame = reader.read()
         report['rows'] = len(frame)
         report['participants_sid'] = int(frame['sid'].nunique())
