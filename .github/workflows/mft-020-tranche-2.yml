@@ -9,11 +9,7 @@ jobs:
   audit:
     if: github.event.repository.private == false
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    env:
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
+    timeout-minutes: 3
     steps:
       - name: Fetch exact public source snapshot
         env:
@@ -25,23 +21,13 @@ jobs:
           git fetch --depth=1 origin "$SNAPSHOT"
           git checkout --detach FETCH_HEAD
           git rev-parse HEAD
-          git hash-object theory/BASELINE.md research/MFT-020/empirical_ii.py research/MFT-020/protocol-ii-frozen.md
-      - name: Install pinned binary analysis dependencies without cache
-        run: |
-          python3.12 -m venv .venv
-          .venv/bin/python -m pip install --only-binary=:all: --no-cache-dir --timeout 30 --retries 1 numpy==2.1.3 pandas==2.2.3 scipy==1.15.3 statsmodels==0.14.6 patsy==1.0.2 packaging==25.0 python-dateutil==2.9.0.post0 pytz==2025.2 tzdata==2025.2 six==1.17.0
-          .venv/bin/python -m pip freeze > empirical-ii-environment.txt
-      - name: Test likelihood contracts and execute approved frozen analysis
-        run: |
-          (cd source/research/MFT-020 && "$GITHUB_WORKSPACE/.venv/bin/python" -m unittest -v test_observation_model.py)
-          .venv/bin/python source/research/MFT-020/empirical_ii.py --run
-      - name: Retain aggregate results only, never raw observations
-        if: always()
+          git hash-object theory/BASELINE.md research/MFT-020/extract_blank_instruments.py
+      - name: Extract public blank instrument images only
+        run: python3.12 source/research/MFT-020/extract_blank_instruments.py
+      - name: Retain blank instruments, never participant records
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: mft-020-ii-aggregate-results
-          path: |
-            empirical-ii-results.json
-            empirical-ii-environment.txt
-          if-no-files-found: warn
+          name: mft-020-ii-blank-instruments
+          path: blank-instruments/*
+          if-no-files-found: error
           retention-days: 30
