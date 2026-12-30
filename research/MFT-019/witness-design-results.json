@@ -1,0 +1,273 @@
+{
+  "seeds": [
+    19061,
+    19062,
+    19063
+  ],
+  "candidateCount": 15625,
+  "old": [
+    [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      3,
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      2,
+      4,
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      3,
+      4,
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      2,
+      3,
+      1,
+      3,
+      4
+    ]
+  ],
+  "selected": [
+    [
+      0,
+      2,
+      1,
+      2,
+      4,
+      3
+    ],
+    [
+      0,
+      4,
+      2,
+      0,
+      4,
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      0,
+      1,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      4,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      0,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      4,
+      0,
+      1,
+      3
+    ]
+  ],
+  "summaries": {
+    "development": {
+      "old": {
+        "tables": 24,
+        "strict": 2,
+        "weak": 6,
+        "strictTie": 2
+      },
+      "selected": {
+        "tables": 24,
+        "strict": 10,
+        "weak": 11,
+        "strictTie": 2
+      },
+      "exhaustive": {
+        "tables": 24,
+        "strict": 19,
+        "weak": 23,
+        "strictTie": 18
+      }
+    },
+    "holdout": {
+      "old": {
+        "tables": 48,
+        "strict": 5,
+        "weak": 9,
+        "strictTie": 1
+      },
+      "selected": {
+        "tables": 48,
+        "strict": 3,
+        "weak": 10,
+        "strictTie": 3
+      },
+      "exhaustive": {
+        "tables": 48,
+        "strict": 38,
+        "weak": 45,
+        "strictTie": 44
+      }
+    },
+    "additiveControls": {
+      "old": {
+        "tables": 24,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "selected": {
+        "tables": 24,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "exhaustive": {
+        "tables": 24,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      }
+    }
+  },
+  "namedSummary": {
+    "additive": {
+      "old": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "selected": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "exhaustive": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "counts": {
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      }
+    },
+    "multiplicative": {
+      "old": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "selected": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "exhaustive": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "counts": {
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      }
+    },
+    "monotoneInteraction": {
+      "old": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "selected": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "exhaustive": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 1,
+        "strictTie": 1
+      },
+      "counts": {
+        "strict": 0,
+        "weak": 12,
+        "strictTie": 3
+      }
+    },
+    "contextReversal": {
+      "old": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 0,
+        "strictTie": 0
+      },
+      "selected": {
+        "tables": 1,
+        "strict": 0,
+        "weak": 1,
+        "strictTie": 0
+      },
+      "exhaustive": {
+        "tables": 1,
+        "strict": 1,
+        "weak": 1,
+        "strictTie": 1
+      },
+      "counts": {
+        "strict": 549,
+        "weak": 1210,
+        "strictTie": 202
+      }
+    }
+  },
+  "empirical_observations": 0
+}
