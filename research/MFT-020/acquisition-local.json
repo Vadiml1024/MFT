@@ -1,0 +1,26 @@
+{
+  "dataset": "k2pj67kvzf",
+  "version_requested": 2,
+  "doi": "10.17632/k2pj67kvzf.2",
+  "utc": "2026-12-30T11:08:22.188518+00:00",
+  "python": "3.13.5",
+  "purpose": "acquisition and schema only; no model fitting",
+  "raw_rows_published": 0,
+  "models_fitted": 0,
+  "attempts": [
+    {
+      "url": "https://data.mendeley.com/public-api/datasets/k2pj67kvzf?version=2",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "url": "https://api.data.mendeley.com/datasets/k2pj67kvzf?version=2",
+      "status": "failed",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  ],
+  "files": [],
+  "status": "BLOCKED_METADATA_ACQUISITION"
+}

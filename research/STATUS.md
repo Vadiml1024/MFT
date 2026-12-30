@@ -1,3 +1,21 @@
+# Research status — current checkpoint 2026-12-30
+
+**Authoritative reference: MFT V0.8**, baseline blob `dccc756af2f0b805f7e1f604e325034329dae04e`, promotion decision [2026-12-23](../theory/decisions/2026-12-23-V0.8.md). Strict UNKNOWN remains default; decision-relevant uncertainty certificates remain experimental. No V0.9 promotion, new human study or blanket acceptance of claims.
+
+## Current integration and empirical-readiness reconciliation
+
+Verified main at initialization: `5307b19840a017bba415bc3383a37bbe49a46990`. MFT-001–018 and MFT-019 tranches I–V are integrated; #35–39 are merged. In particular, the historical tranche-V proposal below is superseded by merged PR #39. MFT-019 VI is in **open, unmerged PR #40**, head `6e68c8fda19e22860bebee28b52bb6dd002646c8`; a same-session COMMENT review recommends provisional integration subject to explicit PI authorization. No merge performed.
+
+**MFT-020 tranche I — proposed research integration:** [brief](briefs/MFT-020.md), [packet](MFT-020/README.md), [WP020](working_papers/MFT-020.md), [PI decision](MFT-020/review-and-decision.md). Branch `research/mft-020-tranche-1` starts independently from current main and references, but does not silently integrate, #40. Programme/secondary-analysis approval remains pending. Public discovery/acquisition and static preparation were undertaken under the continuation instruction.
+
+**Actual new result:** Booysen V2 Stata data and analysis script acquired in completed public-runner execution, licence and SHA-256 recorded. Parsed release: 791 tasks, 55 fields, 113 participants; grouping and source selection checked, with 642 eligible tasks from 107 people. All 22 all-A tasks are retained; 44 further retained zero crossovers are distinct. Source codebook/script inspected; unknown proximity, endpoint coding, outcome-derived subject controls and full-sample index hazards recorded. These are acquired-data provenance/structure findings, **not an MFT behavioral effect estimate or validation**. No raw participant records published; no behavioral models fitted.
+
+Reproducible acquisition/static inspection scripts, draft interval-likelihood/grouping utilities and eleven passed artificial unit tests are supplied. Local DNS and two cloud software failures are preserved alongside two successful runs. The acquisition workflow is manual-only; no recurring monitoring. Source regression reproduction, complete estimator/optimizer/inference, frozen analysis protocol, secondary-use/privacy determination, external review, transportability, pilot power/ethics and full historical re-audit remain open. Live Pages verification failed through the available web route; no deployment change claimed.
+
+Historical 'zero empirical observations' and V0.6 labels below describe their original cycles. They are retained, not rewritten, and do not override this current checkpoint. Integration is distinct from foundational acceptance, empirical validation and authorization to conduct human research.
+
+---
+
 # Research status — 2026-12-23
 
 **Latest PI decision:** V0.8 approved as reference specification, effective following merge of PR #34. V0.7 consolidation inherited; V0.6 historical. Earlier entries below preserve their status at the time of each cycle, not current baseline authority. Individual claims and experimental overlay remain subject to review. [Decision](../theory/decisions/2026-12-23-V0.8.md).

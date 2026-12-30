@@ -1,0 +1,16 @@
+test_grouping_rejects_missing_or_too_few (test_observation_model.Contracts.test_grouping_rejects_missing_or_too_few) ... ok
+test_half_weight_and_nested_families (test_observation_model.Contracts.test_half_weight_and_nested_families) ... ok
+test_interior_and_top_bounds (test_observation_model.Contracts.test_interior_and_top_bounds) ... ok
+test_invalid_is_not_zero (test_observation_model.Contracts.test_invalid_is_not_zero) ... ok
+test_invalid_likelihood (test_observation_model.Contracts.test_invalid_likelihood) ... ok
+test_log_likelihood_tail_stability (test_observation_model.Contracts.test_log_likelihood_tail_stability) ... ok
+test_merge_zero_identity (test_observation_model.Contracts.test_merge_zero_identity) ... ok
+test_normalization_and_nonnegative (test_observation_model.Contracts.test_normalization_and_nonnegative) ... ok
+test_ordinary_cdf_agreement (test_observation_model.Contracts.test_ordinary_cdf_agreement) ... ok
+test_participant_grouping (test_observation_model.Contracts.test_participant_grouping) ... ok
+test_zero_ambiguity (test_observation_model.Contracts.test_zero_ambiguity) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK
