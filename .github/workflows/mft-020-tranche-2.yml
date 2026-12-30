@@ -1,0 +1,26 @@
+name: MFT-020 tranche II bounded audit
+on:
+  push:
+    branches: [research/mft-020-tranche-2]
+    paths: [.github/workflows/mft-020-tranche-2.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Fetch exact public source snapshot
+        env:
+          SNAPSHOT: ${{ github.sha }}
+        run: |
+          git init source
+          cd source
+          git remote add origin https://github.com/Vadiml1024/MFT.git
+          git fetch --depth=1 origin "$SNAPSHOT"
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+          git hash-object theory/BASELINE.md research/MFT-020/prepare_ii.py
+      - name: Read public blank instruments and article tables only
+        run: python3.12 source/research/MFT-020/prepare_ii.py
