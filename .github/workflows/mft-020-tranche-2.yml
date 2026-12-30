@@ -1,0 +1,28 @@
+name: MFT-020 tranche II bounded audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Fetch exact public source snapshot
+        env:
+          SNAPSHOT: ${{ github.sha }}
+        run: |
+          git init source
+          cd source
+          git remote add origin https://github.com/Vadiml1024/MFT.git
+          git fetch --depth=1 origin "$SNAPSHOT"
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+          test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
+          test "$(git hash-object research/STATUS-before-MFT020-II.md)" = 8c6aa65d7f92fe3379f124f064419a66862f9729
+          test "$(git hash-object research/MFT-020/README-tranche-1.md)" = 66273237d2f99d8f690540755e08d03188cce26b
+      - name: Verify archived aggregates and artificial tests only
+        run: |
+          python3.12 source/research/MFT-020/decode_results_ii.py
+          (cd source/research/MFT-020 && python3.12 -m unittest -v test_observation_model.py)
