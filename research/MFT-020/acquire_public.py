@@ -100,6 +100,18 @@ def audit(dataset: str, version: int) -> dict:
         report['status'] = 'BLOCKED_UNVERIFIED_LICENCE'
         return report
     entries = metadata.get('files', [])
+    if not entries:
+        listing_url = (f'https://data.mendeley.com/public-api/datasets/{dataset}'
+                       f'/files?folder_id=root&version={version}')
+        try:
+            raw, host = read_public(listing_url)
+            entries = json.loads(raw)
+            report['file_listing'] = {'url': listing_url, 'bytes': len(raw),
+                                      'sha256': digest(raw), 'response_host': host}
+        except Exception as exc:
+            report['status'] = 'BLOCKED_FILE_LISTING'
+            report['file_listing_error'] = type(exc).__name__ + ': ' + str(exc)[:240]
+            return report
     if not isinstance(entries, list):
         report['status'] = 'BLOCKED_FILE_SCHEMA'
         return report
@@ -128,6 +140,13 @@ def audit(dataset: str, version: int) -> dict:
                     result['schema_error'] = type(exc).__name__ + ': ' + str(exc)[:240]
             else:
                 result['script_line_count'] = len(raw.splitlines())
+                # Commands only, not script strings or embedded data.
+                commands = {}
+                for line in raw.decode('utf-8', errors='replace').splitlines():
+                    m = re.match(r'^\s*(regress|reg|qreg|sqreg|mca|recode|drop|keep|merge|reshape|generate|gen|replace|tabulate|tab|ttest)\b', line)
+                    if m:
+                        commands[m.group(1)] = commands.get(m.group(1), 0) + 1
+                result['script_command_counts'] = commands
                 result['script_not_executed'] = True
             del raw
         except Exception as exc:
