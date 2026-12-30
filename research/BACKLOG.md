@@ -1,3 +1,37 @@
+# Research backlog — current priorities (30 December 2026)
+
+MFT V0.8 remains authoritative. MFT-001–020 II are integrated as research, not blanket claim acceptance. Strict UNKNOWN remains the default; uncertainty certificates remain experimental. See [status](STATUS.md), [WP020 II](working_papers/MFT-020-tranche-2.md) and [PR #42](https://github.com/Vadiml1024/MFT/pull/42).
+
+## Recommended next work — proposed, not authorized by this backlog
+
+| Priority / ID | Assignment | Lead | Deliverable / exit gate |
+|---|---|---|---|
+| P0 / MFT-020 III-A | Independent statistical and code review | VERITAS | External review of likelihood, folds, bootstrap, selection and archived results; distinguish same-session checks from independent review. |
+| P0 / MFT-020 III-B | Original-study discrepancy | POLIS | Investigate 43.277 versus published 42.277; native Stata reproduction where feasible, MCA provenance and quantile uncertainty; preserve unresolved mismatch if not explained. |
+| P0 / MFT-020 III-C | Frozen sensitivity analysis | POLIS | Prespecify penalties, parameter bounds, grouped splits, observation-model alternatives, selection sensitivity and hierarchical comparators; report failures and uncertainty, no post-hoc rescue. |
+| P1 / MFT-020 IV | External cohort and transportability | ARCHIVIST | Verify dataset access, licence, overlap, measurement compatibility and privacy; freeze matched comparison before fitting; distinguish replication from reuse. |
+| P1 / MFT-019 follow-up | Independent measurement geometry | PSYCHE / AXIOM | Test ordinal and multidimensional alternatives, ratio anchors, cancellation, reliability and correlated errors; no exponent identification without justified scale. |
+| P2 / MFT-020 V | Prospective measurement pilot preparation | PSYCHE | Review-ready instrument, power, consent, privacy and ethics protocol; recruitment requires separate authorization and appropriate approvals. |
+| P2 / MFT-021 (provisional ID) | Normative and decision-architecture stress tests | LOGOS / SOCRATES | Matched conventional rivals, rights safeguards, distant vulnerable recipients, correlated evidence and harmful abstention; no foundational change. |
+
+Recommended sequence: III-A/B/C, then IV; measurement design can proceed in parallel as desk research if authorized. No new empirical fitting, author contact, recruitment, spending or baseline promotion is authorized by this planning update.
+
+## Evidence driving priorities
+
+- Primary Lorentzian minus hyperbolic held-out log loss +0.011278888 nats/task; approximate 95% interval [0.004047319, 0.020476818], crossing the .01 practical margin. Adverse on the tested rank coordinate, not global falsification.
+- Free exponent reaches lower bound in all five folds; exact coordinate equivalence remains unresolved. Large interaction implementation performs poorly.
+- Original-study reproduction fails strict agreement (22/52 within .00051; 51/52 within .001); one material coefficient mismatch remains.
+- 642 tasks from 107 participants are a selected retrospective sample, not a new experiment or a validated moral-distance scale.
+- Preserve all historical objections: rights and dignity independent of distance, distant-recipient harm, correlated false evidence, unsafe inaction, normative bridges, artificial-agent status and unestablished distinctive MFT advantage.
+
+## Integrated research inventory
+
+MFT-001–014: historical assignments below, integrated (including 013A/B). MFT-015: V0.8 foundational review; MFT-016: reproduction and comparative falsification; MFT-017: empirical foundations; MFT-018: empirical infrastructure; MFT-019: six metrology tranches; MFT-020 I: data acquisition and preparation; MFT-020 II: executed retrospective comparison, merged PR #42. Open scientific gates remain even for integrated assignments.
+
+Public explanation: [MFT empirical results](https://vadiml1024.github.io/MFT/MFT_empirical_results.html).
+
+## Historical backlog (preserved verbatim; original proposal statuses superseded)
+
 # Research backlog — initial proposals
 
 All entries are proposed unless the PI records approval. GitHub Issues track discussion and progress; research IDs remain stable regardless of issue number. The first recommended project is [MFT-002](briefs/MFT-002.md).
