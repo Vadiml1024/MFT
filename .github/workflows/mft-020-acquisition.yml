@@ -1,8 +1,6 @@
 name: MFT-020 public acquisition audit
 on:
-  push:
-    branches: [research/mft-020-tranche-1]
-    paths: [.github/workflows/mft-020-acquisition.yml]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
