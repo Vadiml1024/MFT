@@ -1,0 +1,29 @@
+name: MFT-020 public acquisition audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquisition:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch exact public research snapshot
+        env:
+          SNAPSHOT: ${{ github.sha }}
+        run: |
+          git init source
+          cd source
+          git remote add origin https://github.com/Vadiml1024/MFT.git
+          git fetch --depth=1 origin "$SNAPSHOT"
+          git checkout --detach FETCH_HEAD
+          git rev-parse HEAD
+          git hash-object research/MFT-020/acquire_public.py research/MFT-020/inspect_protocol.py
+      - name: Install schema reader without source builds or persistent cache
+        timeout-minutes: 2
+        run: |
+          python3.12 -m venv .venv
+          .venv/bin/python -m pip install --only-binary=:all: --no-cache-dir --timeout 30 --retries 1 pandas==2.2.3 numpy==2.1.3
+      - name: Inspect frozen source and JSON-safe codebook without fitting
+        run: .venv/bin/python source/research/MFT-020/inspect_protocol.py

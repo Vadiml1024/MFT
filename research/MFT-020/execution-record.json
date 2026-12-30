@@ -1,0 +1,48 @@
+{
+  "record_type": "Verified excerpts and summary transcribed from fetched workflow logs; not a byte-for-byte log archive",
+  "date": "2026-12-30",
+  "baseline": "MFT V0.8",
+  "main_snapshot": "5307b19840a017bba415bc3383a37bbe49a46990",
+  "dataset": {
+    "creator": "Booysen, Frederik",
+    "year": 2018,
+    "title": "Altruism premiums in South African University Students",
+    "doi": "10.17632/k2pj67kvzf.2",
+    "version": 2,
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "article_doi": "10.1371/journal.pone.0196175"
+  },
+  "scope": {
+    "raw_provider_files_acquired": 2,
+    "behavioral_models_fitted": 0,
+    "participant_rows_republished": 0,
+    "new_participants_recruited": 0,
+    "external_independent_verification": false
+  },
+  "files": [
+    {"name": "PLoS ONE - altruism premium - revision - new data.dta", "provider_id": "366c6f55-aeec-4604-80e5-41be4b08334f", "bytes": 175780, "sha256": "005626ec7f866d60af1719753d1c9f8ef9f68f97d01ea3a79080bb9601668a45", "rows": 791, "columns": 55},
+    {"name": "PLoS ONE - altruism premium - revision II - do file.do", "provider_id": "ce596780-ac6b-4dca-b305-8987b6e79763", "bytes": 9957, "sha256": "8509bcc1e451ae378252be132057e6c6d4c20c7671dd2b674762d26122c5ba9f", "lines": 114, "executed": false}
+  ],
+  "metadata": {"bytes": 2703, "sha256": "36a607bfe4e29b3c74cb82c32b36e39c8b8b742193d90035636ef2a6deee90ec"},
+  "file_listing": {"bytes": 1496, "sha256": "6d42e07bf7e8be9adf2ecb9a8502562ebac7d4e734024ace35f3afbfd0d0c916"},
+  "runs": [
+    {"run": 52737442110, "job": 163221981181, "snapshot": "37db8f184eff7afdb65a7b6183bb0a29cd95c6cb", "outcome": "failure", "cause": "Metadata acquired; initial code incorrectly expected embedded files; exit 2. Does not demonstrate absent files.", "python": "3.14.4", "url": "https://github.com/Vadiml1024/MFT/actions/runs/52737442110"},
+    {"run": 52739019871, "job": 163227260853, "snapshot": "5bcb650f2c1a236c4091d1b1062555e730a9ced0", "outcome": "success", "acquisition_utc": "2026-12-30T11:19:06.959264+00:00", "python": "3.12.3", "pandas": "2.2.3", "numpy": "2.1.3", "source_blob": "a7a88ff725f9ce63fca79c3b6715ccbc4f07794d", "url": "https://github.com/Vadiml1024/MFT/actions/runs/52739019871"},
+    {"run": 52739522311, "job": 163228952761, "snapshot": "768e02f97eb646bd10747418acd677ffeb417f7a", "outcome": "failure", "cause": "Static codebook JSON serialization rejected NumPy int32 keys; no complete report.", "url": "https://github.com/Vadiml1024/MFT/actions/runs/52739522311"},
+    {"run": 52739779569, "job": 163229791874, "snapshot": "711ac6c756acc4577c3a44111c8728a5fbb773de", "outcome": "success", "audit_utc": "2026-12-30T11:23:56.307970+00:00", "inspection_source_blob": "4639d962f8f50a4b3814b815ea18910637870914", "both_provider_hashes_reverified": true, "url": "https://github.com/Vadiml1024/MFT/actions/runs/52739779569"}
+  ],
+  "verified_static_results": {
+    "participants_sid": 113, "records_per_participant_min": 7, "records_per_participant_max": 7, "pid_unique": true, "id_sid_bijection": true,
+    "primary_subsample_rows": 642, "primary_subsample_participants": 107, "multiple_switch_tasks": 149, "primary_selection_equals_task_switch_zero": true,
+    "task_zero_total": 22, "task_zero_retained": 22, "task_zero_all_have_lower_bound_zero": true, "lower_bound_zero_non_task_zero_in_primary": 44,
+    "crossover_1_grid": [0,10,30,50,70,90,110,130,150,170,190], "crossover_2_grid": [0,20,40,60,80,100,120,140,160,180], "rank_grid": [1,2,5,10,20,50,100],
+    "sd_distance_label_6": "do not know where person lives", "payment_codes": {"1":"no","2":"yes"},
+    "sd_know_labels": {"1":"< 1 year","2":"1-2 years","3":"2-3 years","4":"3-5 years","5":"5-10 years","6":"> 10 years"},
+    "sd_comm_labels": {"1":"daily","2":"a few times a week","3":"once a week","4":"a few times a month","5":"once a month","6":"a few times a year","7":"less frequently","8":"no contact"},
+    "sd_distance_labels": {"1":"we live together","2":"within walking distance","3":"same town/village/city","4":"another town/village/city","5":"another country","6":"do not know where person lives"}
+  },
+  "source_script_review": {"outcome":"crossover_2","selection":"sub_sample_1 == 1","ols":"robust cluster(sid)","quantiles":[0.25,0.5,0.75],"sqreg_reps":1000,"sqreg_explicit_cluster_option_present":false,"subject_outcome_derived_controls":["subject_switch","subject_zero"],"mca_construction_in_deposited_script":false,"random_seed_in_deposited_script":false,"native_stata_execution":false},
+  "local_software_test": {"python":"3.13.5","command":"python -m unittest -v test_observation_model.py","tests":11,"outcome":"passed","fixtures":"artificial deterministic software tests, not empirical observations","output":"observation-tests.txt"},
+  "limitations": ["Raw participant bytes existed in the public runner process, not in this packet or a persistent local archive.","Logs remain at provider URLs and may expire; this JSON preserves selected verified values only.","Source regression results and full original binary choices have not been reproduced or reconstructed.","No acquisition or analysis of alternative datasets.","Public availability and CC BY are not an ethics exemption."]
+}
