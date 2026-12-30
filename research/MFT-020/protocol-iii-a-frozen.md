@@ -1,0 +1,3 @@
+# MFT-020 III-C first bounded execution freeze
+
+Ten one-factor settings: baseline, ridge 0/.001/.1, seeds 2021–2024, radius [.0001,100], amplitude upper 12. All other settings inherited from II. Five grouped folds, H/L matched, 100 planned fits. Record all scores, parameter vectors, diagnostics and failures; no new confidence intervals or multiplicity claims. Baseline must match prior scores within 1e-6 before interpreting sensitivity. No outcome-based changes. Coarsened refit, selection and hierarchical alternatives deferred explicitly. Same source hashes/licence and operational privacy boundary as II; no raw output. No external review claim. Frozen before execution; known II outcomes. Inherited artificial checks run before acquisition.
