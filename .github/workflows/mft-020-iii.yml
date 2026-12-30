@@ -1,15 +1,17 @@
-name: MFT-020 III aggregate verification
+name: MFT-020 III-C2 bounded sensitivity
 on:
-  workflow_dispatch:
+  push:
+    branches: [research/mft-020-tranche-3]
+    paths: [.github/workflows/mft-020-iii.yml]
 permissions:
   contents: read
 jobs:
   audit:
     if: github.event.repository.private == false
     runs-on: ubuntu-24.04
-    timeout-minutes: 3
+    timeout-minutes: 8
     steps:
-      - name: Fetch public snapshot and verify aggregate results
+      - name: Fetch exact public source snapshot
         env:
           SNAPSHOT: ${{ github.sha }}
         run: |
@@ -18,4 +20,16 @@ jobs:
           git remote add origin https://github.com/Vadiml1024/MFT.git
           git fetch --depth=1 origin "$SNAPSHOT"
           git checkout --detach FETCH_HEAD
-          python3 research/MFT-020/verify_sensitivity_iii.py
+          test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
+      - name: Install pinned dependencies
+        run: |
+          python3.12 -m venv .venv
+          .venv/bin/pip install --only-binary=:all: -r source/research/MFT-020/requirements-ii.txt
+      - name: Execute frozen extension and verify prior archive
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          .venv/bin/python source/research/MFT-020/verify_sensitivity_iii.py
+          .venv/bin/python source/research/MFT-020/sensitivity_iii_c2.py
