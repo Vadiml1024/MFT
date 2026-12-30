@@ -33,7 +33,7 @@ jobs:
           .venv/bin/python -m pip freeze > empirical-ii-environment.txt
       - name: Test likelihood contracts and execute approved frozen analysis
         run: |
-          (cd source/research/MFT-020 && ../../../../.venv/bin/python -m unittest -v test_observation_model.py)
+          (cd source/research/MFT-020 && "$GITHUB_WORKSPACE/.venv/bin/python" -m unittest -v test_observation_model.py)
           .venv/bin/python source/research/MFT-020/empirical_ii.py --run
       - name: Retain aggregate results only, never raw observations
         if: always()
