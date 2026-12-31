@@ -1,3 +1,8 @@
+# Current checkpoint — 31 December 2026, MFT-020 IV-A
+V0.8 unchanged. PR43 and PR44 merged; verified main e52cee8c6fed175d5462e30d52b3a4bd80294d8b. III-C1/C2/C3 completed: 13 dependent configurations/130 fits, all H-favoring, 12 above .01; hierarchical marginal .0085115745 below margin. IV-A branch only, not merged: successful source acquisition plus bounded structural and codebook audits (53033646306, 53033902766); 171 aggregate assertions, zero failures. 243/1701 and 168/1176; A rank recoding needed; both midpoint-looking outcome supports; all pairwise independence unknown; 150/168 complete IND-COL items. [WP IV-A](working_papers/MFT-020-tranche-4a.md). Conditional protocol frozen, IV-B execution blocked on exact observation semantics and PI review. No fits, cross-dataset linkage, independent external review or normative promotion. Earlier status preserved below; conflicting pending descriptions superseded.
+
+---
+
 # Research status — 30 December 2026, MFT-020 Tranche II
 
 ## Authority and integration

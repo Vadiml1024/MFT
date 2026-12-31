@@ -1,0 +1,11 @@
+name: MFT-020 IV acquisition archived audit (manual only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - run: echo "Audit complete. No automated acquisition or model fitting. See research/MFT-020 results and protocol."

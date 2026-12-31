@@ -1,0 +1,32 @@
+{
+  "snapshot": "e2d628864b6d44cb476a279a90dd3012cd32f817",
+  "checks": 171,
+  "schema_checks": 150,
+  "cross_output_checks": 21,
+  "failures": [],
+  "models_fitted": 0,
+  "raw_rows_published": 0,
+  "method": "Same-session JavaScript aggregate checks on fetched acquisition and structural archives; not independent replication.",
+  "runs": [
+    {
+      "id": 53033582362,
+      "conclusion": "failure",
+      "jobs": 0
+    },
+    {
+      "id": 53033646306,
+      "conclusion": "success",
+      "job": 164215938732
+    },
+    {
+      "id": 53033812920,
+      "conclusion": "failure",
+      "job": 164216462917
+    },
+    {
+      "id": 53033902766,
+      "conclusion": "success",
+      "job": 164216757825
+    }
+  ]
+}
