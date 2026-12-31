@@ -1,0 +1,10 @@
+name: IV-B candidate C archived audit
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - run: echo 'Archived audit only; no fitting or acquisition.'
