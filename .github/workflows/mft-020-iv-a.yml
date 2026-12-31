@@ -1,0 +1,26 @@
+name: MFT-020 IV-A bounded structural audit
+on:
+  push:
+    branches: [research/mft-020-tranche-4]
+    paths: [.github/workflows/mft-020-iv-a.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.event.repository.private == false && github.event.head_commit.message == 'MFT-020 IV-A: bounded structural audit execution'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch public snapshot and run no-fit checks
+        env:
+          SNAPSHOT: ${{ github.sha }}
+        run: |
+          git init source
+          cd source
+          git remote add origin https://github.com/Vadiml1024/MFT.git
+          git fetch --depth=1 origin "$SNAPSHOT"
+          git checkout --detach FETCH_HEAD
+          test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
+          python3.12 -m venv .venv
+          .venv/bin/pip install --only-binary=:all: -r research/MFT-020/requirements-ii.txt
+          .venv/bin/python research/MFT-020/audit_iv_a.py
