@@ -1,3 +1,18 @@
+# IV-A current priority overlay — 31 December 2026
+IV-A bounded structural/codebook checks executed; [paper](working_papers/MFT-020-tranche-4a.md) under PI review. Source documentation and scoring gates remain open. No automatic acquisition or fitting. V0.8 unchanged.
+| Stage | Status / exit gate |
+|---|---|
+| IV-A | Evidence archived, draft PI review; documentary cohort lineage, exact instruments and original inclusion/missingness remain unresolved |
+| IV-B | Conditional frozen contract; blocked until source-specific observation mapping and PI review; source-separated H/L and conventional models, no independent claim while overlap unknown |
+| IV-C | Future: categorical multidimensional profile evaluation; no ratio-scale assumption |
+| IV-D | Future: independently elicited heterogeneity after scoring/firewall audit |
+| IV-E | Future: cross-dataset predictive generalization only with documented independence or design that explicitly handles known dependence |
+| IV-F | Future: consolidated descriptive findings and theoretical review |
+| III-A/B | External statistical/code review, original coefficient discrepancy, native Stata, MCA reconstruction remain P0 open |
+Retain giving/taking candidate as deferred. No new recruitment, author contact, spending, raw records publication or baseline change. Earlier backlog preserved verbatim below.
+
+---
+
 # Research backlog — current priorities (30 December 2026)
 
 MFT V0.8 remains authoritative. MFT-001–020 II are integrated as research, not blanket claim acceptance. Strict UNKNOWN remains the default; uncertainty certificates remain experimental. See [status](STATUS.md), [WP020 II](working_papers/MFT-020-tranche-2.md) and [PR #42](https://github.com/Vadiml1024/MFT/pull/42).
