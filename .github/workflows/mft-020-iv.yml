@@ -1,4 +1,4 @@
-name: MFT-020 IV metadata audit
+name: MFT-020 IV schema audit
 on:
   push:
     branches: [research/mft-020-tranche-4]
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - name: Fetch public snapshot and inspect metadata
+      - name: Fetch public snapshot and inspect schema
         env:
           SNAPSHOT: ${{ github.sha }}
         run: |
@@ -21,4 +21,6 @@ jobs:
           git fetch --depth=1 origin "$SNAPSHOT"
           git checkout --detach FETCH_HEAD
           test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
-          python3 research/MFT-020/discover_iv.py
+          python3.12 -m venv .venv
+          .venv/bin/pip install --only-binary=:all: -r research/MFT-020/requirements-ii.txt
+          .venv/bin/python research/MFT-020/acquire_iv.py
