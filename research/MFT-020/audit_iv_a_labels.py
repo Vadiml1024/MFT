@@ -59,7 +59,7 @@ def metadata_audit(raw, wanted):
     # Only Stata value-label dictionaries for selected questionnaire/task codes.
     with pd.io.stata.StataReader(io.BytesIO(raw), convert_categoricals=False) as reader:
         frame=reader.read()
-        keys=dict(zip(reader.varlist, reader.lbllist))
+        keys=dict(zip(reader._varlist, reader._lbllist))
         labels=reader.value_labels()
     out={}
     for col in wanted:
