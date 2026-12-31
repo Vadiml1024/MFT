@@ -1,0 +1,20 @@
+name: IV-B synthetic likelihood
+on:
+  push:
+    branches: [research/mft-020-iv-b-numerics]
+    paths: [.github/workflows/mft-020-iv-b-numerics.yml]
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: |
+          git clone --depth=1 --branch research/mft-020-iv-b-numerics https://github.com/Vadiml1024/MFT.git source
+          cd source
+          git fetch --depth=1 origin "${{ github.sha }}"
+          git checkout --detach FETCH_HEAD
+          python3.12 -m venv .venv
+          .venv/bin/pip install --only-binary=:all: -r research/MFT-020/requirements-ii.txt
+          .venv/bin/python research/MFT-020/iv_b_midpoint.py
