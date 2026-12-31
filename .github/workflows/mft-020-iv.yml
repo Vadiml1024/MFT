@@ -1,0 +1,24 @@
+name: MFT-020 IV metadata audit
+on:
+  push:
+    branches: [research/mft-020-tranche-4]
+    paths: [.github/workflows/mft-020-iv.yml]
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Fetch public snapshot and inspect metadata
+        env:
+          SNAPSHOT: ${{ github.sha }}
+        run: |
+          git init source
+          cd source
+          git remote add origin https://github.com/Vadiml1024/MFT.git
+          git fetch --depth=1 origin "$SNAPSHOT"
+          git checkout --detach FETCH_HEAD
+          test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
+          python3 research/MFT-020/discover_iv.py
