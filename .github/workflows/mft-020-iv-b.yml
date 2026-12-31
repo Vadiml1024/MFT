@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   audit:
-    if: github.event.head_commit.message == 'IV-B bounded source gate audit'
+    if: github.event.head_commit.message == 'IV-B bounded source gate retry'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:

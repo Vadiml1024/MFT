@@ -7,10 +7,17 @@ out={"snapshot":os.getenv("SNAPSHOT"),"models_fitted":0,"datasets":[]}
 for i,rec in enumerate(archive):
     base=f"https://data.mendeley.com/public-api/datasets/{rec['dataset']}"
     v=rec["version_requested"]
-    m=json.loads(get(f"{base}?version={v}"))
-    ver=m["version"]
-    if isinstance(ver,dict): ver=ver["version"]
-    assert int(ver)==v and m["id"]==rec["dataset"]
+    m=None
+    for url in [f"{base}?version={v}",f"https://api.data.mendeley.com/datasets/{rec['dataset']}?version={v}"]:
+        try:
+            candidate=json.loads(get(url))
+            ver=candidate.get("version")
+            if isinstance(ver,dict): ver=ver.get("version")
+            if int(ver)==v and candidate.get("id")==rec["dataset"]:
+                m=candidate; break
+        except (ValueError,TypeError,KeyError,OSError):
+            continue
+    if m is None: raise ValueError("No verified version metadata")
     assert "creativecommons.org/licenses/by/4.0" in json.dumps(m.get("data_licence") or m.get("licence") or m.get("license")).lower()
     entries=m.get("files") or json.loads(get(f"{base}/files?folder_id=root&version={v}"))
     byname={e.get("filename") or e.get("name"):e for e in entries}
