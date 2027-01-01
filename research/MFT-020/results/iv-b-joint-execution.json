@@ -1,0 +1,55 @@
+{
+  "run_id": 53133488278,
+  "job_id": 164535030907,
+  "checked_out_commit": "abc391bea1e8c61c6461027af42b9d49fd6c2d17",
+  "status": "completed",
+  "conclusion": "success",
+  "run_url": "https://github.com/Vadiml1024/MFT/actions/runs/53133488278",
+  "source_and_result_hashes_from_log": [
+    {
+      "sha256": "195159984fe53bcdc866bc81f97997617a7f4039b4a9ec366041f99d78a20d51",
+      "path": "research/MFT-020/iv_b_joint.mjs"
+    },
+    {
+      "sha256": "221fc07f96fda175d6bcb68144555548b27a4e730a2198e8f8dfb90faa6ad35f",
+      "path": "research/MFT-020/iv_b_joint_refined.mjs"
+    },
+    {
+      "sha256": "c5d769cc2f418c0fbb3a65e4b71279dd3240327e48a896f54ee49ae3a8aa8302",
+      "path": "/home/runner/work/_temp/iv-b-joint-ci.json"
+    }
+  ],
+  "extracted_payload_sha256": "c5d769cc2f418c0fbb3a65e4b71279dd3240327e48a896f54ee49ae3a8aa8302",
+  "exact_checksum_match": true,
+  "node": "22.23.5",
+  "v8": "12.4.254.21-node.57",
+  "elapsed_seconds": 13.083,
+  "summary": {
+    "counts": {
+      "cases": 336,
+      "gradient_components": 576,
+      "nesting": 84,
+      "normalization": 8,
+      "permutation": 336,
+      "invalid_input": 6
+    },
+    "maxima": {
+      "joint_reference": 9.379164112033322e-13,
+      "reference_refinement": 4.416733645484783e-11,
+      "candidate_refinement": 6.52455867111712e-11,
+      "tail_bound": 3.5773062261059075e-33,
+      "estimated_relative_error": 3.2718379572369767e-13,
+      "nesting": 0,
+      "gradient": 1.1368868569949414e-8,
+      "normalization": 9.806822021118933e-12,
+      "permutation": 4.547473508864641e-13
+    },
+    "failures": [],
+    "cross_runtime_logp_difference": 7.105427357601002e-15,
+    "cross_runtime_scaled_gradient_difference": 1.1368683685996956e-8,
+    "engine": "v22.23.5; V8 12.4.254.21-node.57; IEEE-754 binary64",
+    "empirical_fits": 0
+  },
+  "log_warning": "checkout action targets Node20, runner forced Node24; experiment itself used Node22.23.5",
+  "empirical_fits": 0
+}
