@@ -1,74 +1,10 @@
-name: IV-B production synthetic validation (one-shot)
-on:
-  pull_request:
-    types: [opened]
-    branches: [main]
+name: IV-B archived production numerics
+on: workflow_dispatch
 permissions:
   contents: read
 jobs:
-  verify:
-    if: github.head_ref == 'research/mft-020-iv-b-production' && github.event.pull_request.head.repo.full_name == github.repository
+  archive:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
-    env:
-      OPENBLAS_NUM_THREADS: '1'
-      OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
+    timeout-minutes: 1
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          persist-credentials: false
-      - name: Pinned environment and unchanged scientific gates
-        run: |
-          set -euo pipefail
-          test "$(git hash-object theory/BASELINE.md)" = dccc756af2f0b805f7e1f604e325034329dae04e
-          test "$(git hash-object research/MFT-020/protocol-iv-b-frozen.md)" = 7bd91d7f59c067d4fb3b20b98113500b9d76aaa2
-          test "$(git hash-object research/MFT-020/protocol-iv-b-amendment-r2-proposed.md)" = f774ba98b08253d9e0ee73fdbfc287d8f914bc86
-          python3.12 -m venv .venv
-          .venv/bin/pip install numpy==2.1.3 scipy==1.15.3
-      - name: Bounded synthetic checks and fitting only
-        shell: bash
-        run: |
-          set -uo pipefail
-          out="$RUNNER_TEMP/iv-b-production"
-          mkdir -p "$out"
-          git rev-parse HEAD > "$out/checkpoint.txt"
-          .venv/bin/python --version > "$out/python.txt"
-          .venv/bin/pip freeze > "$out/requirements-executed.txt"
-          cp research/MFT-020/iv_b_production.py research/MFT-020/validate_iv_b_production.py research/MFT-020/verify_iv_b_fit_reference.py research/MFT-020/protocol-iv-b-production-synthetic-r1.md "$out/"
-          timeout 600 .venv/bin/python research/MFT-020/validate_iv_b_production.py --stage all --output "$out/production.json" > "$out/production.log" 2>&1
-          first=$?
-          second=99
-          if [ "$first" -eq 0 ]; then
-            timeout 60 .venv/bin/python research/MFT-020/verify_iv_b_fit_reference.py "$out/production.json" "$out/postfit.json" > "$out/postfit.log" 2>&1
-            second=$?
-          fi
-          printf 'primary=%s\npostfit=%s\n' "$first" "$second" > "$out/status.txt"
-          cat "$out/status.txt" "$out/production.log"
-          test ! -f "$out/postfit.log" || cat "$out/postfit.log"
-          .venv/bin/python - "$out" <<'PY'
-          import sys,json,hashlib,os
-          from pathlib import Path
-          root=Path(sys.argv[1])
-          manifest={p.name:{'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted(root.iterdir()) if p.is_file()}
-          (root/'manifest.json').write_text(json.dumps({'run_id':os.environ['GITHUB_RUN_ID'],'run_attempt':os.environ['GITHUB_RUN_ATTEMPT'],'files':manifest},indent=2)+'\n')
-          if (root/'production.json').exists():
-              full=json.loads((root/'production.json').read_text())
-              summary={k:v for k,v in full.items() if k not in ('rows','objective_rows')}
-              summary['full_result_sha256']=manifest['production.json']['sha256']
-              (root/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
-              print('BEGIN_PRODUCTION_ARCHIVE')
-              print(json.dumps(summary,indent=2))
-              print('END_PRODUCTION_ARCHIVE')
-          print('IV_B_MANIFEST '+(root/'manifest.json').read_text())
-          PY
-          test "$first" -eq 0 && test "$second" -eq 0
-      - name: Preserve exact results, failures, sources and logs
-        if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
-        with:
-          name: mft020-ivb-production-r1
-          path: ${{ runner.temp }}/iv-b-production/
-          if-no-files-found: error
-          retention-days: 90
+      - run: echo 'Archived synthetic results only. Completed run 53146776328. No fitting or numerical execution.'
