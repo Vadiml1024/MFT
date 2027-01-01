@@ -3,7 +3,7 @@ Main verified through PR48; IV-A integrated. V0.8 unchanged. See [status](STATUS
 
 | Priority | Task | Exit gate |
 |---|---|---|
-| P0 IV-B numerical method | Bounded local joint verification r2 passed after recorded r1 failures | Repository CI, production likelihood/gradient, full H/L objective chain rule, score weighting, synthetic disjoint folds, optimizer and computational budget, PI-approved separate amendment |
+| P0 IV-B numerical method | Bounded local and repository CI joint verification r2 passed after recorded r1 failures | Production likelihood/gradient, full H/L objective chain rule, score weighting, synthetic disjoint folds, optimizer and computational budget, PI-approved separate amendment |
 | P0 IV-B measurement | A/B/C BLOCKED_OBSERVATION | Exact source-specific choice grid, recipient amount, crossover, endpoints, switch and inconsistency semantics, eligibility and documentary cohort lineage; no identity linkage |
 | P0 III-A/B | External statistical/code review, original coefficient discrepancy, native Stata/MCA | Independent review and reproduction or explicit unresolved status |
 | P1 IV-B predictive comparison | Not authorized for execution | Only after applicable measurement/numerical/PI gates; keep matched source-separated models, no pooling/replication claim while dependence unknown |
