@@ -1,0 +1,2 @@
+# Adaptive execution record
+Run 53128891141 job 164520677701 failed at JSON serialization: TypeError Object of type int64 is not JSON serializable. No aggregate payload available; no numerical success claimed. Retry converts NumPy scalar types to native values, retains allow_nan=False and rejects unsupported objects. No changes to grid, integration or tolerances. One bounded retry. No empirical fitting or protocol amendment.

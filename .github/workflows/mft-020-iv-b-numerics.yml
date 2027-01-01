@@ -1,4 +1,4 @@
-name: IV-B synthetic likelihood
+name: IV-B synthetic likelihood serialization retry
 on:
   push:
     branches: [research/mft-020-iv-b-numerics]
