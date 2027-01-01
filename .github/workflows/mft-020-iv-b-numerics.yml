@@ -1,20 +1,10 @@
-name: IV-B synthetic likelihood serialization retry
-on:
-  push:
-    branches: [research/mft-020-iv-b-numerics]
-    paths: [.github/workflows/mft-020-iv-b-numerics.yml]
+name: IV-B archived numerics
+on: workflow_dispatch
 permissions:
   contents: read
 jobs:
-  synthetic:
+  archive:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 1
     steps:
-      - run: |
-          git clone --depth=1 --branch research/mft-020-iv-b-numerics https://github.com/Vadiml1024/MFT.git source
-          cd source
-          git fetch --depth=1 origin "${{ github.sha }}"
-          git checkout --detach FETCH_HEAD
-          python3.12 -m venv .venv
-          .venv/bin/pip install --only-binary=:all: -r research/MFT-020/requirements-ii.txt
-          .venv/bin/python research/MFT-020/iv_b_adaptive.py
+      - run: echo 'Archived synthetic results only.'
