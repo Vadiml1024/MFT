@@ -1,16 +1,16 @@
-# Research backlog — 1 January 2027, IV-B production validation
+# Research backlog — 1 January 2027, after merged PR50
 
-V0.8 unchanged. PR49 integrated at3d614e78bc0246d014e1a237b27ba35179ad76f3; [PR50](https://github.com/Vadiml1024/MFT/pull/50) draft awaiting PI integration decision. No empirical fitting or amendment activation authorized. [Status](STATUS.md), [paper](working_papers/MFT-020-tranche-4b-production.md), [review](MFT-020/iv-b-production-review.md).
+PR50 integrated at c88e1f514c78c2b01eb437ed920a7d6c497a6e8b with explicit PI approval. Its integration decision is complete; empirical-method approval is not. V0.8 and frozen revision1 unchanged; proposed revision2 inactive. [Status](STATUS.md).
 
-| Priority / item | Current status | Remaining exit gate |
+| Priority | Work item | Current disposition / exit gate |
 |---|---|---|
-| P0 IV-B analytical gradients/objective/folds/optimizer | Completed within bounded synthetic fixture; primary CI and independent post-fit reference passed;2rejected starts and boundaries retained | PI review of PR50; do not call this global numerical or optimization proof |
-| P0 IV-B source instruments and selection | A/B/C BLOCKED_OBSERVATION | Exact deposit-linked offer/crossover/censoring/switch definitions, original exclusions/missingness, clarify whole-person versus task selection; no inferred linkage |
-| P0 IV-B scientific review/method control | Proposed revision2 still inactive; frozen revision1 unchanged | Independent code/statistical review, explicit separate PI amendment/empirical approval; no automatic release on PR merge |
-| P1 IV-B scale-up and inference preparation | Not executed in this tranche | Separately bounded synthetic empirical-size cost/bootstrapped pipeline qualification, conventional comparator coverage, heterogeneity-boundary and recovery/identifiability assessment; no human data |
-| P0 III-A/B inherited gaps | Still open | Original coefficient discrepancy, native Stata/MCA/scoring, independent external review |
-| P1 IV-C–F | Deferred | Profile measurement/score firewall, cohort lineage and transportability with explicit dependence handling, consolidated descriptive interpretation |
+| P0 | Source-specific measurement and selection | A/B/C BLOCKED_OBSERVATION. Documentary instrument, coding, exclusions/missingness and extra inconsistency definitions required. No inferred cohort independence. |
+| P0 | Boundary and optimization assessment | Targeted synthetic profile/curvature work authorized under separately committed bounded protocol. Retain all PR50 starts; projected-gradient qualification is not sufficient for global or boundary optimality. |
+| P0 | Scientific review/method change control | Independent external review not obtained. Frozen method, JS prototype and Python candidate must be distinguished. Amendment and empirical execution require separate PI decisions. |
+| P1 | Scale-up/comparator/recovery/bootstrap preparation | Prepare explicit proposed budget only; substantial execution NOT AUTHORIZED. No full199 empirical bootstrap. |
+| P0 | Inherited III-A/B gaps | Original coefficient discrepancy, native Stata/MCA/scoring issues remain open. |
+| P1 | IV-C–F | Deferred; profile/score firewall, cohort lineage, transportability and dependence remain unresolved. |
 
-All previous adverse findings and normative objections remain. Different optimizer starts/parameter boundaries and finite floating-error estimates are open limitations. No empirical H/L superiority result was generated here. Dataset sizes are not counts of distinct people across sources. No new acquisition, identity matching, recruitment, spending, author contact, raw records publication or baseline changes.
+PR50 bounded numerical work is integrated, not awaiting a merge decision. New boundary/readiness contribution is unmerged. Preserve prior negative findings, all selection concerns, distant-recipient harm, correlated evidence, unsafe fallback and normative bridge objections. No raw-data publication, identity linkage, new acquisition, contact, recruitment, spending or baseline edits.
 
-The complete previous backlog is preserved **byte-for-byte** at [BACKLOG-before-MFT020-IVB-production.md](BACKLOG-before-MFT020-IVB-production.md), blob1c50d217a9b6348db430bd9b98e780f4503b2191, including historical initial proposals and integrated inventory. Old pending labels are historical, not current authorizations. This backlog proposes priorities; it does not authorize additional execution or amendment activation.
+Prior backlog preserved byte-for-byte at [BACKLOG-before-MFT020-IVB-boundary.md](BACKLOG-before-MFT020-IVB-boundary.md). Backlog priorities are not execution authorization.
