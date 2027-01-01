@@ -17,4 +17,4 @@ jobs:
           git checkout --detach FETCH_HEAD
           python3.12 -m venv .venv
           .venv/bin/pip install --only-binary=:all: -r research/MFT-020/requirements-ii.txt
-          .venv/bin/python research/MFT-020/iv_b_reference.py
+          .venv/bin/python research/MFT-020/iv_b_adaptive.py
