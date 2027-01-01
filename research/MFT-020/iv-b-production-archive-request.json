@@ -1,0 +1,10 @@
+{
+  "purpose": "Archive completed synthetic results, not execute research or activate a protocol",
+  "run_id": 53146776328,
+  "artifact_id": 18404478300,
+  "sha256": "9f9776b9bd6421a8ef99881d8b207e66f8ae9a35bfe33d849c29226beded8b32",
+  "source_commit": "bafb19f545717139ffed9fc816e30e5fb238950b",
+  "destination_branch": "research/mft-020-iv-b-production",
+  "empirical_fits": 0,
+  "amendment_activated": false
+}
