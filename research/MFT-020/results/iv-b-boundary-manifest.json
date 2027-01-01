@@ -1,0 +1,22 @@
+{
+  "source_commit": "8cf86cea7ea46e75e64c0354be188273eaa9d7ce",
+  "protocol_commit": "1a1418ce30fd5494fa7bcc494a75e2dc2fa8975a",
+  "archive": {"file": "iv-b-boundary-r1.tar.xz", "bytes": 14768, "sha256": "ed87528c155b85b7b31854d1ea0c03d5239989abf794bec7df4a28988fb65a3f", "git_blob": "10d4a3c3d40222c92104b5e136e16e1cbf474014"},
+  "files_inside_archive": {
+    "boundary-r1.json": {"bytes": 84339, "sha256": "c90baade440d49b0aee132698d317d14fa8a748de97809c57f4a5ce77ba27283"},
+    "boundary-r1.log": {"bytes": 762, "sha256": "e46f18a05391904b7d17f8209e7b83b45705a92af8e99e3067b2a2dc7a53cde6"},
+    "boundary-r1-resource.log": {"bytes": 992, "sha256": "deaf08e658c00eaac185e555682bfb0c7f0b2fbfb06deca955e07d53b21dbc22"},
+    "boundary-r1-exit.txt": {"bytes": 2, "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"},
+    "iv_b_boundary_diagnostics.py": {"bytes": 9219, "sha256": "817e574213d3ef9f96e76d3585d23a358056a99173b02853a4e308649f7fdfa0"},
+    "summary.json": {"bytes": 4881, "sha256": "d8351431e3804295c5a2f45bfe7470e6dc16ac3bfa0852bbf3ba3dcab8093ec9"}
+  },
+  "status": "COMPLETED",
+  "exit_code": 0,
+  "attempts": 1,
+  "retries": 0,
+  "run_id": null,
+  "job_id": null,
+  "execution_location": "local conversation runtime; not GitHub Actions",
+  "empirical_fits": 0,
+  "new_optimizer_starts": 0
+}

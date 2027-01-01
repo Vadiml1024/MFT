@@ -1,0 +1,21 @@
+# Current research checkpoint — 1 January 2027, MFT-020 IV-B production validation
+
+## Authority and integration
+PR49 merged with explicit PI authorization at **3d614e78bc0246d014e1a237b27ba35179ad76f3**. MFT V0.8 remains authoritative and unchanged (blob dccc756af2f0b805f7e1f604e325034329dae04e). IV-A and IV-B evidence through PR49 are integrated as research, not blanket claim acceptance. The PI authorized bounded synthetic production gradient/objective/fold/optimizer checks and documentary measurement review, explicitly withholding empirical fitting and activation of proposed amendment r2.
+
+New contribution [PR50](https://github.com/Vadiml1024/MFT/pull/50) remains a draft, unmerged, for separate PI review. [Working paper](working_papers/MFT-020-tranche-4b-production.md), [review/objections](MFT-020/iv-b-production-review.md), [measurement](MFT-020/iv-b-production-measurement.md), [execution record](MFT-020/results/iv-b-production-execution.json).
+
+## Completed bounded synthetic work
+Python analytical posterior-score integration, full H/L objective chain rule/penalty, participant/task/unweighted objectives, marginal/joint scores, group folds and optimizer qualification. Pinned GitHub Actions run53146776328/job164576685590 completed successfully at bafb19f545717139ffed9fc816e30e5fb238950b. 384likelihood cases,2304posterior-gradient components,126full-objective FD components,18full-objective/reference cases; all4766recorded primary checks and121post-fit checks passed. Ten synthetic model-fold fits (ten artificial participants,34tasks) had qualifying starts;2/30starts rejected despite optimizer success because projected gradients exceeded1e-4. Seven selected tau=0, four amplitude=6; different start optima retained. One deterministic repeat exact; deliberate exhaustion properly rejected. No global optimum, identifiability, recovery, empirical H/L preference or independent external review claimed.
+
+Primary/post-fit scripts took50.095s/1.245s in pinned environment (Python3.12.3,NumPy2.1.3,SciPy1.15.3). Exact [JSON/logs/manifest](MFT-020/results/iv-b-production-ci/) and [ZIP](MFT-020/results/iv-b-production-ci.zip) archived in repository after successful archive-only run53147205450; hashes verified. Initial local45s timeout preserved separately; no success claimed for that attempt. Both new workflows now inert manual archive messages, no automatic computation or archive write.
+
+## Unchanged scientific gates
+A/B/C remain BLOCKED_OBSERVATION; candidate participants/tasks A237/1510, B165/1072, C130/838. Independence UNKNOWN, possible B/C overlap. Deposit-specific monetary instrument, exclusion lineage and extra inconsistency definitions unresolved; thesis whole-participant exclusion differs from IV-B consistent-task selection. No identity linkage, new data acquisition, raw-record publication, author contact, recruitment or spending.
+
+Frozen empirical revision1 unchanged (blob7bd91d7f59c067d4fb3b20b98113500b9d76aaa2). Proposed revision2 remains NOT EFFECTIVE and unchanged (blobf774ba98b08253d9e0ee73fdbfc287d8f914bc86). No new empirical fits. Full empirical-size runtime/bootstrap qualification, conventional comparator implementation coverage, certified numerical bounds, independent statistical/code review and source-specific gates remain open. No baseline promotion or normative inference.
+
+Prior III findings unchanged:13dependent settings H-favoring,12above provisional.01; hierarchical marginal difference .0085115745 below margin and joint/marginal objective caveat. Preserve all earlier adverse/negative results, including PR48 quadrature failures and PR49 initial90failed checks, original coefficient/native Stata/MCA/scoring issues, model/coordinate equivalence, distant-recipient harm, correlated evidence, unsafe fallback and normative bridges.
+
+## Historical records
+The complete immediately prior status, including all its historical entries, is preserved **byte-for-byte** at [STATUS-before-MFT020-IVB-production.md](STATUS-before-MFT020-IVB-production.md), blobd96087f94527c1054869acfb08b089323d6eb667. Historical pending/branch-only labels describe their dates and do not override the checkpoint above. Earlier historical archives remain linked there.
