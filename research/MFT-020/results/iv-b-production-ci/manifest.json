@@ -1,0 +1,54 @@
+{
+  "run_id": "53146776328",
+  "run_attempt": "1",
+  "files": {
+    "checkpoint.txt": {
+      "bytes": 41,
+      "sha256": "2b4d1cb272019af066f49a2e43e7d903d066992c99a50043d7d8656025448f68"
+    },
+    "iv_b_production.py": {
+      "bytes": 10053,
+      "sha256": "d31ca75c5d9009cccfb5ffc10c2049f6ab1e1a7f64e3aee76f8c117fa3d50337"
+    },
+    "postfit.json": {
+      "bytes": 7185,
+      "sha256": "6fadf6718fd6c7fdf876d3e0f51d1c967de5feebfbd9efba8788b3af48688072"
+    },
+    "postfit.log": {
+      "bytes": 1093,
+      "sha256": "732616db6da49c212ac11672ce188d233e912232530df95b6d6092174a35540d"
+    },
+    "production.json": {
+      "bytes": 275145,
+      "sha256": "fa00eff8a18e06fa93e9ad0da403481b2edadf2412f9cc10ea1f3d10f504f54a"
+    },
+    "production.log": {
+      "bytes": 6391,
+      "sha256": "fb9c010dd026c17892e146c478cbe539ab1b0901985db6ef5482ff7a343fb3d8"
+    },
+    "protocol-iv-b-production-synthetic-r1.md": {
+      "bytes": 4139,
+      "sha256": "04c76e091c84bea2c7e138f5b105720cf8c04ecf58ac76a2e0cbd35ebfdd2020"
+    },
+    "python.txt": {
+      "bytes": 14,
+      "sha256": "5b3e43dc38ca01e3f5a7854ba50d4330864b0c1e0f646650b2c78cf072acc366"
+    },
+    "requirements-executed.txt": {
+      "bytes": 27,
+      "sha256": "a69f80f4c8bc1f83e03dd2b75419a1d9cb29bb326429b0d9896bfb9ace766275"
+    },
+    "status.txt": {
+      "bytes": 20,
+      "sha256": "05ac7688964a9e2ec5e492c95cf1e171f4a1395ac0df598ff17294505869a63d"
+    },
+    "validate_iv_b_production.py": {
+      "bytes": 15205,
+      "sha256": "3a766467f93be359ba6d16de55f0f0304628dad8852572b5a7013ee01368b55b"
+    },
+    "verify_iv_b_fit_reference.py": {
+      "bytes": 3861,
+      "sha256": "6ad2eb291952c37362d6de757986596f35677a385a00de4553d30efc0f825569"
+    }
+  }
+}

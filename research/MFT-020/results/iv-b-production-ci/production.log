@@ -1,0 +1,47 @@
+CHECKPOINT 24
+CHECKPOINT 48
+CHECKPOINT 72
+CHECKPOINT 96
+CHECKPOINT 120
+CHECKPOINT 144
+CHECKPOINT 168
+CHECKPOINT 192
+CHECKPOINT 216
+CHECKPOINT 240
+CHECKPOINT 264
+CHECKPOINT 288
+CHECKPOINT 312
+CHECKPOINT 336
+CHECKPOINT 360
+CHECKPOINT 384
+START H 0 0.05 True 2.5567257312675284e-07 40
+START H 0 0.2 True 4.772647621987397e-07 43
+START H 0 0.8 True 5.330772823164409e-09 54
+START H 1 0.05 True 6.291797064773841e-08 38
+START H 1 0.2 True 7.930321604954216e-08 49
+START H 1 0.8 True 8.746358751143823e-08 58
+START H 2 0.05 False 0.0005977481423256256 44
+START H 2 0.2 False 0.0005234460237973962 51
+START H 2 0.8 True 3.582959078865175e-07 58
+START H 3 0.05 True 9.160583000489275e-09 59
+START H 3 0.2 True 7.525303682559548e-07 40
+START H 3 0.8 True 1.1058640132094455e-08 42
+START H 4 0.05 True 4.1765476195554374e-08 47
+START H 4 0.2 True 6.884682038355017e-08 66
+START H 4 0.8 True 9.588105921026768e-08 61
+START L 0 0.05 True 1.3828088157126148e-07 27
+START L 0 0.2 True 2.8452611650975953e-07 25
+START L 0 0.8 True 2.2252572176584273e-07 33
+START L 1 0.05 True 4.883838963520848e-07 32
+START L 1 0.2 True 6.592148473448523e-08 36
+START L 1 0.8 True 3.3576063596107986e-08 73
+START L 2 0.05 True 2.6155539520344995e-07 26
+START L 2 0.2 True 9.71014691347749e-07 30
+START L 2 0.8 True 3.312146921313763e-08 29
+START L 3 0.05 True 5.0502402364205334e-09 59
+START L 3 0.2 True 3.228030358076381e-08 29
+START L 3 0.8 True 6.91039027424234e-08 36
+START L 4 0.05 True 3.9602513678127504e-08 24
+START L 4 0.2 True 2.0403872000827883e-07 23
+START L 4 0.8 True 3.2293744042788397e-07 29
+IV_B_PRODUCTION {"base": "3d614e78bc0246d014e1a237b27ba35179ad76f3", "synthetic_only": true, "empirical_fits": 0, "amendment_activated": false, "seed": 20270101, "fold_seed": 2020, "versions": {"python": "3.12.3", "numpy": "2.1.3", "scipy": "1.15.3"}, "source_sha256": {"iv_b_production.py": "d31ca75c5d9009cccfb5ffc10c2049f6ab1e1a7f64e3aee76f8c117fa3d50337", "validate_iv_b_production.py": "3a766467f93be359ba6d16de55f0f0304628dad8852572b5a7013ee01368b55b"}, "input_sha256": "9dfc0cba5d2b89ad684c142723cb4efe6dbcd44213001fad5c112d1bd154a26a", "fold_sha256": "82c681da1724c4905a76da1805571d5da8d5b15c4b4c2ed07ff0b12600f9ee8b", "synthetic_participants": 10, "synthetic_tasks": 34, "stage": "all", "tests": {"joint_reference": {"checks": 384, "max": 4.547473508864641e-13, "limit": 1e-07, "failures": 0}, "reference_refinement": {"checks": 384, "max": 1.6370904631912708e-10, "limit": 1e-07, "failures": 0}, "candidate_refinement": {"checks": 384, "max": 4.334310688136611e-13, "limit": 1e-07, "failures": 0}, "posterior_gradient_reference": {"checks": 2304, "max": 5.922282611096421e-12, "limit": 2e-06, "failures": 0}, "tail_mass": {"checks": 384, "max": 3.57730622610598e-33, "limit": 1e-12, "failures": 0}, "tail_gradient": {"checks": 384, "max": 5.631335839363568e-29, "limit": 1e-10, "failures": 0}, "PR49_archive": {"checks": 336, "max": 4.547473508864641e-13, "limit": 1e-07, "failures": 0}, "objective_gradient": {"checks": 126, "max": 1.2926911280429178e-09, "limit": 2e-06, "failures": 0}, "full_objective_reference": {"checks": 18, "max": 1.1368683772161603e-13, "limit": 1e-07, "failures": 0}, "full_gradient_reference": {"checks": 18, "max": 1.2820326942241466e-12, "limit": 2e-06, "failures": 0}, "zero_tau_objective": {"checks": 6, "max": 5.684341886080802e-14, "limit": 1e-10, "failures": 0}, "zero_tau_gradient": {"checks": 6, "max": 0.0, "limit": 1e-12, "failures": 0}, "objective_permutation": {"checks": 2, "max": 0.0, "limit": 1e-09, "failures": 0}, "gradient_permutation": {"checks": 2, "max": 6.938893903907228e-17, "limit": 1e-08, "failures": 0}, "duplicate_participant_weighting": {"checks": 2, "max": 0.0, "limit": 1e-09, "failures": 0}, "marginal_PB_score": {"checks": 2, "max": 0.0, "limit": 1e-10, "failures": 0}, "marginal_TW_score": {"checks": 2, "max": 0.0, "limit": 1e-10, "failures": 0}, "joint_PB_score": {"checks": 2, "max": 0.0, "limit": 1e-10, "failures": 0}, "joint_TW_score": {"checks": 2, "max": 0.0, "limit": 1e-10, "failures": 0}, "label_free_prediction": {"checks": 2, "max": 0.0, "limit": 0.0, "failures": 0}, "singleton_scores": {"checks": 2, "max": 8.881784197001252e-16, "limit": 1e-09, "failures": 0}, "fold_disjointness": {"checks": 5, "max": 0.0, "limit": 0.0, "failures": 0}, "fold_nonempty": {"checks": 5, "max": 0.0, "limit": 0.0, "failures": 0}, "fold_permutation": {"checks": 1, "max": 0.0, "limit": 0.0, "failures": 0}, "inherited_fold_equality": {"checks": 1, "max": 0.0, "limit": 0.0, "failures": 0}, "invalid_rejection": {"checks": 1, "max": 0.0, "limit": 0.0, "failures": 0}, "budget_rejection": {"checks": 1, "max": 0.0, "limit": 0.0, "failures": 0}}, "failures": [], "completed_cases": 384, "elapsed_seconds": 50.09535061299994, "archive_comparison": "PASS/FAIL in tests", "inherited_fold": "PASS", "deterministic_repeat": {"qualified_equal": true, "objective_difference": 0.0, "parameter_difference": 0.0}, "injected_failure": {"qualified": false, "success": false, "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT", "objective": 2.2157716928185938, "parameters": [0.4596586502555118, 0.10353405712551883, -0.17678618645271885, -0.7202909475593348, 0.8075676008892334, -3.0478224992900076, 0.1626411635477887], "projected_gradient": 0.3533584565011205, "calls": 2, "iterations": 1, "radius": 0.05, "tau": 0.1, "boundaries": []}, "optimizer_failures": [], "fit_refinements": [{"kind": "H", "fold": 0, "objective": 1.532107773982716e-14, "gradient": 1.105349260458393e-13, "scores": 4.285460875053104e-14}, {"kind": "H", "fold": 1, "objective": 0.0, "gradient": 0.0, "scores": 0.0}, {"kind": "H", "fold": 2, "objective": 0.0, "gradient": 0.0, "scores": 0.0}, {"kind": "H", "fold": 3, "objective": 0.0, "gradient": 0.0, "scores": 0.0}, {"kind": "H", "fold": 4, "objective": 0.0, "gradient": 0.0, "scores": 0.0}, {"kind": "L", "fold": 0, "objective": 1.2878587085651816e-14, "gradient": 1.0165499847574293e-13, "scores": 3.530509218307998e-14}, {"kind": "L", "fold": 1, "objective": 0.0, "gradient": 0.0, "scores": 0.0}, {"kind": "L", "fold": 2, "objective": 3.9968028886505635e-15, "gradient": 9.52813903386898e-14, "scores": 4.1744385725905886e-14}, {"kind": "L", "fold": 3, "objective": 0.0, "gradient": 0.0, "scores": 0.0}, {"kind": "L", "fold": 4, "objective": 0.0, "gradient": 0.0, "scores": 0.0}], "qualified_fits": 10, "failed_starts": 2}
