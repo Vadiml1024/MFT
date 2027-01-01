@@ -1,0 +1,28 @@
+{
+  "status": "Local preflight; canonical full results in results/iv-b-production-ci",
+  "empirical_fits": 0,
+  "timeout": {"event": "Local preflight 45-second tool timeout", "aggregate_emitted": false, "numerical_success_claimed": false, "correction": "Checkpoint every 24 cases; same numerical code, grid and thresholds; bounded 600-second process"},
+  "versions": {"python": "3.13.5", "numpy": "2.3.5", "scipy": "1.17.0"},
+  "completed_elapsed_seconds": {"checks": 49.39992133000004, "fits": 13.647847108000008, "postfit": 1.64967638600001},
+  "files_sha256": {
+    "local-checks-r2.json": "5184b0eb56ae4c7dcc620e86fc038e714546342412f2b2f31d60f296e3f94975",
+    "iv_b_production.py": "d31ca75c5d9009cccfb5ffc10c2049f6ab1e1a7f64e3aee76f8c117fa3d50337",
+    "local-fits-r1.log": "ec8f1b58939a8a61052b8d34c6d683ad1a1efb93f2bea9d05d340f4ad3fccf33",
+    "local-timeout-r1.json": "740ad52ed6f7fc0310aba9eb7f124242ceb0668bacd5904a205b5936ec76ddb9",
+    "local-checks-r2.log": "223c4056afc95e72565ca6f1e3b384b2bc599ea7d9543f422b9485a178231bd4",
+    "verify_iv_b_fit_reference.py": "6ad2eb291952c37362d6de757986596f35677a385a00de4553d30efc0f825569",
+    "local-postfit-r1.json": "16a562ffeb0ee0a6e1750191d11a8b5bbe6fe98fb4f3e9cafd50142a84e339de",
+    "local-checks-r1.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "validate_iv_b_production.py": "76a40adaa4108aed1c10beab256e16832b70d76a3cff5c5811d8851e7e46e66a",
+    "local-fits-r1.json": "7e237cf24ad4565035eeb2dfe499218159a75f776c9b6a6de77824daa7a5304f",
+    "local-profile-r1.json": "4b85954bda200bc4d8c26c12de3b67bcacdd0924ece29e3e1d32178f56f5f322",
+    "local-postfit-r1.log": "976a2d0d1aebb16f0900839ba29919b5a3935be74df6d0306cde9e5cb1f8550c"
+  },
+  "failed_starts": [
+    {"kind": "H", "fold": 2, "radius": 0.05, "initial_tau": 0.1, "optimizer_success": true, "qualified": false, "objective": 2.072283727143267, "projected_gradient": 0.0005977481423256256, "calls": 44, "iterations": 39, "parameters": [-4.816253864611592, 0.620641332372827, -0.30942158094288863, -1.2193209587517915, 5.90888618883711, 1.061399264531356, 0.0]},
+    {"kind": "H", "fold": 2, "radius": 0.2, "initial_tau": 0.4, "optimizer_success": true, "qualified": false, "objective": 2.0722830083760835, "projected_gradient": 0.0005234460237973962, "calls": 51, "iterations": 40, "parameters": [-4.907910027915011, 0.6206915281453289, -0.30934445631570684, -1.2197476679758958, 6.0, 1.0823321224215632, 0.0]}
+  ],
+  "cross_environment": {"canonical_run": 53146776328, "all_30_start_parameters_and_objectives_exact_equal": true, "same_qualification": true, "local_missing_tests": ["PR49 archive comparison", "inherited participant_folds import"], "missing_tests_completed_in_CI": true, "harness_difference": "Singleton-score expression inlined in repository version; algorithm, grid and thresholds unchanged"},
+  "complete_local_zip": "mft020-ivb-production-local-preflight.zip, supplied as conversation artifact",
+  "complete_local_zip_sha256": "8550493c3ec5e7840c3b6c4904ff4ade1214903e962be60c4a9a37ed8fb4185b"
+}

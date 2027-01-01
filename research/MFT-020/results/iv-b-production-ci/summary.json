@@ -1,0 +1,1179 @@
+{
+  "base": "3d614e78bc0246d014e1a237b27ba35179ad76f3",
+  "synthetic_only": true,
+  "empirical_fits": 0,
+  "amendment_activated": false,
+  "seed": 20270101,
+  "fold_seed": 2020,
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3"
+  },
+  "source_sha256": {
+    "iv_b_production.py": "d31ca75c5d9009cccfb5ffc10c2049f6ab1e1a7f64e3aee76f8c117fa3d50337",
+    "validate_iv_b_production.py": "3a766467f93be359ba6d16de55f0f0304628dad8852572b5a7013ee01368b55b"
+  },
+  "input_sha256": "9dfc0cba5d2b89ad684c142723cb4efe6dbcd44213001fad5c112d1bd154a26a",
+  "fold_sha256": "82c681da1724c4905a76da1805571d5da8d5b15c4b4c2ed07ff0b12600f9ee8b",
+  "synthetic_participants": 10,
+  "synthetic_tasks": 34,
+  "stage": "all",
+  "tests": {
+    "joint_reference": {
+      "checks": 384,
+      "max": 4.547473508864641e-13,
+      "limit": 1e-07,
+      "failures": 0
+    },
+    "reference_refinement": {
+      "checks": 384,
+      "max": 1.6370904631912708e-10,
+      "limit": 1e-07,
+      "failures": 0
+    },
+    "candidate_refinement": {
+      "checks": 384,
+      "max": 4.334310688136611e-13,
+      "limit": 1e-07,
+      "failures": 0
+    },
+    "posterior_gradient_reference": {
+      "checks": 2304,
+      "max": 5.922282611096421e-12,
+      "limit": 2e-06,
+      "failures": 0
+    },
+    "tail_mass": {
+      "checks": 384,
+      "max": 3.57730622610598e-33,
+      "limit": 1e-12,
+      "failures": 0
+    },
+    "tail_gradient": {
+      "checks": 384,
+      "max": 5.631335839363568e-29,
+      "limit": 1e-10,
+      "failures": 0
+    },
+    "PR49_archive": {
+      "checks": 336,
+      "max": 4.547473508864641e-13,
+      "limit": 1e-07,
+      "failures": 0
+    },
+    "objective_gradient": {
+      "checks": 126,
+      "max": 1.2926911280429178e-09,
+      "limit": 2e-06,
+      "failures": 0
+    },
+    "full_objective_reference": {
+      "checks": 18,
+      "max": 1.1368683772161603e-13,
+      "limit": 1e-07,
+      "failures": 0
+    },
+    "full_gradient_reference": {
+      "checks": 18,
+      "max": 1.2820326942241466e-12,
+      "limit": 2e-06,
+      "failures": 0
+    },
+    "zero_tau_objective": {
+      "checks": 6,
+      "max": 5.684341886080802e-14,
+      "limit": 1e-10,
+      "failures": 0
+    },
+    "zero_tau_gradient": {
+      "checks": 6,
+      "max": 0.0,
+      "limit": 1e-12,
+      "failures": 0
+    },
+    "objective_permutation": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 1e-09,
+      "failures": 0
+    },
+    "gradient_permutation": {
+      "checks": 2,
+      "max": 6.938893903907228e-17,
+      "limit": 1e-08,
+      "failures": 0
+    },
+    "duplicate_participant_weighting": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 1e-09,
+      "failures": 0
+    },
+    "marginal_PB_score": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 1e-10,
+      "failures": 0
+    },
+    "marginal_TW_score": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 1e-10,
+      "failures": 0
+    },
+    "joint_PB_score": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 1e-10,
+      "failures": 0
+    },
+    "joint_TW_score": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 1e-10,
+      "failures": 0
+    },
+    "label_free_prediction": {
+      "checks": 2,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    },
+    "singleton_scores": {
+      "checks": 2,
+      "max": 8.881784197001252e-16,
+      "limit": 1e-09,
+      "failures": 0
+    },
+    "fold_disjointness": {
+      "checks": 5,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    },
+    "fold_nonempty": {
+      "checks": 5,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    },
+    "fold_permutation": {
+      "checks": 1,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    },
+    "inherited_fold_equality": {
+      "checks": 1,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    },
+    "invalid_rejection": {
+      "checks": 1,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    },
+    "budget_rejection": {
+      "checks": 1,
+      "max": 0.0,
+      "limit": 0.0,
+      "failures": 0
+    }
+  },
+  "failures": [],
+  "completed_cases": 384,
+  "elapsed_seconds": 50.09535061299994,
+  "archive_comparison": "PASS/FAIL in tests",
+  "inherited_fold": "PASS",
+  "deterministic_repeat": {
+    "qualified_equal": true,
+    "objective_difference": 0.0,
+    "parameter_difference": 0.0
+  },
+  "injected_failure": {
+    "qualified": false,
+    "success": false,
+    "message": "STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT",
+    "objective": 2.2157716928185938,
+    "parameters": [
+      0.4596586502555118,
+      0.10353405712551883,
+      -0.17678618645271885,
+      -0.7202909475593348,
+      0.8075676008892334,
+      -3.0478224992900076,
+      0.1626411635477887
+    ],
+    "projected_gradient": 0.3533584565011205,
+    "calls": 2,
+    "iterations": 1,
+    "radius": 0.05,
+    "tau": 0.1,
+    "boundaries": []
+  },
+  "fits": [
+    {
+      "kind": "H",
+      "fold": 0,
+      "train_hash": "13f7e5f062a37b605ad6dad9b3978bb413a353a34453527ace7412dd6df081c3",
+      "test_hash": "697417f458dde727d1666e1c85f528eafad469256e936898b2a843fbb6717ab0",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9982650057996951,
+          "parameters": [
+            -2.5984814071774545,
+            0.8238607707770921,
+            0.09851744363786029,
+            -1.2013225391080855,
+            3.5106511970444596,
+            -0.06408272136924942,
+            0.25907463237627004
+          ],
+          "projected_gradient": 2.5567257312675284e-07,
+          "calls": 40,
+          "iterations": 36,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [],
+          "seconds": 0.7843108210000764
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9982650057998634,
+          "parameters": [
+            -2.598478962040282,
+            0.8238593409881046,
+            0.09851728658038397,
+            -1.2013225505262386,
+            3.510649502831443,
+            -0.06408373930575824,
+            0.2590747632355014
+          ],
+          "projected_gradient": 4.772647621987397e-07,
+          "calls": 43,
+          "iterations": 35,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [],
+          "seconds": 0.8453722560000188
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 2.01422699971044,
+          "parameters": [
+            -5.0,
+            0.7438256773686766,
+            -0.010047449166716897,
+            -1.0826996235321287,
+            5.962673534454,
+            0.9471323184858635,
+            0.0
+          ],
+          "projected_gradient": 5.330772823164409e-09,
+          "calls": 54,
+          "iterations": 45,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            0,
+            6
+          ],
+          "seconds": 0.26092994499992983
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 1.945508228709827,
+        "marginal_task": 1.8115801152352617,
+        "joint_participant": 2.0177750506321726,
+        "joint_task": 1.8738321975440788
+      }
+    },
+    {
+      "kind": "H",
+      "fold": 1,
+      "train_hash": "21d92386b34acd36fc75954ab587334bfd604a85c1767b843c7e41ac1388930b",
+      "test_hash": "1aa54cba3076d8398e8ccd41446bf0cad0d82bdda1470e7bd7a7823531078f16",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.958945005259231,
+          "parameters": [
+            0.011461373007126668,
+            0.8690521226337958,
+            0.11413362501852593,
+            -1.0454875686630776,
+            2.394732404993561,
+            -4.874441721017876,
+            0.0
+          ],
+          "projected_gradient": 6.291797064773841e-08,
+          "calls": 38,
+          "iterations": 37,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.17126424499997484
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.9589450052592325,
+          "parameters": [
+            0.011461088908421277,
+            0.8690522194521584,
+            0.11413376022118135,
+            -1.045487549103502,
+            2.3947323225456745,
+            -4.874441358848256,
+            0.0
+          ],
+          "projected_gradient": 7.930321604954216e-08,
+          "calls": 49,
+          "iterations": 45,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.18162036500007162
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.9589450052592372,
+          "parameters": [
+            0.011460624841242764,
+            0.869051998403977,
+            0.11413385272711946,
+            -1.0454876511535278,
+            2.3947289275006516,
+            -4.874438030673895,
+            0.0
+          ],
+          "projected_gradient": 8.746358751143823e-08,
+          "calls": 58,
+          "iterations": 47,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.2228176569999505
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 2.372081524637096,
+        "marginal_task": 2.336659166782626,
+        "joint_participant": 2.3720815246370965,
+        "joint_task": 2.336659166782626
+      }
+    },
+    {
+      "kind": "H",
+      "fold": 2,
+      "train_hash": "353abeab3d8b0fb6be71a7d68311e6168e996ba3cfc0369261aadd4a0d63d689",
+      "test_hash": "0e8a50a8c58177210a3b2f2a7d7df334b2cccf24b3b110fd4747620b6339aa48",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": false,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 2.072283727143267,
+          "parameters": [
+            -4.816253864611592,
+            0.620641332372827,
+            -0.30942158094288863,
+            -1.2193209587517915,
+            5.90888618883711,
+            1.061399264531356,
+            0.0
+          ],
+          "projected_gradient": 0.0005977481423256256,
+          "calls": 44,
+          "iterations": 39,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.1969266470000548
+        },
+        {
+          "qualified": false,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 2.0722830083760835,
+          "parameters": [
+            -4.907910027915011,
+            0.6206915281453289,
+            -0.30934445631570684,
+            -1.2197476679758958,
+            6.0,
+            1.0823321224215632,
+            0.0
+          ],
+          "projected_gradient": 0.0005234460237973962,
+          "calls": 51,
+          "iterations": 40,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.13143838999997115
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 2.0722820191061366,
+          "parameters": [
+            -4.90738712482683,
+            0.620437815368408,
+            -0.3094106559174358,
+            -1.21979453288509,
+            6.0,
+            1.0785498318382156,
+            0.0
+          ],
+          "projected_gradient": 3.582959078865175e-07,
+          "calls": 58,
+          "iterations": 49,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.15696070399997097
+        }
+      ],
+      "selected": 2,
+      "test_scores": {
+        "marginal_participant": 1.9727144196718518,
+        "marginal_task": 2.0871652504590634,
+        "joint_participant": 1.9727144196718518,
+        "joint_task": 2.087165250459063
+      }
+    },
+    {
+      "kind": "H",
+      "fold": 3,
+      "train_hash": "24ed163f7e6571df1882a987d3afe0c02d322a9fc02fde7f73f3ae91e466729a",
+      "test_hash": "ceb0bb0fcf938a5ccdb6ef229d20253dd3bd111d521b10d0f68280eaf01ef4c6",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.8402120753492233,
+          "parameters": [
+            0.37589959855994837,
+            1.0205118312538786,
+            0.12430501130212268,
+            -1.1483341003583654,
+            6.0,
+            -6.708097197719382,
+            0.0
+          ],
+          "projected_gradient": 9.160583000489275e-09,
+          "calls": 59,
+          "iterations": 50,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.20346028099993418
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.8509875176206845,
+          "parameters": [
+            -1.032471264460203,
+            1.0583525485124488,
+            0.06015367541662398,
+            -1.1503798651671933,
+            1.9951169413068497,
+            -0.9329460743340918,
+            0.0
+          ],
+          "projected_gradient": 7.525303682559548e-07,
+          "calls": 40,
+          "iterations": 35,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.17717463700000735
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.8509875176204404,
+          "parameters": [
+            -1.0324818295236082,
+            1.0583527924365506,
+            0.060153396251179846,
+            -1.1503800482156812,
+            1.9951268702740497,
+            -0.9329368956347149,
+            0.0
+          ],
+          "projected_gradient": 1.1058640132094455e-08,
+          "calls": 42,
+          "iterations": 37,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.11913139099999626
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 2.9113008978187853,
+        "marginal_task": 2.7508331853122123,
+        "joint_participant": 2.9113008978187853,
+        "joint_task": 2.7508331853122128
+      }
+    },
+    {
+      "kind": "H",
+      "fold": 4,
+      "train_hash": "038eb4b65833bc90805a52b947f2fe5eb4cc316d50eb3189802152382cd365a1",
+      "test_hash": "8148b42b297591830af6983d0b862779855e2df1d80352969373e5e64e33e111",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.8733384474709829,
+          "parameters": [
+            0.45441616333778473,
+            0.5736578137009584,
+            -0.11313387171019776,
+            -0.9784551335707417,
+            6.0,
+            -6.0583152610667135,
+            0.0
+          ],
+          "projected_gradient": 4.1765476195554374e-08,
+          "calls": 47,
+          "iterations": 40,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.13972113199997693
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.873338447470986,
+          "parameters": [
+            0.4544160989723865,
+            0.5736578791685732,
+            -0.11313369084992886,
+            -0.9784551891848318,
+            6.0,
+            -6.058315402920162,
+            0.0
+          ],
+          "projected_gradient": 6.884682038355017e-08,
+          "calls": 66,
+          "iterations": 51,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.1512210139999297
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.873338447470991,
+          "parameters": [
+            0.45441631177836084,
+            0.5736577382787491,
+            -0.1131338335090318,
+            -0.9784550608639201,
+            6.0,
+            -6.058315444874489,
+            0.0
+          ],
+          "projected_gradient": 9.588105921026768e-08,
+          "calls": 61,
+          "iterations": 51,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.10243540499993742
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 2.9059826291848787,
+        "marginal_task": 2.7714996174958024,
+        "joint_participant": 2.9059826291848783,
+        "joint_task": 2.7714996174958024
+      }
+    },
+    {
+      "kind": "L",
+      "fold": 0,
+      "train_hash": "13f7e5f062a37b605ad6dad9b3978bb413a353a34453527ace7412dd6df081c3",
+      "test_hash": "697417f458dde727d1666e1c85f528eafad469256e936898b2a843fbb6717ab0",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9957369682768114,
+          "parameters": [
+            -0.5472788372775212,
+            0.8342048578314551,
+            0.09149468259823952,
+            -1.2309816175624095,
+            1.4180576948748267,
+            -1.625169492909253,
+            0.27968854311864577
+          ],
+          "projected_gradient": 1.3828088157126148e-07,
+          "calls": 27,
+          "iterations": 25,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [],
+          "seconds": 0.5276270089999571
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9957369682769803,
+          "parameters": [
+            -0.5472791390721911,
+            0.8342045920391146,
+            0.09149439908961013,
+            -1.2309812478430402,
+            1.418058374443768,
+            -1.6251695656146747,
+            0.2796885715126801
+          ],
+          "projected_gradient": 2.8452611650975953e-07,
+          "calls": 25,
+          "iterations": 24,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [],
+          "seconds": 0.5003987410000263
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 2.016515528177187,
+          "parameters": [
+            -0.2830300088078629,
+            0.7457633858562601,
+            -0.03104359946957656,
+            -1.0876153071735184,
+            1.2262539743774117,
+            -1.3980876758562897,
+            0.0
+          ],
+          "projected_gradient": 2.2252572176584273e-07,
+          "calls": 33,
+          "iterations": 25,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.24409988200000043
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 1.9561298609072117,
+        "marginal_task": 1.8206826214601715,
+        "joint_participant": 2.0568465086183823,
+        "joint_task": 1.910307182180783
+      }
+    },
+    {
+      "kind": "L",
+      "fold": 1,
+      "train_hash": "21d92386b34acd36fc75954ab587334bfd604a85c1767b843c7e41ac1388930b",
+      "test_hash": "1aa54cba3076d8398e8ccd41446bf0cad0d82bdda1470e7bd7a7823531078f16",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9658256175934938,
+          "parameters": [
+            -0.5445114918816446,
+            0.868145349186599,
+            0.17134986054509968,
+            -1.1130171570344833,
+            1.4882509670161201,
+            -2.6576225698744755,
+            0.23546929303061886
+          ],
+          "projected_gradient": 4.883838963520848e-07,
+          "calls": 32,
+          "iterations": 26,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [],
+          "seconds": 0.5414849000000004
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.9658256175934115,
+          "parameters": [
+            -0.5445113708136614,
+            0.8681448767999249,
+            0.17134985353645113,
+            -1.1130172088294057,
+            1.4882507289012632,
+            -2.6576223776215353,
+            0.23546910001200919
+          ],
+          "projected_gradient": 6.592148473448523e-08,
+          "calls": 36,
+          "iterations": 31,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [],
+          "seconds": 0.5921625810000251
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.9657360230465588,
+          "parameters": [
+            0.29241473295282333,
+            0.8919980154548326,
+            0.07588224325837298,
+            -1.0368311782182773,
+            1.7255940154772325,
+            -4.697873985995164,
+            0.0
+          ],
+          "projected_gradient": 3.3576063596107986e-08,
+          "calls": 73,
+          "iterations": 53,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.17120611500001814
+        }
+      ],
+      "selected": 2,
+      "test_scores": {
+        "marginal_participant": 2.328158486726164,
+        "marginal_task": 2.299524251702171,
+        "joint_participant": 2.328158486726164,
+        "joint_task": 2.299524251702172
+      }
+    },
+    {
+      "kind": "L",
+      "fold": 2,
+      "train_hash": "353abeab3d8b0fb6be71a7d68311e6168e996ba3cfc0369261aadd4a0d63d689",
+      "test_hash": "0e8a50a8c58177210a3b2f2a7d7df334b2cccf24b3b110fd4747620b6339aa48",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 2.0683683065684804,
+          "parameters": [
+            0.01327407553075152,
+            0.612619952317572,
+            -0.32590275392202084,
+            -1.2292317808489335,
+            1.0679659298543092,
+            -1.5032931495303914,
+            0.0
+          ],
+          "projected_gradient": 2.6155539520344995e-07,
+          "calls": 26,
+          "iterations": 22,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.18517347199997403
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 2.0654340491446406,
+          "parameters": [
+            -0.1289030354862601,
+            0.6418362208605094,
+            -0.31644506607396994,
+            -1.2729626890169805,
+            1.1949861640253918,
+            -1.5707302777381134,
+            0.1390657844526551
+          ],
+          "projected_gradient": 9.71014691347749e-07,
+          "calls": 30,
+          "iterations": 25,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [],
+          "seconds": 0.5716140190000942
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 2.0683683065684644,
+          "parameters": [
+            0.013273995571613153,
+            0.6126199542945305,
+            -0.3259028700905763,
+            -1.2292317482355613,
+            1.0679659828166574,
+            -1.5032930986315731,
+            0.0
+          ],
+          "projected_gradient": 3.312146921313763e-08,
+          "calls": 29,
+          "iterations": 25,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.14101035600003797
+        }
+      ],
+      "selected": 1,
+      "test_scores": {
+        "marginal_participant": 1.9847177664337519,
+        "marginal_task": 2.1069128870255938,
+        "joint_participant": 2.0172878291934935,
+        "joint_task": 2.1503396373719164
+      }
+    },
+    {
+      "kind": "L",
+      "fold": 3,
+      "train_hash": "24ed163f7e6571df1882a987d3afe0c02d322a9fc02fde7f73f3ae91e466729a",
+      "test_hash": "ceb0bb0fcf938a5ccdb6ef229d20253dd3bd111d521b10d0f68280eaf01ef4c6",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.834924254545568,
+          "parameters": [
+            0.5013052642704027,
+            1.005690958775399,
+            0.13619328033442976,
+            -1.1514757036785779,
+            6.0,
+            -5.746197862755554,
+            0.0
+          ],
+          "projected_gradient": 5.0502402364205334e-09,
+          "calls": 59,
+          "iterations": 47,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            4,
+            6
+          ],
+          "seconds": 0.13669389999995474
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.8553261518864423,
+          "parameters": [
+            -0.44973548576620986,
+            1.061732934379323,
+            0.052419606283177524,
+            -1.1484238096476558,
+            1.3313708660547228,
+            -1.4589016612434422,
+            0.0
+          ],
+          "projected_gradient": 3.228030358076381e-08,
+          "calls": 29,
+          "iterations": 23,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.16995053200002985
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.8553261518864486,
+          "parameters": [
+            -0.4497357851249447,
+            1.0617329973714036,
+            0.05241970653118568,
+            -1.1484238427717446,
+            1.3313710722431567,
+            -1.4589011878793425,
+            0.0
+          ],
+          "projected_gradient": 6.91039027424234e-08,
+          "calls": 36,
+          "iterations": 26,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.19949933899999905
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 2.9701557198454926,
+        "marginal_task": 2.817350267348711,
+        "joint_participant": 2.970155719845492,
+        "joint_task": 2.8173502673487105
+      }
+    },
+    {
+      "kind": "L",
+      "fold": 4,
+      "train_hash": "038eb4b65833bc90805a52b947f2fe5eb4cc316d50eb3189802152382cd365a1",
+      "test_hash": "8148b42b297591830af6983d0b862779855e2df1d80352969373e5e64e33e111",
+      "train_participants": 8,
+      "test_participants": 2,
+      "starts": [
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+          "objective": 1.9074854945186952,
+          "parameters": [
+            0.08630940231708766,
+            0.48826713053795634,
+            -0.08606824380892432,
+            -0.9632262418560443,
+            1.3160585727216478,
+            -2.1862558409004946,
+            0.0
+          ],
+          "projected_gradient": 3.9602513678127504e-08,
+          "calls": 24,
+          "iterations": 21,
+          "radius": 0.05,
+          "tau": 0.1,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.15808573699996487
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9074854945188036,
+          "parameters": [
+            0.08630932867810373,
+            0.48826669090940383,
+            -0.08606836695097944,
+            -0.9632262610445058,
+            1.316059103772108,
+            -2.18625620805505,
+            0.0
+          ],
+          "projected_gradient": 2.0403872000827883e-07,
+          "calls": 23,
+          "iterations": 22,
+          "radius": 0.2,
+          "tau": 0.4,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.19844123200005015
+        },
+        {
+          "qualified": true,
+          "success": true,
+          "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+          "objective": 1.9074854945188386,
+          "parameters": [
+            0.08630792782402931,
+            0.4882672347688139,
+            -0.08606778217687053,
+            -0.9632262810533273,
+            1.3160595163636868,
+            -2.1862540505075327,
+            0.0
+          ],
+          "projected_gradient": 3.2293744042788397e-07,
+          "calls": 29,
+          "iterations": 27,
+          "radius": 0.8,
+          "tau": 0.8,
+          "boundaries": [
+            6
+          ],
+          "seconds": 0.06131742699994902
+        }
+      ],
+      "selected": 0,
+      "test_scores": {
+        "marginal_participant": 2.708708878481951,
+        "marginal_task": 2.6838077859397855,
+        "joint_participant": 2.708708878481951,
+        "joint_task": 2.6838077859397855
+      }
+    }
+  ],
+  "optimizer_failures": [],
+  "fit_refinements": [
+    {
+      "kind": "H",
+      "fold": 0,
+      "objective": 1.532107773982716e-14,
+      "gradient": 1.105349260458393e-13,
+      "scores": 4.285460875053104e-14
+    },
+    {
+      "kind": "H",
+      "fold": 1,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    },
+    {
+      "kind": "H",
+      "fold": 2,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    },
+    {
+      "kind": "H",
+      "fold": 3,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    },
+    {
+      "kind": "H",
+      "fold": 4,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    },
+    {
+      "kind": "L",
+      "fold": 0,
+      "objective": 1.2878587085651816e-14,
+      "gradient": 1.0165499847574293e-13,
+      "scores": 3.530509218307998e-14
+    },
+    {
+      "kind": "L",
+      "fold": 1,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    },
+    {
+      "kind": "L",
+      "fold": 2,
+      "objective": 3.9968028886505635e-15,
+      "gradient": 9.52813903386898e-14,
+      "scores": 4.1744385725905886e-14
+    },
+    {
+      "kind": "L",
+      "fold": 3,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    },
+    {
+      "kind": "L",
+      "fold": 4,
+      "objective": 0.0,
+      "gradient": 0.0,
+      "scores": 0.0
+    }
+  ],
+  "qualified_fits": 10,
+  "failed_starts": 2,
+  "full_result_sha256": "fa00eff8a18e06fa93e9ad0da403481b2edadf2412f9cc10ea1f3d10f504f54a"
+}

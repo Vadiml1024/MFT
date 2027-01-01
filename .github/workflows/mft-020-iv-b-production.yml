@@ -1,0 +1,10 @@
+name: IV-B archived production numerics
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - run: echo 'Archived synthetic results only. Completed run 53146776328. No fitting or numerical execution.'

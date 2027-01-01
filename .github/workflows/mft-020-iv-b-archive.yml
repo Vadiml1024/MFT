@@ -1,0 +1,10 @@
+name: IV-B completed archive transfer
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 1
+    steps:
+      - run: echo 'Exact archive transfer completed in run 53147205450. No computation, download or repository write.'
