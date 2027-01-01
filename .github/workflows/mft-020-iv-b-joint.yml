@@ -1,0 +1,46 @@
+name: IV-B joint numerical verification (one-shot)
+on:
+  pull_request:
+    types: [opened]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.head_ref == 'research/mft-020-iv-b-joint' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Synthetic only, reproduce refined validation
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --version
+          node -p 'process.versions.v8'
+          git rev-parse HEAD
+          sha256sum research/MFT-020/iv_b_joint*.mjs
+          time node research/MFT-020/iv_b_joint_refined.mjs > "$RUNNER_TEMP/iv-b-joint-ci.json"
+          sha256sum "$RUNNER_TEMP/iv-b-joint-ci.json"
+          node --input-type=module <<'JS'
+          import fs from 'node:fs';
+          import assert from 'node:assert/strict';
+          const a=JSON.parse(fs.readFileSync('research/MFT-020/results/iv-b-joint-refined-local.json','utf8'));
+          const b=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP+'/iv-b-joint-ci.json','utf8'));
+          assert.deepEqual(b.counts,a.counts);
+          assert.equal(b.failures.length,0);
+          assert.equal(b.empirical_fits,0);
+          let max=0,grad=0;
+          for(let i=0;i<a.rows.length;i++){
+            const x=a.rows[i],y=b.rows[i];
+            assert.deepEqual([x.n,x.pattern,x.s,x.tau,x.c,x.mu],[y.n,y.pattern,y.s,y.tau,y.c,y.mu]);
+            max=Math.max(max,Math.abs(x.logp-y.logp),Math.abs(x.reference-y.reference));
+            if(x.gradient_fd) for(let j=0;j<x.gradient_fd.length;j++)grad=Math.max(grad,Math.abs(x.gradient_fd[j]-y.gradient_fd[j])/(1+Math.abs(x.gradient_fd[j])));
+          }
+          assert.ok(max<1e-7 && grad<2e-6);
+          console.log('IV_B_JOINT_CI '+JSON.stringify({counts:b.counts,maxima:b.maxima,failures:b.failures,cross_runtime_logp_difference:max,cross_runtime_scaled_gradient_difference:grad,engine:b.engine,empirical_fits:b.empirical_fits}));
+          JS
+          cat "$RUNNER_TEMP/iv-b-joint-ci.json"
