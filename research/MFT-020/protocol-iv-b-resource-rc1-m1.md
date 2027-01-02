@@ -1,0 +1,17 @@
+# RC1-M1 r1 — one additional memory-envelope probe
+2 January 2027. Authorized under the PI's delegated RC1/Q2 corrective research cycle. Commit before execution. This is a new bounded test, not a retry or reclassification of RC1 r1.
+
+## Trigger and preserved adverse finding
+RC1 r1 completed all eight declared control cases successfully. Its raw PASS is preserved. However each worker already had 218447872 bytes mapped at entry despite a requested/read-back 128MiB AS limit. A lower RLIMIT_AS does not remove existing mappings; the Linux getrlimit manual explicitly permits lowering a limit below current consumption. Therefore the original 128MiB footprint and aggregate 512MiB reservation were not demonstrated. RES03 remains a limitation of r1, not repaired retroactively. Q1's historical CPU discrepancy is still unresolved.
+
+## Exact new case and stopping rule
+One guardian, one isolated standard-library worker; no model import, fit, participant data or network. Verify the pinned r1 final receipt and all eight case outcomes. Record guardian and worker initial /proc identities and address space. Guardian soft/hard AS=(256MiB,1GiB), CPU=(5s,12s); the higher hard limits permit the child to set its own authorized ceilings after fork. Worker soft/hard AS=(1GiB,1GiB), CPU=(2s,2s), wall5s with0.2s TERM/KILL grace and2s cleanup reserve, using the exact RC1 r1 supervisor. One anonymous 1GiB mapping request without touching any pages. Required: initial and final worker mappings below1GiB; mapping rejected specifically with MemoryError or ENOMEM; normal exit0; no guard intervention; reaped CPU<=2.25s; no surviving group. An unexpected successful mapping is closed immediately and FAIL. No retries.
+
+Guardian initial/final mappings must be below256MiB; sampled worker group mapping<=1GiB. Nominal concurrent AS reservation1.25GiB, not a hard aggregate cgroup limit. Per-process soft limits, initial checks and cooperative topology only; sampling can miss transient peaks. This does not certify RSS, physical allocation exhaustion, adversarial descendants or host-loss recovery. Parent-death and cleanup behavior reuse the finite RC1 tests, not a new untested topology.
+
+Whole probe budget10CPU seconds including guardian and reaped child,15wall seconds. External command: GNU timeout TERM12s/KILL+1s under /usr/bin/time -v. Atomic attempt lock, start, worker result and reconciliation; original files never rewritten. Failure or missing terminal receipt blocks Q2. A pass permits separate Q2 source/input/environment review; it does not authorize optimizer or empirical work.
+
+## Evidence and review
+Pin implementation, this protocol, immutable RC1 supervisor, RC1 final hash and source manifest before execution. Record exact source commit, command, full-process resource stderr, return code, final sealed JSON, /proc limit read-back and guardian/worker identities. run_id/job_id=null for local execution. Same-assistant static critical review only. The single mapping request tests the intended Q2 AS ceiling, not a new resource stress campaign.
+
+Primary sources consulted 2 January 2027: Linux man-pages getrlimit(2), https://man7.org/linux/man-pages/man2/getrlimit.2.html (lowering below current consumption and RLIMIT_AS); PR_SET_PDEATHSIG and PR_SET_CHILD_SUBREAPER man-pages (fork/parent death/orphan reaping). Python3.13 resource documentation (served3.13.18, runtime3.13.5), https://docs.python.org/3.13/library/resource.html . These describe semantics, not an independent proof of this runtime's implementation.
