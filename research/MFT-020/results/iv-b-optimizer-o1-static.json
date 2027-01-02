@@ -1,0 +1,171 @@
+{
+  "base": "1662564342c06c2e78d3b0afa1a3b19e908e9ab9",
+  "scope": "static source and exact-rational arithmetic only",
+  "checks": [
+    {
+      "name": "syntax:iv_b_optimizer_gate_o1.py",
+      "passed": true,
+      "evidence": "ast.parse plus compile; code object not executed"
+    },
+    {
+      "name": "gate_import_scope",
+      "passed": true,
+      "evidence": [
+        "__future__",
+        "dataclasses",
+        "enum",
+        "math",
+        "typing"
+      ]
+    },
+    {
+      "name": "no_named_model_or_launcher_call",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "name": "syntax:test_iv_b_optimizer_gate_o1.py",
+      "passed": true,
+      "evidence": "ast.parse plus compile; code object not executed"
+    },
+    {
+      "name": "authored_tests",
+      "passed": true,
+      "evidence": [
+        "test_exact_lower_and_upper_signs",
+        "test_near_boundary_is_not_exact_boundary",
+        "test_infeasible_and_nonfinite_rejected",
+        "test_numerical_budget_is_fatal",
+        "test_explicit_optimizer_budget_is_distinct",
+        "test_other_exception_classes",
+        "test_coverage_is_not_just_a_count",
+        "test_descent_overrides_success",
+        "test_numerical_failure_precedes_success",
+        "test_unresolved_curvature_is_not_pass",
+        "test_empty_campaign_is_incomplete",
+        "test_budget_exhaustion_stops_successor",
+        "test_complete_ordered_campaign_is_only_finite_screen",
+        "test_nonboolean_flags_block"
+      ]
+    },
+    {
+      "name": "polynomial_identity_k0",
+      "passed": true,
+      "evidence": {
+        "L_tau_zero": "0",
+        "L_tautau_zero": "0",
+        "F_v_zero": "0"
+      }
+    },
+    {
+      "name": "polynomial_identity_k1",
+      "passed": true,
+      "evidence": {
+        "L_tau_zero": "0",
+        "L_tautau_zero": "2",
+        "F_v_zero": "1"
+      }
+    },
+    {
+      "name": "polynomial_identity_k2",
+      "passed": true,
+      "evidence": {
+        "L_tau_zero": "0",
+        "L_tautau_zero": "0",
+        "F_v_zero": "0"
+      }
+    },
+    {
+      "name": "polynomial_identity_k3",
+      "passed": true,
+      "evidence": {
+        "L_tau_zero": "0",
+        "L_tautau_zero": "0",
+        "F_v_zero": "0"
+      }
+    },
+    {
+      "name": "polynomial_identity_k4",
+      "passed": true,
+      "evidence": {
+        "L_tau_zero": "0",
+        "L_tautau_zero": "0",
+        "F_v_zero": "0"
+      }
+    },
+    {
+      "name": "band_is_not_exact_face",
+      "passed": true,
+      "evidence": {
+        "v": "1/1000000000000000",
+        "derivative": "1",
+        "feasible_change": "-1/2000000000000000"
+      }
+    },
+    {
+      "name": "mixed_direction_counterexample",
+      "passed": true,
+      "evidence": "positive axes; (1,1)^T H (1,1)=-4"
+    },
+    {
+      "name": "pairwise_positive_but_three_way_descent",
+      "passed": true,
+      "evidence": {
+        "two_by_two_determinants": [
+          "16/25",
+          "16/25",
+          "16/25"
+        ],
+        "all_ones_quadratic": "-3/5"
+      }
+    },
+    {
+      "name": "semidefinite_is_not_sufficient",
+      "passed": true,
+      "evidence": "-x^4 has first/second derivatives zero at zero but a negative value at x=1/10"
+    },
+    {
+      "name": "published_variance_sign_H1",
+      "passed": true,
+      "evidence": {
+        "quoted_derivative": "-0.2036875290612457",
+        "source": "MFT-020-tranche-4b-boundary.md; not a new raw-payload audit"
+      }
+    },
+    {
+      "name": "published_variance_sign_H2",
+      "passed": true,
+      "evidence": {
+        "quoted_derivative": "-0.22492010179521743",
+        "source": "MFT-020-tranche-4b-boundary.md; not a new raw-payload audit"
+      }
+    }
+  ],
+  "passed": 16,
+  "failures": 0,
+  "source_files": {
+    "iv_b_optimizer_gate_o1.py": {
+      "bytes": 7752,
+      "sha256": "8b2e58c50f87b1fa39729c660d0f99c51a41934d42e60cc71eb78c5e4d0565b2",
+      "git_blob": "cdfcb585f4a9d521e91efac831536dfeb40520c1"
+    },
+    "test_iv_b_optimizer_gate_o1.py": {
+      "bytes": 4209,
+      "sha256": "98ff0446c73898b4dfd5303628a7682a54538879a9a6a9513219c8a2c728b63c",
+      "git_blob": "475ed51568c23adaa2f362b4885e0e0b677a7ba5"
+    },
+    "audit_iv_b_optimizer_o1_static.py": {
+      "bytes": 5032,
+      "sha256": "0e01672c9c27c6175c71314c4c0d86d58241fbefbf0cf2fd2830e2534ca78571",
+      "git_blob": "5731ed9bc4943fffdbc47a90b3bf9424892677c6"
+    }
+  },
+  "policy_runtime_tests": "NOT_RUN",
+  "model_evaluations": 0,
+  "optimizer_starts": 0,
+  "fault_injections": 0,
+  "empirical_fits": 0,
+  "bootstrap_replicates": 0,
+  "independent_external_review": false,
+  "candidate": "NOT_RELEASED_FOR_FITTING"
+}
