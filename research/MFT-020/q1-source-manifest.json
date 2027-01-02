@@ -1,0 +1,12 @@
+{
+  "base": "9af20f097206e4157a6bae77fdbc6e3d9129b013",
+  "files": {
+    "iv_b_variance.py": "83e275a2622befb5a2f20d64f8e2d87aebdd0b8681b9497679d8d344c54bfeba",
+    "iv_b_production.py": "d31ca75c5d9009cccfb5ffc10c2049f6ab1e1a7f64e3aee76f8c117fa3d50337",
+    "validate_iv_b_production.py": "3a766467f93be359ba6d16de55f0f0304628dad8852572b5a7013ee01368b55b",
+    "iv_b_q1_reference.py": "d9bb1891e05e82bff6e4c5716d44f3355c23245e18788e316cf52db24f079c5d",
+    "validate_iv_b_q1.py": "c51b8935bccf32e73e17e4f91a83ce0bd9b154e0826f5a6829176c172ee46d26",
+    "run_iv_b_q1.sh": "5d8c2e30979802110f81f0b808bae127946fd0097133fb5223e15ee4153b2113",
+    "protocol-iv-b-variance-qualification-q1.md": "225e2d3a9ee50d481aeea74f3b8ca86c5feb913d23f888fc7bce77918a251e45"
+  }
+}
