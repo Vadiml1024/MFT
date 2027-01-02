@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-02",
+  "base_commit": "9af20f097206e4157a6bae77fdbc6e3d9129b013",
+  "source_commit": "f16ecf02c6a8f41d9409aee6deeb993eca1e2d9d",
+  "contract_commit": "3d5109c95814ed05beeddb3703d49b7bfc4beb37",
+  "source_manifest_sha256": "bd89f1a359f0233d92acb00d10512c2f369ee1f9641e26f7f23d568cb2b94567",
+  "protocol_sha256": "225e2d3a9ee50d481aeea74f3b8ca86c5feb913d23f888fc7bce77918a251e45",
+  "source_bundle": "5304e849f0ddb09474eb478930bb5f4d707007c90b93611e53828573800b39ee",
+  "candidate_sha256": "83e275a2622befb5a2f20d64f8e2d87aebdd0b8681b9497679d8d344c54bfeba",
+  "input_sha256": "142b28b2143a9dd1660e8e3fd6801253c0e831256296c2d99318e5093e12d020",
+  "fixture_sha256": "9dfc0cba5d2b89ad684c142723cb4efe6dbcd44213001fad5c112d1bd154a26a",
+  "fold_sha256": "82c681da1724c4905a76da1805571d5da8d5b15c4b4c2ed07ff0b12600f9ee8b",
+  "grid_sha256": "6274b86a5a5a2d8aff7e88b2ed7cdcc27b69c697f38ab7a9ef833df19b5a1572",
+  "PR50_zip_sha256": "9f9776b9bd6421a8ef99881d8b207e66f8ae9a35bfe33d849c29226beded8b32",
+  "stage_status": {"A": "PASS_WITHIN_48_CASE_SCOPE", "B": "TIMED_OUT", "C": "NOT_RUN"},
+  "overall": "INCOMPLETE_NOT_QUALIFIED; resource conformance not established",
+  "run_id": null,
+  "job_id": null,
+  "optimizer_starts": 0,
+  "empirical_fits": 0,
+  "bootstrap_replicates": 0,
+  "stage_A_json_sha256": "87dad41a0b1fb21a5314a01541d443316c20811849dda71184cd262d4f98ca70",
+  "stage_B_json_sha256": "9176094c10ba04aad88bfbfdbac211c23af51c95493e7bcc874dbcba0b328f70",
+  "archive": {
+    "reconstructed_name": "iv-b-q1-results.tar.xz",
+    "bytes": 73548,
+    "sha256": "53b08c9aac6d97d74c3c9d2dd249a4b86fa3295047f0b3ba7ba4c45ebcf674a7",
+    "directory": "iv-b-q1-archive",
+    "reconstruction": "Concatenate parts in listed order; verify overall SHA256 before extracting. No computation is performed by reconstruction.",
+    "parts": [
+      {"name":"archive-part-01.bin","bytes":12288,"sha256":"f22ff483a65fa9d0b767a409e192dccc8975a6b488a35ebf5fb3682acf2218be","git_blob":"b3b18d1184a5a9a6fee227eac2e43beead51f363"},
+      {"name":"archive-part-02.bin","bytes":12288,"sha256":"cf24c1ea4a707a6bd9ab291c852fdef939aff662bc9f0e3a9b34cb84af632e82","git_blob":"03a74fc4fc5e4ec88767a4a648369879c116db76"},
+      {"name":"archive-part-03.bin","bytes":12288,"sha256":"6afc38e7300fb4b71124b2ad2fdd4561f782cda3f377530bb4ff00a63ddd6754","git_blob":"9546aa4abd34420130733f28e7d9cdb28947965b"},
+      {"name":"archive-part-04.bin","bytes":12288,"sha256":"1de27a654a0a48378e1270fc5f9a7cc1621055707b3bb50d5efa17c658549dcb","git_blob":"5ecb2a80336595d8501104dccc517af29beea68e"},
+      {"name":"archive-part-05.bin","bytes":12288,"sha256":"4f149f6c0f13be6402191eb9d976695e3e15dc8e75ba7a231990eeef9cfa251f","git_blob":"1b9336d6d02c54bba8e8f6fd9760370e638a13f2"},
+      {"name":"archive-part-06.bin","bytes":12108,"sha256":"d6e668446b034bbee464f2ad39aaa82aa8c62068dcd7c4beb2ebded0e8d56b38","git_blob":"69f51a247a092f5d1ea72f989243f82f58115a71"}
+    ],
+    "internal_manifest": "manifest.json pins exact outputs, progress files, logs, receipts, static preflight, execution reconciliation and audit",
+    "execution_record_sha256": "3fe536aaa89ec2656407bb9bf84a756bc6b2ae0902829e0b5df7d1dd47692cf9",
+    "audit_sha256": "09d9af737dc9a2446c8c185dd987396a44c71e6b1dc9788e5dcd962cbcc88b87"
+  },
+  "important_limits": [
+    "Raw stage-status.txt says B NOT_RUN because the surrounding tool timeout interrupted the launcher. B.json and logs establish actual B TIMED_OUT; execution.json reconciles without changing originals.",
+    "B final row still has RUNNING as its row-level status; the enclosing stage is TIMED_OUT and that row is incomplete.",
+    "B-exit.txt was not written. B-resource.log records exit1; no substitute raw exit file was invented.",
+    "Configured40CPU-second RLIMIT_CPU was not demonstrated to enforce the ceiling: B reported42.72CPU seconds in resource stderr and41.947584 in its final payload.",
+    "No complete Q1 PASS, source qualification, optimizer repair or empirical release is claimed."
+  ]
+}
