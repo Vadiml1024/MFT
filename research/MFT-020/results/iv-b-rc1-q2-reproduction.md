@@ -1,0 +1,12 @@
+# RC1/Q2 archive inspection and reproduction boundaries
+The companion tar.xz stores exact new raw logs, locks, interrupted checkpoint bytes, reconciliations, final/progress envelopes, audited synthetic fixture, read-only audit outputs/scripts and executed sources. The outer JSON manifest supplies its byte count and SHA256; the inner manifest supplies every member's size and SHA256. Verify before extracting into a new directory. No extraction operation evaluates a numerical model.
+
+The original Q1 A/B inputs remain in the unchanged six-chunk Q1 archive. Reconstruct it according to `iv-b-q1-archive/README.md`, verify SHA25653b08c9aac6d97d74c3c9d2dd249a4b86fa3295047f0b3ba7ba4c45ebcf674a7, and extract to `q1-archive/` beside the new archive's `rc1-r1/`, `rc1-m1-r1/`, `q2-r1/` and `audit-r2/` directories. Never edit original locks, receipts, failed statuses or raw stale labels.
+
+Read `source-provenance.json`, `transfer-audit.json` and `cleanup-audit.json`. Transfer run53341734056 is a read-only transport job, not a numerical run. Local RC1/M1/Q2 run/job IDs are null. A sampled memory peak of zero is not evidence of zero mappings. Full-process and inner clocks measure different scopes.
+
+All three `sources/audit_*.py` scripts read existing bytes and perform arithmetic only. The Q1 audit additionally expects the repository's original PR50 ZIP and protected source/protocol files, supplied via its `--repo` argument; it must write to a NEW audit-output directory, not overwrite the pinned audit prerequisites. See each script's argument parser. The cache and new-results audits can likewise write a new result filename. Their successful arithmetic audit is not another model experiment or independent scientific replication.
+
+The `iv_b_rc1.py`, `iv_b_rc1_m1.py` and `iv_b_q2.py` entry points DO execute bounded artificial or numerical work and must not be used as automatic replay/retry commands. The recorded one-attempt protocols are exhausted. A future repetition needs its own versioned authorization, output directory, source/input identity and result record. Do not delete attempt locks or alter hashes to reuse old permission. Exact executed commits and manifests are pinned in the outer manifest and source-provenance record. The original source files are never silently patched after results.
+
+Historical Q1 remains INCOMPLETE; candidate NOT_RELEASED_FOR_FITTING. No empirical-method activation, optimizer comparison, bootstrap, participant work or normative conclusion is implied by storing or integrating this archive.

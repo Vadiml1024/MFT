@@ -1,0 +1,27 @@
+{
+  "protocol": "Q2-r1",
+  "parent": "61d9747d41e39968a1a89d3d49741932489f8aef",
+  "files": {
+    "iv_b_q2.py": "85fc6fa5f13c5b49f140fe51a15687d8bf8c515010e9a01548ebb666f64cb0b0",
+    "iv_b_rc1.py": "4acc9e6156f1c0e4198de325f5ea7102e5602d32e52cae6d764f28b938bf3596",
+    "protocol-iv-b-completion-q2-r1.md": "094f06d77324464bd1d983c5e09edf7d2c1a272d16030c7ca9f2302b0cd1721e",
+    "iv_b_variance.py": "83e275a2622befb5a2f20d64f8e2d87aebdd0b8681b9497679d8d344c54bfeba",
+    "iv_b_production.py": "d31ca75c5d9009cccfb5ffc10c2049f6ab1e1a7f64e3aee76f8c117fa3d50337",
+    "validate_iv_b_q1.py": "c51b8935bccf32e73e17e4f91a83ce0bd9b154e0826f5a6829176c172ee46d26",
+    "iv_b_q1_reference.py": "d9bb1891e05e82bff6e4c5716d44f3355c23245e18788e316cf52db24f079c5d",
+    "validate_iv_b_production.py": "3a766467f93be359ba6d16de55f0f0304628dad8852572b5a7013ee01368b55b"
+  },
+  "inputs": {
+    "q1-archive/A.json": "87dad41a0b1fb21a5314a01541d443316c20811849dda71184cd262d4f98ca70",
+    "q1-archive/B.json": "9176094c10ba04aad88bfbfdbac211c23af51c95493e7bcc874dbcba0b328f70",
+    "rc1-r1/final.json": "3eabb4dcd3dbc8f6e2c73618e1709ea28835e4d305301d8ef2ec9c170d962965",
+    "rc1-m1-r1/final.json": "1d92e5302c1d4cae002630288d3406f9b7cedb639de7a076e493ea21f39e4b68",
+    "audit-r2/q1-saved-audit-r2.json": "efe894c63a07ef18707609c020c3574811ca9c2acbdaed203f6ae4bd1f0ec997",
+    "audit-r2/q1-cache-assembly-r1.json": "44ae2cde617c35b36ca5e024effcd8df80b0f3be345947498279a68e9dff47c5",
+    "audit-r2/q2-reused-fixture.json": "a1ca820052d2d93a43d8f867675378529c60a54fd813342fd00316f873ca6421"
+  },
+  "fixture_sha256": "9dfc0cba5d2b89ad684c142723cb4efe6dbcd44213001fad5c112d1bd154a26a",
+  "fold_sha256": "82c681da1724c4905a76da1805571d5da8d5b15c4b4c2ed07ff0b12600f9ee8b",
+  "original_executed_commit": "f16ecf02c6a8f41d9409aee6deeb993eca1e2d9d",
+  "attempts": 1
+}

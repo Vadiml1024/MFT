@@ -1,0 +1,52 @@
+name: RC1 Q2 pinned evidence transfer only
+on:
+  push:
+    branches: [research/mft-020-iv-b-rc1-q2]
+    paths: [.github/workflows/mft-020-rc1-q2-transfer.yml]
+permissions:
+  contents: read
+concurrency:
+  group: mft-020-rc1-q2-evidence-transfer
+  cancel-in-progress: false
+jobs:
+  transfer:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Package existing bytes only; no model imports or evaluations
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, pathlib, subprocess, zipfile
+          base='a1c787cc0b76f8df62c5d0799186a91601db7d9d'
+          executed='f16ecf02c6a8f41d9409aee6deeb993eca1e2d9d'
+          def git(*args): return subprocess.check_output(['git',*args])
+          names=git('ls-tree','-r','--name-only',base).decode().splitlines()
+          def allowed(p):
+              return p in ['AGENTS.md','RESEARCH_CHARTER.md','theory/BASELINE.md','research/STATUS.md','research/BACKLOG.md'] or (p.startswith('agents/') and p.endswith('.md')) or (p.startswith('research/working_papers/MFT-020') and p.endswith('.md')) or (p.startswith('research/MFT-020/') and p.count('/')==2 and (p.endswith(('.md','.py','.sh')) or p=='research/MFT-020/q1-source-manifest.json')) or p.startswith('research/MFT-020/results/iv-b-q1-archive/') or p in ['research/MFT-020/results/iv-b-q1-manifest.json','research/MFT-020/results/iv-b-q1-summary.md','research/MFT-020/results/iv-b-production-ci.zip']
+          selected=[p for p in names if allowed(p)]
+          entries={}
+          out=pathlib.Path('/tmp/mft-rc1-q2-inputs.zip')
+          with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
+              def put(prefix,commit,p):
+                  b=git('show',commit+':'+p); key=prefix+'/'+p
+                  z.writestr(key,b)
+                  entries[key]={'bytes':len(b),'sha256':hashlib.sha256(b).hexdigest(),'git_blob':git('rev-parse',commit+':'+p).decode().strip()}
+              for p in selected: put('current',base,p)
+              root='research/MFT-020/'
+              sm=json.loads(git('show',executed+':'+root+'q1-source-manifest.json'))
+              for name in ['q1-source-manifest.json',*sm['files']]: put('executed',executed,root+name)
+              z.writestr('transfer-manifest.json',json.dumps({'base':base,'executed':executed,'files':entries},sort_keys=True,indent=2))
+          print('TRANSPORT_ONLY',len(entries),out.stat().st_size,hashlib.sha256(out.read_bytes()).hexdigest())
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: mft-rc1-q2-pinned-inputs
+          path: /tmp/mft-rc1-q2-inputs.zip
+          retention-days: 1
+          if-no-files-found: error

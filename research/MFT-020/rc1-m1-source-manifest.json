@@ -1,0 +1,10 @@
+{
+  "protocol": "RC1-M1-r1",
+  "parent": "a4ff187e654d93440a3a0bf4d86b62e0c97687a0",
+  "rc1_final_sha256": "3eabb4dcd3dbc8f6e2c73618e1709ea28835e4d305301d8ef2ec9c170d962965",
+  "files": {
+    "iv_b_rc1.py": "4acc9e6156f1c0e4198de325f5ea7102e5602d32e52cae6d764f28b938bf3596",
+    "iv_b_rc1_m1.py": "c6a396df8eea0225866316647d6d692b295428cea4f22d258b0c3330d02bd46d",
+    "protocol-iv-b-resource-rc1-m1.md": "36174ed9d96a1bf39175b2800aa456322791294a01734be7802569500800ebd9"
+  }
+}

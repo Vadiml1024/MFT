@@ -1,0 +1,89 @@
+{
+  "date": "2027-01-02",
+  "starting_main": "3d1b7a9f0ff4c2551926c71d9cfdbdbdf2c2c8a3",
+  "executed_commits": {
+    "Q1": "f16ecf02c6a8f41d9409aee6deeb993eca1e2d9d",
+    "RC1": "a4ff187e654d93440a3a0bf4d86b62e0c97687a0",
+    "M1": "61d9747d41e39968a1a89d3d49741932489f8aef",
+    "Q2": "eaf7b4d2e79270f7895482dc04d2278a3229ea2a"
+  },
+  "archive": {
+    "path": "iv-b-rc1-q2-r1.tar.xz",
+    "bytes": 57832,
+    "sha256": "17a4b2e32901a1815f38899efbeb147f097ca4bdb60f33143115b753340b0d51",
+    "git_blob": "b784e80a1119744035c1ad695e8a3098168c5d0f",
+    "members": 143,
+    "internal_manifest": "manifest.json",
+    "storage": "iv-b-rc1-q2-archive: five consecutive binary chunks, not five experiments",
+    "parts": [
+      {
+        "name": "archive-part-01.bin",
+        "bytes": 12288,
+        "sha256": "eefc3328f94fc3cdf235e277baacd586c9556e80cb7171a3ff79c798fd2d1d12",
+        "git_blob": "e45e7a1a4b551323bd41cea932aa7646319ee344"
+      },
+      {
+        "name": "archive-part-02.bin",
+        "bytes": 12288,
+        "sha256": "0be9eaad598d12528d9f1105924a273fea1fbeca5d776fbe6630c048fcb92ceb",
+        "git_blob": "df34a02b1f0755974d3265afb6308e2bc37e63a8"
+      },
+      {
+        "name": "archive-part-03.bin",
+        "bytes": 12288,
+        "sha256": "becf07b5efbc1229e7211d8c62fb6e0d282f3d2e7d2e06e829dde53e1a862a9a",
+        "git_blob": "0c92304bc3e1ea78228ec968caba8f6eafc8c0dd"
+      },
+      {
+        "name": "archive-part-04.bin",
+        "bytes": 12288,
+        "sha256": "4c87c1192521261784485421733f8de0fbac6cc0728fa10ed4bfd71954150db1",
+        "git_blob": "a84923c91a0d64153ecd5e00e1bf7c713fd61434"
+      },
+      {
+        "name": "archive-part-05.bin",
+        "bytes": 8680,
+        "sha256": "6777b76627124ae0c14f08f973a9dbaae341df63b2db29db7999745c32d6fdfb",
+        "git_blob": "40f877e31084acc772527e020128476ee57967b8"
+      }
+    ]
+  },
+  "original_Q1_archive_sha256": "53b08c9aac6d97d74c3c9d2dd249a4b86fa3295047f0b3ba7ba4c45ebcf674a7",
+  "Q2_final_sha256": "51a58b1816b5e725df5c45c9b516e3d9f607959be257c6bf6b059f505ce21824",
+  "source_manifests": {
+    "rc1-source-manifest.json": "329643bee4f0f55aa22a30effc154bd7a2e5929adc5bd0ee72a9c991d96f9272",
+    "rc1-m1-source-manifest.json": "a357eab089efed71bbbf9816991fbcfda0d5560081b46be854821b3b0e04711f",
+    "q2-source-manifest.json": "cf6ee628a76a22ffbdbcf30d8810b4f0a5a4667daeacaf19c43a546ac144150d"
+  },
+  "outcomes": {
+    "RC1": "8/8 specified control cases PASS; original128MiB footprint not established",
+    "M1": "1/1 intended1GiB memory probe PASS",
+    "Q2": "PASS_FINITE_NUMERICAL_COMPLETION",
+    "Q1_historical": "INCOMPLETE",
+    "candidate": "NOT_RELEASED_FOR_FITTING"
+  },
+  "new_Q2_checks": 92,
+  "combined_unique_checks": 3326,
+  "read_only_audit_checks": {
+    "original": 3500,
+    "cache_assembly": 598,
+    "new_results": 218
+  },
+  "optimizer_starts": 0,
+  "empirical_fits": 0,
+  "bootstrap_replicates": 0,
+  "new_reference_integrals": 0,
+  "local_run_id": null,
+  "local_job_id": null,
+  "transport_only": {
+    "run_id": 53341734056,
+    "artifact_id": 18483168158
+  },
+  "unresolved": [
+    "Q1 CPU enforcement/telemetry cause",
+    "Original RC1 low-AS and aggregate footprint",
+    "Adversarial containment and power loss",
+    "FD operands not retained",
+    "Optimization, identification, inference, source observations and independent review"
+  ]
+}

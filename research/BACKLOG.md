@@ -1,21 +1,22 @@
-# Research backlog — 2 January 2027, Q1 incomplete
-PR52 merged with PI approval at9af20f097206e4157a6bae77fdbc6e3d9129b013. Separate explicit PI authorization led to one Q1 attempt. A passed; B timed out; C not run. Current branch contribution is unmerged. V0.8/frozen empiricalr1 unchanged; empirical method proposalsr2/r3 inactive. [Status](STATUS.md).
+# Research backlog — 2 January 2027, Q2 finite numerical completion
+Starting integrated checkpoint: approved PR #53 merge3d1b7a9f0ff4c2551926c71d9cfdbdbdf2c2c8a3. PI authorized RC1/Q2 and delegated current-cycle execution and satisfactory integration. All executed protocols/source manifests were committed beforehand. [Current status](STATUS.md).
 
 | Priority | Work item | Current disposition / exit gate |
 |---|---|---|
-| P0 | Q1 full numerical qualification | INCOMPLETE. A48/48passed; B17/18complete with120/126FDcomponents; later B controls and C8injections NOT RUN. No automatic retry or promotion |
-| P0 | RES01 resource control | Configured40s CPU cap contradicted by B42.72s telemetry; enforcement/accounting NOT ESTABLISHED. Separately review and authorize a resource-control assessment; do not claim all guards worked |
-| P0 | EXEC01 orchestration/status | Surrounding tool timeout interrupted launcher. Preserve stale raw B NOT_RUN plus true child TIMED_OUT record; propose robust parent-interruption bookkeeping without automatic restarting |
-| P0 | Numerical B/C completion planning | Prepare/review smaller predeclared work units or justified efficiency changes and explicit prerequisite compatibility. No revised execution authorized; preserve current sources/results. Do not simply increase budget or rerun until passing |
-| P0 | PLAN01 and CTRL01/02 | Shared physical boundary band specified but control tests withheld. Positive source/protocol/input prerequisite path exercised before B; negative injections NOT RUN. Old fitting harness unchanged |
-| P0 | Boundary-aware fitting | PR51 Hfold1/2 remain non-minima.0/18withheld starts run. Full numerical/control gates and separate fitting protocol/PI authorization required |
-| P0 | Source instruments/selection/cohorts | A/B/C BLOCKED_OBSERVATION; independence UNKNOWN. No new documentary evidence in Q1; B43/C36flag and selection issues remain |
-| P0 | Independent scientific review | Same-assistant packet only; no external reviewer contacted. Shared model/libraries and floating tail assessments remain limitations |
-| P1 | Scale-up/comparators/recovery |20-case940-fit/2820-start proposal remains unauthorized/unrun; no recovery or coverage evidence |
-| P1 | Bootstrap |Small3-resample-per-case pilot unauthorized/unrun; full199 empirical bootstrap prohibited |
-| P0 | Historical/normative objections | Preserve PR48/49failures,PR50starts/boundaries/timeout,PR51non-minima,failed variance-r1,coefficient/Stata/MCA/scoring,distant-recipient harm,correlated evidence,unsafe fallback and normative bridges |
-| P0 | New contribution integration | Submit incomplete Q1 evidence and control failures for PI review only; separate explicit approval required to merge |
+| Complete | Q1 evidence audit and Q2 numerical completion | Q2 passed 92 new assertions; explicit reuse gives3326 unique checks. Original Q1 remains INCOMPLETE. Do not rerun completed checks simply to increase counts |
+| Complete, finite scope | RC1 resource/orchestration qualification | 8 specified control cases passed; preserve requested 128 MiB-footprint limitation. Separate M1 probe at intended 1 GiB Q2 ceiling passed |
+| P0 | RES01 historical CPU discrepancy | OPEN: Q1 B 42.72 CPU vs configured 40s. No retrospective compliance claim. Future diagnosis must specify available missing telemetry and a separately versioned necessity/budget; no automatic stress campaign |
+| P0 | RES03 / EXEC01–03 scope limits | Initial-AS semantics, sampled peaks, aggregate hard memory, guardian/host loss and storage power failure remain limited. Do not market finite tests as general containment/security |
+| Complete, finite scope | PLAN01 / Q2 CTRL01/02 | 24 boundary/projection checks and 8 new stub cases passed. Legacy fitting harness and real optimizer failure behavior remain unqualified |
+| P0 | Boundary-aware optimizer-validation design | Next scientific priority: prepare reviewed finite design to address PR #51 non-minima. 0/18 withheld starts executed. New source, prerequisites, objective/gradient/curvature criteria and execution budget required before fitting |
+| P0 | Exact evidence/FD archival | Preserve hash-linked original/new units and excluded partial row. Future protocols should store plus/minus FD operands; do not fabricate them for Q2 or rerun solely to fill the gap |
+| P0 | Source instruments, selection and cohorts | A/B/C BLOCKED_OBSERVATION; independence UNKNOWN; B43/C36 disagreements and whole-person/consistent-task distinction unresolved |
+| P0 | Independent scientific review | Same-assistant review only; no external reviewer contacted. Shared assumptions/libraries/windows and non-certified floating bounds remain |
+| P1 | Scale-up, comparators and recovery | 940-fit/2820-start proposal unexecuted; no parameter-recovery, coverage or global-optimization evidence. Separate protocol/decision, not automatic consequence of Q2 PASS |
+| P1 | Bootstrap and empirical work | Small pilot and 199-replicate empirical program unexecuted. Empirical methods r2/r3 remain NOT EFFECTIVE |
+| P0 | Historical and normative objections | Preserve all PRs #48/#49 numerical failures, PR #50 starts/boundaries/timeout, PR #51 non-minima, failed variance-r1, coefficient/Stata/MCA/scoring issues, distant-recipient harm, correlated evidence, unsafe fallback and normative bridges |
+| Authorized current cycle | Research integration | Delegated authority covers satisfactory RC1/Q2 research integration; GitHub records actual merge. Integration does not authorize fitting, release the candidate or activate methods |
 
-Completed: PR52 integration reconciliation; precommitted authorized Q1 source/protocol; completeAandpartialBwithtimeout; exact outputs/logs/receipts and additive status reconciliation;136saved-output/hash checks with no model rerun; archive, working paper and same-assistant critical assessment. No optimizer start, empirical fit, bootstrap, data acquisition, contact, linkage, spending, workflow change or permission elevation. No claim of hard CPU compliance.
+Completed work includes exact archived-evidence reconstruction, 3500+598 read-only audits, 8 RC1 artificial cases, 1 M1 probe, 92 Q2 checks and 218 post-run saved-results audit checks. Counts are not independent replications. No optimizer, empirical or bootstrap execution; no new datasets, contact, linkage, recruitment, spending or foundational edit. A prior existing read-only workflow transferred bytes; local experiments have null run/job IDs.
 
-[Previous backlog](BACKLOG-before-MFT020-IVB-Q1.md) preserved byte-for-byte, blobffad66258e6ddd161be89072c222648cdc86ec15. This backlog proposes priorities, not execution authority. No repeat or successor execution is authorized by the Q1 attempt or by merging its evidence.
+[Previous backlog](BACKLOG-before-MFT020-IVB-RC1-Q2.md) is archived byte-for-byte. The next design should address optimization limitations rather than treating accurate arithmetic as an optimum, a finding about people or a moral duty.
