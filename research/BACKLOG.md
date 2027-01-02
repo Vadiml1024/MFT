@@ -1,22 +1,19 @@
-# Research backlog — 1 January 2027, after merged PR51
-
-PR51 integrated at9a9ff4be3ada3f66dee8fca41508738184969ffb with explicit PI approval. Subsequent continuation produced a bounded variance-score study, stopped on a numerical gate failure. Research integration is distinct from method approval. V0.8/frozen empiricalr1 unchanged; proposedr2/r3 inactive. [Status](STATUS.md).
+# Research backlog — 2 January 2027, six-case reference follow-up
+Main remains approved PR51 at9a9ff4be3ada3f66dee8fca41508738184969ffb. Draft PR52 unmerged. V0.8/frozen empiricalr1 unchanged; proposed empirical numericalr2 and boundaryr3 inactive. Reference-only PI authorization was consumed by one completed six-case run; not permission for successors. [Status](STATUS.md).
 
 | Priority | Work item | Current disposition / exit gate |
 |---|---|---|
-| P0 | Variance-score reference reliability | **VAR01 BLOCKED:** coarse/fine heat-score refinement3.21967e-6>2e-6. Preserve failed payload. [Six-case dual-identity reference proposal](MFT-020/protocol-iv-b-variance-reference-r2-proposed.md) prepared, NOT RUN/AUTHORIZED; requires separate PI scope and precommitted implementation |
-| P0 | Boundary-aware fitting | PR51 Hfold1/2 remain demonstrated non-minima. New variance candidate not qualified;0/18 planned starts executed. Full objective, boundary-band/control and optimizer stages withheld. No retroactive rescue |
-| P0 | Method/driver control | PLAN01 shared-band specification proposed, tests NOT RUN. Separate numerical-error/nonconvergence handling (CTRL01), enforce source/protocol-linked prerequisite PASS before later stages (CTRL02). Do not alter stopped source or inactive empirical proposals |
-| P0 | Source instruments, selection and cohorts | A/B/C BLOCKED_OBSERVATION; independence UNKNOWN. C link reconfirmed only. Exact applicable monetary instrument, crossover/endpoints, original missingness/exclusions and additional flag definitions unresolved; no identity linkage |
-| P0 | Independent scientific review | Expanded same-assistant review packet prepared; no external review/contact. Method, interpretation and inference require appropriate independent assessment and PI decisions |
-| P1 | Artificial scale-up/comparators/recovery | Existing20-case940-fit/2820-start proposal remains NOT RUN/AUTHORIZED; current numerical/optimization blockers must be addressed before launch |
-| P1 | Bootstrap pipeline pilot | Existing3-resample-per-case artificial pilot remains unapproved/unrun; no coverage claim or full199 empirical bootstrap |
-| P0 | Inherited III-A/B and normative objections | Coefficient/native Stata/MCA/scoring, dependent evidence, distant-vulnerable-recipient harm, correlated evidence, unsafe fallback and normative bridges remain open |
-| P1 | IV-C–F | Deferred; profile/score separation, transportability/cohort lineage and measurement remain unresolved |
-| P0 | New contribution integration | Variance-score branch awaits separate PI merge approval. A merged failed study would document evidence, NOT authorize method activation or rerun |
+| P0 | Variance reference reliability | Six-case heat/moment/fine-mesh diagnostic passed final criteria and reproduced original coarse failure. VAR01 locally explained, broader reference reliability OPEN. R1 remains FAILED |
+| P0 | Full numerical qualification | [Q1 proposal](MFT-020/protocol-iv-b-variance-qualification-q1-proposed.md) prepared NOT RUN/AUTHORIZED:48 inherited likelihood cases,18 objective configurations, controls/bands and8 driver injections;3x40CPU-second/43wall-second/1GiB caps,0model starts. Requires separate PI approval and precommitted implementation |
+| P0 | Boundary-aware fitting | PR51 Hfold1/2 remain non-minima.0/18 withheld optimizer starts run. Full numerical and driver gates must precede a separately approved fitting protocol |
+| P0 | Driver/boundary control | Reference-only driver fails fatally and cannot fit; this does NOT fix old CTRL01/CTRL02. PLAN01 boundary bands still untested |
+| P0 | Source instruments, selection and cohorts | A/B/C BLOCKED_OBSERVATION; independence UNKNOWN. No new documentary evidence in reference-only scope; existing monetary/crossover/exclusion/flag gates unchanged |
+| P0 | Independent scientific review | Same-assistant packet expanded; no external reviewer contacted. Shared model/libraries and floating tail assessments remain limitations |
+| P1 | Scale-up/comparators/recovery |20-case940-fit/2820-start proposal remains unauthorized/unrun; no recovery or coverage evidence |
+| P1 | Bootstrap |3-resample-per-case pilot unauthorized/unrun; no full199 empirical bootstrap |
+| P0 | Historical and normative objections | Preserve all PR48/49 failures, PR50 adverse starts/boundaries/timeout, failed variance r1, coefficient/Stata/MCA/scoring, distant-recipient harm, correlated evidence, unsafe fallback and normative bridges |
+| P0 | Integration | PR52 stays draft/open; separate PI approval to merge. Integration never activates an empirical method |
 
-Completed: live PR51/main reconciliation; precommitted heat-score derivation/candidate/harness; one failed first-stage attempt with exact logs/archive and unchanged thresholds; critical assessment/control-flow objections; documentary access refresh; proposed bounded reference-only follow-up. Thirty/48 cases recorded,351checks/one failure; later stages not run. No new optimizer starts, empirical fits, workflow activation, permission elevation or additional dataset acquisition.
+Completed only: precommitted reference follow-up, one local six-case run, exact signed results/logs/resources/checksum archive, cancellation/moment derivation, critical assessment and saved-payload audit. No optimizer start, empirical fit, bootstrap, new dataset, author/reviewer contact, identity matching, spending, workflow or permission change. Numerical accuracy, optimization/identification, human behavior and moral duties remain separate.
 
-Preserve all old starts/boundaries/timeouts and PR48/49 failures. Existing350 passing checks do not cancel the new failure. No parameter recovery, global optimum, human-behavior or normative claim follows. No author/reviewer contact, recruitment, spending or baseline edits.
-
-Prior backlog preserved byte-for-byte at [BACKLOG-before-MFT020-IVB-variance.md](BACKLOG-before-MFT020-IVB-variance.md), blobc597435bbfefb4d77cbb54f88509279249d47dcb. The backlog proposes decisions; it is not execution authorization.
+Immediately previous backlog preserved byte-for-byte at [BACKLOG-before-MFT020-IVB-reference-r2.md](BACKLOG-before-MFT020-IVB-reference-r2.md), blob89bf4a35b01cd1a02e9794271168168a8a3d4712. Existing earlier archives retained. This backlog is a proposal register, not execution authorization.
