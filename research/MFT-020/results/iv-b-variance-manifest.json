@@ -1,0 +1,34 @@
+{
+  "base_commit": "9a9ff4be3ada3f66dee8fca41508738184969ffb",
+  "source_commit": "c26cb1f88c8c011ba1015b6e786a883656e30548",
+  "protocol_commit": "8f1fdd539547ebdc15a681f1019da8499f94b4f6",
+  "archive": {
+    "path": "research/MFT-020/results/iv-b-variance-r1.tar.xz",
+    "bytes": 8140,
+    "sha256": "b2185455a8bac42ea6ddff9077db7a5fda89c36ce9e1b0a93bb52805dbe9a77b",
+    "git_blob": "106c3a093c37b12f8e1955fa50df41e5132ad1f7",
+    "note": "Exact payload and logs plus internal manifest; sources/protocol separately committed, not duplicated in tar."
+  },
+  "input_archive_sha256": "9f9776b9bd6421a8ef99881d8b207e66f8ae9a35bfe33d849c29226beded8b32",
+  "files_in_archive": {
+    "numerics-exit.txt": {"bytes": 2, "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"},
+    "numerics-resource.log": {"bytes": 1047, "sha256": "b356293bafdacbbb39466d78358dab65c8d0b6156c30599518a248d2f75b54fa"},
+    "numerics.json": {"bytes": 78815, "sha256": "0f358e0a449d61cf10e9728d387dd2caaf01a0e3eabc3b3c878620dc2f8d7d05"},
+    "numerics.log": {"bytes": 131, "sha256": "f5b88c635da0a5a4f8803bd5058bf891fe7c4035eebe35c98a20a721fc6b34ce"},
+    "summary.json": {"bytes": 4689, "sha256": "3a1150e977951fc242e1c3d20f4e1e6b7772a4fa6c11ea7134473b08152983ff"}
+  },
+  "source_files_at_executed_commit": {
+    "iv_b_variance.py": {"bytes": 8766, "git_blob": "a3570d3020e6d87cb22a1293332aafb8eff63f60", "sha256": "83e275a2622befb5a2f20d64f8e2d87aebdd0b8681b9497679d8d344c54bfeba"},
+    "validate_iv_b_variance.py": {"bytes": 16754, "git_blob": "018307859116d0d2b9ddd596a25d858653814357", "sha256": "05a0bfc9c1282857ddce793956c71366456ea73be319be5476a0f5e56155547e"}
+  },
+  "status": "STOPPED_ON_PREDECLARED_NUMERICAL_GATE",
+  "attempts": 1,
+  "retries": 0,
+  "run_id": null,
+  "job_id": null,
+  "new_optimizer_starts": 0,
+  "empirical_fits": 0,
+  "amendments_activated": false,
+  "automatic_workflows_created": false,
+  "permissions_changed": false
+}
